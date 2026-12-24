@@ -5088,7 +5088,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/WARRIOR.jpeg",
+    poster: "images/WARRIOR2.jpeg",
     description: "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to become a Warrior Kid as he enters high school.",
     year: 2026,
     interpreter: "ROCKY",
