@@ -14699,6 +14699,34 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/lmlzjjr8rmw5ei9/Fifty_Shades_Of_Grey_Hd.mp4/file"
   },
   {
+    id: "10429",
+    title: "PRETTY WOMAN PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PRETTYWOMAN.jpeg",
+    description: "Edward, a rich entrepreneur, hires Vivian, a prostitute, to accompany him to a few social events. Trouble ensues when he falls in love with her and they try to bridge the gap between their worlds.",
+    year: 1990,
+    interpreter: "ROCKY",
+    genre: ["Romance", "Comedy", "Drama"],
+    watchLink: "https://hgcloud.to/yo6pfx310pny",
+    downloadLink: "https://www.mediafire.com/file/ihyy65jjhl8hnsq/Pretty_Woman_A_Hd.mp4/file"
+  },
+  {
+    id: "10430",
+    title: "PRETTY WOMAN PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PRETTYWOMAN.jpeg",
+    description: "Edward, a rich entrepreneur, hires Vivian, a prostitute, to accompany him to a few social events. Trouble ensues when he falls in love with her and they try to bridge the gap between their worlds.",
+    year: 1990,
+    interpreter: "ROCKY",
+    genre: ["Romance", "Comedy", "Drama"],
+    watchLink: "https://hgcloud.to/g4bdrqomneoe",
+    downloadLink: "https://www.mediafire.com/file/tvulzrcvvzo4j5x/Pretty_Woman_B_Hd.mp4/file"
+  },
+  {
     id: "10419",
     title: "FRIENDS SEX AND GAMES S1EP1",
     type: "Series",
