@@ -7256,7 +7256,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/FURIOUS.jpeg",
+    poster: "images/FURIOUS2.jpeg",
     description: "A former special forces soldier infiltrates northern Myanmar to rescue his missing daughter, fighting against scam gangs and organ traffickers in a final desperate battle.",
     year: 2025,
     interpreter: "SANKARA",
