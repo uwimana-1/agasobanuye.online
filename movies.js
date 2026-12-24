@@ -21952,4 +21952,110 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/k1g9hongv8rypew/Six+S1+Ep8+Final+Hd.mp4/file"
   },
 
+
+  {
+    id: "11525",
+    title: "GAME OF THRONES S7EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2017,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/abs6ny9q4hsd2c3/Game+Of+Throne+S7+Ep1+Hd.mp4/file"
+  },
+
+  {
+    id: "11526",
+    title: "GAME OF THRONES S7EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2017,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/6kr9pfimdubjs4c/Game+Of+Throne+S7+Ep2.mp4/file"
+  },
+
+  {
+    id: "11527",
+    title: "GAME OF THRONES S7EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2017,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/qi168f2o3e6l5tc/Game+Of+Throne+S7+Ep3.mp4/file"
+  },
+
+  {
+    id: "11528",
+    title: "GAME OF THRONES S7EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2017,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/z6jk2zkf8vx1zxt/Game+Of+Throne+S7+Ep4.mp4/file"
+  },
+
+  {
+    id: "11529",
+    title: "GAME OF THRONES S7EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2017,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/mp3qc932mc6o4i4/Game+Of+Thrones+S7ep05.mp4/file"
+  },
+
+  {
+    id: "11530",
+    title: "GAME OF THRONES S7EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2017,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/t06l08td15ol017/Game+Of+Throne+S7+Ep6.mp4/file"
+  },
+
+  {
+    id: "11531",
+    title: "GAME OF THRONES S7EP7",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2017,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/96u2r873vty9hc0/Game+Of+Throne+S7+Ep7+Final.mp4/file"
+  },
+
   ];
