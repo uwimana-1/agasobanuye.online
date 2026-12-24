@@ -2211,12 +2211,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/BER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#9fbin",
-     downloadLink: "https://agasobanuye.seekplayer.me/#9fbin&dl=1"
+    watchLink: "https://hgcloud.to/nhseilafyghs",
+     downloadLink: "https://www.mediafire.com/file/fh5b6ju5ijr9oc5/BERLIN_S02E1.mp4/file"
   },
   {
     id: "5",
@@ -2225,12 +2225,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/BER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#g8mad",
-     downloadLink: "https://agasobanuye.seekplayer.me/#g8mad&dl=1"
+    watchLink: "https://hgcloud.to/boixaav1b1b8",
+     downloadLink: "https://www.mediafire.com/file/714r38to3q18v5j/BERLIN_S02E2.mp4/file"
   },
   {
     id: "5",
@@ -2239,12 +2239,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/BER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#a1wda",
-     downloadLink: "https://agasobanuye.seekplayer.me/#a1wda&dl=1"
+    watchLink: "https://hgcloud.to/8ojpwzi4t78d",
+     downloadLink: "https://www.mediafire.com/file/ccp1efotrxouzfm/BERLIN_S02E2B.mp4/file"
   },
   {
     id: "5",
@@ -2253,12 +2253,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/BER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#5o3qu",
-     downloadLink: "https://agasobanuye.seekplayer.me/#5o3qu&dl=1"
+    watchLink: "https://hgcloud.to/vmhp92imog6r",
+     downloadLink: "https://www.mediafire.com/file/q1ld03jr8fo6awn/BERLIN_S02E03.mp4/file"
   },
   {
     id: "5",
@@ -2267,12 +2267,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/BER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#w5rxk",
-     downloadLink: "https://agasobanuye.seekplayer.me/#w5rxk&dl=1"
+    watchLink: "https://hgcloud.to/sy9sq3fxobxm",
+     downloadLink: "https://www.mediafire.com/file/fbgvztb3cquyy6b/BERLIN_S02E04.mp4/file"
   },
   {
     id: "5",
