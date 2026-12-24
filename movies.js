@@ -7722,7 +7722,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/ICEFALL.jpeg",
+    poster: "images/ICEFALL2.jpeg",
     description: "A young Native American game warden captures a notorious poacher only to learn that the poacher is aware of the location of a plane carrying millions of dollars that has crashed in a frozen lake.",
     year: 2025,
     interpreter: "SANKARA",
