@@ -1412,12 +1412,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#jha5w",
-     downloadLink: "https://agasobanuye.seekplayer.me/#jha5w&dl=1"
+    watchLink: "https://hgcloud.to/l9c7h1pbxy98",
+     downloadLink: "https://www.mediafire.com/file/1rk282mss9r2e19/Blade_Man_Ep1_Hd.mp4/file"
   },
  {
     id: "5",
@@ -1426,12 +1426,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#crkqw",
-     downloadLink: "https://agasobanuye.seekplayer.me/#crkqw&dl=1"
+    watchLink: "https://hgcloud.to/8fy9ilke9nez",
+     downloadLink: "https://www.mediafire.com/file/4ts0xvd84ye5hvx/Blade+Man+Ep2+Hd.mp4/file"
   },
   {
     id: "5",
@@ -1440,12 +1440,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#naq6b",
-     downloadLink: "https://agasobanuye.seekplayer.me/#naq6b&dl=1"
+    watchLink: "https://hgcloud.to/rnvg2a5gbfu7",
+     downloadLink: "https://www.mediafire.com/file/njfcy3363z33qir/Blade+Man+Ep3+Hd.mp4/file"
   },
   {
     id: "5",
@@ -1454,12 +1454,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#naq6b",
-     downloadLink: "https://agasobanuye.seekplayer.me/#naq6b&dl=1"
+    watchLink: "https://hgcloud.to/5bqlwwbe0x09",
+     downloadLink: "https://www.mediafire.com/file/2lkrsqxofb04ylh/Blade+Man+Ep4+Hd.mp4/file"
   },
   {
     id: "5",
@@ -1468,12 +1468,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#hf9zd",
-     downloadLink: "https://agasobanuye.seekplayer.me/#hf9zd&dl=1"
+    watchLink: "https://hgcloud.to/rsw6xc0r4t2d",
+     downloadLink: "https://www.mediafire.com/file/pawvhzn2inmutyl/Blade+Man+S1+Ep5.mp4/file"
   },
  {
     id: "5",
@@ -1482,12 +1482,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#cdbio",
-     downloadLink: "https://agasobanuye.seekplayer.me/#cdbio&dl=1"
+    watchLink: "https://hgcloud.to/bvvo6l2ar0fz",
+     downloadLink: "https://www.mediafire.com/file/i0sbfy273x68dg8/Blade+Man+Ep6+Hd.mp4/file"
   },
   {
     id: "5",
@@ -1496,12 +1496,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#hrbge",
-     downloadLink: "https://agasobanuye.seekplayer.me/#hrbge&dl=1"
+    watchLink: "https://hgcloud.to/m3k3upg82m5z",
+     downloadLink: "https://www.mediafire.com/file/lzecqogedxkw5dy/Blade+Man+Ep7+Hd.mp4/file"
   },
   {
     id: "5",
@@ -1510,12 +1510,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#vbxa3",
-     downloadLink: "https://agasobanuye.seekplayer.me/#vbxa3&dl=1"
+    watchLink: "https://hgcloud.to/qnsphxm1avu0",
+     downloadLink: "https://www.mediafire.com/file/kd6pb983qjvpdha/Blade+Man+Ep8+Hd.mp4/file"
   },
   {
     id: "5",
@@ -1524,12 +1524,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#vbdc5",
-     downloadLink: "https://agasobanuye.seekplayer.me/#vbdc5&dl=1"
+    watchLink: "https://hgcloud.to/lwwc5duubnum",
+     downloadLink: "https://www.mediafire.com/file/v2wt3ze1cc4lob4/Blade+Man+Ep9+Hd.mp4/file"
   },
   {
     id: "5",
@@ -1538,12 +1538,124 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MAN.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#os1k3",
-     downloadLink: "https://agasobanuye.seekplayer.me/#os1k3&dl=1"
+    watchLink: "https://hgcloud.to/sit4fwnbxtko",
+     downloadLink: "https://www.mediafire.com/file/s7qn8jmfclihar9/Blade+Man+Ep10+Hd.mp4/file"
+  },
+  {
+    id: "11548",
+    title:" BLADE MAN S1EP11",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MAN.jpeg",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/rfuruqqwna1m",
+     downloadLink: "https://www.mediafire.com/file/ou7utjrycfe34xy/Bladesman_Ep_11_Hd_Mp4.mp4/file"
+  },
+  {
+    id: "11549",
+    title:" BLADE MAN S1EP12",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MAN.jpeg",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/z6yh0nwcydro",
+     downloadLink: "https://www.mediafire.com/file/68ao21daoxmctl0/Bladesman_Ep12_Hd_Mp4.mp4/file"
+  },
+  {
+    id: "11550",
+    title:" BLADE MAN S1EP13",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MAN.jpeg",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/tpcdaqy34ts6",
+     downloadLink: "https://www.mediafire.com/file/nx8zhd1ga4hx1wh/Bladesman_Ep13_Hd_Mp4.mp4/file"
+  },
+  {
+    id: "11551",
+    title:" BLADE MAN S1EP14",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MAN.jpeg",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/cffmxif9bcir",
+     downloadLink: "https://www.mediafire.com/file/yz8f6y7koaqat3o/Bladesman_Ep14_Hd_Mp4.mp4/file"
+  },
+  {
+    id: "11552",
+    title:" BLADE MAN S1EP15",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MAN.jpeg",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/tlptyq0cxans",
+     downloadLink: "https://www.mediafire.com/file/niccol4jh80mag4/Bladesman_Ep15_Hd_Mp4.mp4/file"
+  },
+  {
+    id: "11553",
+    title:" BLADE MAN S1EP16",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MAN.jpeg",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/gg6x5omycd5d",
+     downloadLink: "https://www.mediafire.com/file/sz6kxd8dl4nqjmw/Bladesman_Ep16_Hd_Mp4.mp4/file"
+  },
+  {
+    id: "11554",
+    title:" BLADE MAN S1EP17",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MAN.jpeg",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/ci1vl35efwmp",
+     downloadLink: "https://www.mediafire.com/file/madj9hdoofez29d/Bladesman_Ep17_Hd_Mp4.mp4/file"
+  },
+  {
+    id: "11555",
+    title:" BLADE MAN S1EP18",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MAN.jpeg",
+    description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/rrg1ek8sewmc",
+     downloadLink: "https://www.mediafire.com/file/b9lmgrkz5aa2hsc/Bladesman_Ep18_Final_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
