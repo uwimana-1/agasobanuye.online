@@ -11478,16 +11478,16 @@ const movies = [
    {
     id: "14",
     title: "FLIGHT 666",
-    type: "ACTION",
+    type: "HORROR",
     isFeatured: true,
     isPopular: true,
     poster: "/images/FL.jpeg",
-    description: "The lives of two mob hitmen, a boxer, a gangster and his wife intertwine in four tales of violence and redemption.",
-    year: 2026,
+    description: "While travelling on an international flight, passengers and staff members are petrified after they experience a paranormal phenomenon.",
+    year: 2020,
     interpreter: "SANKARA",
-    genre: ["ACTION"],
-    watchLink: "https://agasobanuye.seekplayer.me/#jydg5",
-    downloadLink: "https://agasobanuye.seekplayer.me/#jydg5&dl=1"
+    genre: ["Horror", "Thriller"],
+    watchLink: "https://hglink.to/iyqoqpok0rxs",
+    downloadLink: "https://www.mediafire.com/file/h8e0cg6h490yx93/Flight+666+2020.mp4/file"
   }, 
   {
     id: "14",
