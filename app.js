@@ -454,14 +454,16 @@ function clearSearch() {
     }
 }
 
-// Create a vertical movie row with Watch + Download buttons (no share)
+// Create a movie card: poster + info + Watch/Download buttons (no share)
 function createMovieCard(movie) {
     return `
-        <div class="movie-row">
-            <img src="${movie.poster}" alt="${movie.title}" class="movie-row-poster" loading="lazy">
-            <div class="movie-row-info">
-                <div class="movie-row-title">${movie.title}</div>
-                <div class="movie-row-meta">${movie.interpreter || ''}${movie.year ? ' • ' + movie.year : ''}</div>
+        <div class="movie-card">
+            <div class="movie-poster-wrap">
+                <img src="${movie.poster}" alt="${movie.title}" class="movie-poster" loading="lazy" decoding="async">
+            </div>
+            <div class="movie-card-info">
+                <div class="movie-card-title">${movie.title}</div>
+                <div class="movie-card-interpreter">${movie.interpreter || ''}${movie.year ? ' • ' + movie.year : ''}</div>
                 <div class="movie-actions">
                     <button class="watch-btn" onclick="window.open('${movie.watchLink}', '_blank')">
                         <i class="fas fa-play"></i> Watch

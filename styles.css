@@ -257,13 +257,21 @@ body {
 }
 
 .movies-scroll {
-    display: flex;
-    flex-direction: column;
-    gap: 0.8rem;
-    overflow-x: hidden;
-    overflow-y: visible;
-    scroll-behavior: smooth;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 1.2rem;
     padding: 0.5rem 0;
+}
+
+/* Cards fill their grid cell; posters keep a sharp 2:3 aspect ratio */
+.movies-scroll .movie-card {
+    width: 100%;
+    min-width: 0;
+}
+
+.movies-scroll .movie-poster {
+    height: auto;
+    aspect-ratio: 2 / 3;
 }
 
 /* Vertical movie row: poster + info + Watch/Download buttons */
@@ -477,9 +485,9 @@ body {
 }
 
 .episodes-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 0.8rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 1rem;
 }
 
 
@@ -1330,9 +1338,9 @@ body {
 }
 
 .episodes-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 0.8rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 1rem;
 }
 
 /* Responsive Series Styles */
