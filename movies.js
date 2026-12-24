@@ -2883,12 +2883,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#nstke",
-     downloadLink: "https://agasobanuye.seekplayer.me/#nstke&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/bmxrry8bdig5c22/Bridal+Mask+Ep1.mp4/file"
   },
 
 {
@@ -2898,12 +2898,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#5wnbf",
-     downloadLink: "https://agasobanuye.seekplayer.me/#5wnbf&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/5athb9x1z7l67w9/Bridal+Mask+Ep2.mp4/file"
   },
   {
     id: "5",
@@ -2912,12 +2912,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#tzqy5",
-     downloadLink: "https://agasobanuye.seekplayer.me/#tzqy5&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/zmihh1otkc7zlxf/Bridal+Mask+Ep3.mp4/file"
   },
   {
     id: "5",
@@ -2926,12 +2926,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#gi3ri",
-     downloadLink: "https://agasobanuye.seekplayer.me/#gi3ri&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/7ebw0n1rm5mj7g0/Bridal+Mask+Ep4.mp4/file"
   },
   {
     id: "5",
@@ -2940,12 +2940,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#tzwvs",
-     downloadLink: "https://agasobanuye.seekplayer.me/#tzwvs&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/0f0h366l8ayvek8/Bridal+Mask+Ep5.mp4/file"
   },
 {
     id: "5",
@@ -2954,12 +2954,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#inj6l",
-     downloadLink: "https://agasobanuye.seekplayer.me/#inj6l&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/lhf1qjgg47wmayn/Bridal+Mask+Ep6.mp4/file"
   },
   {
     id: "5",
@@ -2968,12 +2968,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#tzwbx",
-     downloadLink: "https://agasobanuye.seekplayer.me/#tzwbx&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/xvym4amp4p1g9dn/Bridal+Mask+Ep7.mp4/file"
   },
   {
     id: "5",
@@ -2982,12 +2982,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#invml",
-     downloadLink: "https://agasobanuye.seekplayer.me/#invml&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/8hayfx5sflcnw3i/Bridal+Mask+Ep8.mp4/file"
   },
   {
     id: "5",
@@ -2996,12 +2996,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#9dvu1",
-     downloadLink: "https://agasobanuye.seekplayer.me/#9dvu1&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/jc59ppy6cx94xr0/Bridal+Mask+Ep9.mp4/file"
   },
   {
     id: "5",
@@ -3010,12 +3010,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#9dv5j",
-     downloadLink: "https://agasobanuye.seekplayer.me/#9dv5j&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/3c0autoav2vx70d/Bridal+Mask+Ep10+Hd.mp4/file"
   },
   {
     id: "5",
@@ -3024,12 +3024,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#o5ilw",
-     downloadLink: "https://agasobanuye.seekplayer.me/#o5ilw&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/cs65q5vd525rcp2/Bridal_Mask_11.mp4/file"
   },
   {
     id: "5",
@@ -3038,12 +3038,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#cyeyq",
-     downloadLink: "https://agasobanuye.seekplayer.me/#cyeyq&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/lqyjls353ta0pnq/Bridal_Mask_Ep12.mp4/file"
   },
   {
     id: "5",
@@ -3052,12 +3052,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#8gezs",
-     downloadLink: "https://agasobanuye.seekplayer.me/#8gezs&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/3st4bzjw73mo8ut/Bridal_Mask_13.mp4/file"
   },
   {
     id: "5",
@@ -3066,12 +3066,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#kemd1",
-     downloadLink: "https://agasobanuye.seekplayer.me/#kemd1&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/1zcvggrlaft2tk0/Bridal_Mask_Ep14.mp4/file"
   },
   {
     id: "5",
@@ -3080,12 +3080,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#6x8ak",
-     downloadLink: "https://agasobanuye.seekplayer.me/#6x8ak&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/31ufkq9a23nswo5/Bridal_Mask_Ep15.mp4/file"
   },
   {
     id: "5",
@@ -3094,12 +3094,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#jl56l",
-     downloadLink: "https://agasobanuye.seekplayer.me/#jl56l&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/h2jdiabr4s1mlyr/Bridal_Mask_16.mp4/file"
   },
   {
     id: "5",
@@ -3108,12 +3108,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#h1y5m",
-     downloadLink: "https://agasobanuye.seekplayer.me/#h1y5m&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/35aq22k1lfsv349/Bridal_Mask_17.mp4/file"
   },
   {
     id: "5",
@@ -3122,12 +3122,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#vtamx",
-     downloadLink: "https://agasobanuye.seekplayer.me/#vtamx&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/c80ve02q2cpbq65/Bridal_Mask_Ep18.mp4/file"
   },
   {
     id: "5",
@@ -3136,12 +3136,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#e3hpb",
-     downloadLink: "https://agasobanuye.seekplayer.me/#e3hpb&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/o5at10z6xuijgi2/Bridal_Mask_19.mp4/file"
   },
   {
     id: "5",
@@ -3150,12 +3150,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#h1y1t",
-     downloadLink: "https://agasobanuye.seekplayer.me/#h1y1t&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/ecicl91mxyg240t/Bridal_Mask_20.mp4/file"
   },
   {
     id: "5",
@@ -3164,12 +3164,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#o5i5n",
-     downloadLink: "https://agasobanuye.seekplayer.me/#o5i5n&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/lt00ep1nwbiswdb/Bridal_Mask_21.mp4/file"
   },
   {
     id: "5",
@@ -3178,12 +3178,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#5wn1f",
-     downloadLink: "https://agasobanuye.seekplayer.me/#5wn1f&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/86h1xktrqjr45nv/Bridal_Mask_22.mp4/file"
   },
   {
     id: "5",
@@ -3192,12 +3192,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#vtaaw",
-     downloadLink: "https://agasobanuye.seekplayer.me/#vtaaw&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/kmvdqzh52xhn76f/Bridal_Mask_23.mp4/file"
   },
   {
     id: "5",
@@ -3206,12 +3206,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#aqrr3",
-     downloadLink: "https://agasobanuye.seekplayer.me/#aqrr3&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/sktij06ky68qpfp/Bridal_Mask_24.mp4/file"
   },
   {
     id: "5",
@@ -3220,12 +3220,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#invv6",
-     downloadLink: "https://agasobanuye.seekplayer.me/#invv6&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/6hjfuaoro91irsx/Bridal_Mask_25.mp4/file"
   },
 {
     id: "5",
@@ -3234,12 +3234,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#8gegx",
-     downloadLink: "https://agasobanuye.seekplayer.me/#8gegx&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/d7g7pykytoa4ry8/Bridal_Mask_26.mp4/file"
   },
   {
     id: "5",
@@ -3248,12 +3248,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#9dxd5",
-     downloadLink: "https://agasobanuye.seekplayer.me/#9dxd5&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/e64i5edmnxfxjc4/Bridal_Mask_27.mp4/file"
   },
   {
     id: "5",
@@ -3262,12 +3262,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/MASK.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#keme6",
-     downloadLink: "https://agasobanuye.seekplayer.me/#keme6&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/z21qvh4phw7r7hl/Bridal_Mask_Final.mp4/file"
   },
   {
     id: "5",
