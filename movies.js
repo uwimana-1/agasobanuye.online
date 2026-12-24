@@ -13062,5 +13062,61 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fsanka%2Fnew%2FCarter.mp4",
     downloadLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fsanka%2Fnew%2FCarter.mp4"
   },
+  {
+    id: "950",
+    title: "KEY TO THE PHOENIX HEART EP1",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PHOENIX.jpeg",
+    description: "The evil general forcefully marries the money-grubbing fake heiress who is obsessed with mechanical arts. From a contractual couple to exposing each other's true identities in a life-and-death situation, their mutual love and hatred intensify. They uncover court conspiracies, shatter deadly chaos, and safeguard the peace of the nation.",
+    year: 2026,
+    interpreter: "B THE GREAT",
+    genre: ["Series", "Adventure", "Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/npq6ttcocipxlup/KEY_TO_THE_PHOENIX_HEART_EP01.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/npq6ttcocipxlup/KEY_TO_THE_PHOENIX_HEART_EP01.mp4/file"
+  },
+  {
+    id: "951",
+    title: "KEY TO THE PHOENIX HEART EP2",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PHOENIX.jpeg",
+    description: "The evil general forcefully marries the money-grubbing fake heiress who is obsessed with mechanical arts. From a contractual couple to exposing each other's true identities in a life-and-death situation, their mutual love and hatred intensify. They uncover court conspiracies, shatter deadly chaos, and safeguard the peace of the nation.",
+    year: 2026,
+    interpreter: "B THE GREAT",
+    genre: ["Series", "Adventure", "Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/c8s7x6kiac6jq80/KEY+TO+THE+PHOENIX+HEART+EP02.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/c8s7x6kiac6jq80/KEY+TO+THE+PHOENIX+HEART+EP02.mp4/file"
+  },
+  {
+    id: "952",
+    title: "KEY TO THE PHOENIX HEART EP3",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PHOENIX.jpeg",
+    description: "The evil general forcefully marries the money-grubbing fake heiress who is obsessed with mechanical arts. From a contractual couple to exposing each other's true identities in a life-and-death situation, their mutual love and hatred intensify. They uncover court conspiracies, shatter deadly chaos, and safeguard the peace of the nation.",
+    year: 2026,
+    interpreter: "B THE GREAT",
+    genre: ["Series", "Adventure", "Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/q5yafzqxr5uji7z/KEY_TO_THE_PHOENIX_HEART_EP03.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/q5yafzqxr5uji7z/KEY_TO_THE_PHOENIX_HEART_EP03.mp4/file"
+  },
+  {
+    id: "953",
+    title: "KEY TO THE PHOENIX HEART EP4",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PHOENIX.jpeg",
+    description: "The evil general forcefully marries the money-grubbing fake heiress who is obsessed with mechanical arts. From a contractual couple to exposing each other's true identities in a life-and-death situation, their mutual love and hatred intensify. They uncover court conspiracies, shatter deadly chaos, and safeguard the peace of the nation.",
+    year: 2026,
+    interpreter: "B THE GREAT",
+    genre: ["Series", "Adventure", "Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/npi0lya5qxf9bea/KEY_TO_THE_PHOENIX_HEART_EP04.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/npi0lya5qxf9bea/KEY_TO_THE_PHOENIX_HEART_EP04.mp4/file"
+  },
 
   ];
