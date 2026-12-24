@@ -22058,4 +22058,95 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/96u2r873vty9hc0/Game+Of+Throne+S7+Ep7+Final.mp4/file"
   },
 
+
+  {
+    id: "11532",
+    title: "GAME OF THRONES S8EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2019,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/dubh7k94wp2wmrg/Game_Of_Throne_S8_Ep1_Hd.mp4/file"
+  },
+
+  {
+    id: "11533",
+    title: "GAME OF THRONES S8EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2019,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/l2etttojuve37ap/Game_Of_Throne_S8_Ep2.mp4/file"
+  },
+
+  {
+    id: "11534",
+    title: "GAME OF THRONES S8EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2019,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/nad286fj7tpfycb/Game_Of_Throne_S8_Ep_3.mp4/file"
+  },
+
+  {
+    id: "11535",
+    title: "GAME OF THRONES S8EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2019,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/qndiyx9l38cr5rh/Game_Of_Throne_S8_Ep4.mp4/file"
+  },
+
+  {
+    id: "11536",
+    title: "GAME OF THRONES S8EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2019,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/egkkk1vse50rba4/Game_Of_Throne_S8_Ep5.mp4/file"
+  },
+
+  {
+    id: "11537",
+    title: "GAME OF THRONES S8EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2019,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/ngr6luiqbtgdlsw/Game_Of_Throne_S8_Final.mp4/file"
+  },
+
   ];
