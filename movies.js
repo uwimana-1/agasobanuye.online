@@ -12824,5 +12824,19 @@ const movies = [
     watchLink: "https://drive.google.com/file/d/1odCZdHDS0AKktmhIRinonsKomNzdgHEv/view",
     downloadLink: "https://drive.google.com/uc?export=download&id=1odCZdHDS0AKktmhIRinonsKomNzdgHEv"
   },
+  {
+    id: "935",
+    title: "MRS. CHATTERJEE VS NORWAY",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CHATTERJEE.jpeg",
+    description: "An Indian mother fights the Norwegian child welfare system to win custody of her children after they are taken abroad.",
+    year: 2024,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Indian"],
+    watchLink: "https://isatafilez.vercel.app/file/4d711161a2234dd9a740ee27da41660c",
+    downloadLink: "https://isatafilez.vercel.app/file/4d711161a2234dd9a740ee27da41660c"
+  },
 
   ];
