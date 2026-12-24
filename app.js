@@ -583,17 +583,20 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML) {
     const list = document.createElement('div');
     list.className = 'episode-list';
 
-    sorted.forEach(({ ep }, idx) => {
+    let fallbackNum = 0;
+    sorted.forEach(({ ep, code }) => {
         const row = document.createElement('div');
         row.className = 'episode-row';
 
-        const num = ep.title.match(/S(\d+)\s*E(\d+)/i)
-            ? `S${ep.title.match(/S(\d+)/i)[1].padStart(2,'0')}E${ep.title.match(/E(\d+)/i)[1].padStart(2,'0')}`
-            : (idx + 1);
+        // Label: "Episode N" from the parsed number, else sequential
+        let epNum;
+        if (code.ep) epNum = code.ep;
+        else epNum = ++fallbackNum;
+        const seasonTag = code.season && code.season > 1 ? ` (Season ${code.season})` : '';
 
+        row.title = ep.title;
         row.innerHTML = `
-            <span class="episode-num">#${num}</span>
-            <span class="episode-title">${ep.title}</span>
+            <span class="episode-num">Ep ${epNum}${seasonTag}</span>
             <span class="episode-actions">
                 <button class="watch-btn" onclick="window.open('${ep.watchLink}', '_blank')">
                     <i class="fas fa-play"></i> Watch

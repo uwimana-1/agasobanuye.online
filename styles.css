@@ -1831,3 +1831,7 @@ body {
         justify-content: flex-end;
     }
 }
+
+.episode-actions {
+    margin-left: auto;
+}
