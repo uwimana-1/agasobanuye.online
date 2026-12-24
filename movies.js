@@ -20729,4 +20729,19 @@ const movies = [
     downloadLink: "https://agasobanuyenow.com/movies/the-elder-scrolls-by-fred/watch"
   },
 
+  {
+    id: "11443",
+    title: "JAI HANUMAN 2026",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/JAIHANUMAN.jpeg",
+    description: "Time has come to fulfill the promise that Hanumanji made to Prabhu Shri Ram.",
+    year: 2026,
+    interpreter: "KAPPO",
+    genre: ["Action"],
+    watchLink: "https://agasobanuyenow.com/movies/jai-hanuman-by-kappo/watch",
+    downloadLink: "https://agasobanuyenow.com/movies/jai-hanuman-by-kappo/watch"
+  },
+
   ];
