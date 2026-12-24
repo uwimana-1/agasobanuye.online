@@ -273,12 +273,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OVAL.jpg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#cldfz",
-     downloadLink: "https://agasobanuye.seekplayer.me/#cldfz&dl=1"
+    watchLink: "https://hgcloud.to/6ogqt7w5ow3a",
+     downloadLink: "https://www.mediafire.com/file/sf5pkzcc3vedr6o/THE+OVAL+S02+E01.mp4/file"
   },
    
   {
@@ -288,12 +288,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OVAL.jpg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#kq1nw",
-     downloadLink: "https://agasobanuye.seekplayer.me/#kq1nw&dl=1"
+    watchLink: "https://hgcloud.to/jmexssbmin5i",
+     downloadLink: "https://www.mediafire.com/file/1poatkuyr6tiqgh/THE+OVAL+S02+E02.mp4/file"
   },
   {
     id: "5",
@@ -302,12 +302,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OVAL.jpg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#no6ak",
-     downloadLink: "https://agasobanuye.seekplayer.me/#no6ak&dl=1"
+    watchLink: "https://hgcloud.to/rq0yndqwwv2e",
+     downloadLink: "https://www.mediafire.com/file/o3unuzph9kb7kqi/THE+OVAL+S02+E03.mp4/file"
   },
   {
     id: "5",
@@ -316,12 +316,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OVAL.jpg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#9c5z3",
-     downloadLink: "https://agasobanuye.seekplayer.me/#9c5z3&dl=1"
+    watchLink: "https://hgcloud.to/l6dywwidcsmt",
+     downloadLink: "https://www.mediafire.com/file/6iuwiqo4ft7hozz/THE+OVAL+S02+E04.mp4/file"
   },
   {
     id: "5",
@@ -330,12 +330,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OVAL.jpg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#38qnu",
-     downloadLink: "https://agasobanuye.seekplayer.me/#38qnu&dl=1"
+    watchLink: "https://hgcloud.to/serr8q9fjmud",
+     downloadLink: "https://www.mediafire.com/file/0fzkkt68jc6kevr/THE+OVAL+S02+E05.mp4/file"
   },
   {
     id: "5",
@@ -344,12 +344,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OVAL.jpg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#a3k86",
-     downloadLink: "https://agasobanuye.seekplayer.me/#a3k86&dl=1"
+    watchLink: "https://hgcloud.to/2xnuz442h7gf",
+     downloadLink: "https://www.mediafire.com/file/gyvi0vd17v2h7zm/THE+OVAL+S02+E06.mp4/file"
   },
   {
     id: "5",
@@ -358,12 +358,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OVAL.jpg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#kq1eg",
-     downloadLink: "https://agasobanuye.seekplayer.me/#kq1eg&dl=1"
+    watchLink: "https://hgcloud.to/pymmjltbblr9",
+     downloadLink: "https://www.mediafire.com/file/gjntzlpmem4jd90/THE+OVAL+S02+E07.mp4/file"
   },
    {
     id: "5",
