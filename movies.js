@@ -9350,12 +9350,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/ON.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "Monkey D. Luffy and his pirate crew explore a fantastical world of endless oceans and exotic islands in search of the world's ultimate treasure to become the next Pirate King.",
     year: 2026,
     interpreter: "GAHEZA SIMBA",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#sgrrj",
-    downloadLink: "https://agasobanuye.seekplayer.me/#sgrrj&dl=1"
+    watchLink: "https://hgcloud.to/58gwq1sxjus9",
+    downloadLink: "https://www.mediafire.com/file/k6mdjs52oblxwgn/ONE+PIECE+S2+EP1.mp4/file"
   },
   {
     id: "3",
@@ -9364,12 +9364,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/ON.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "Monkey D. Luffy and his pirate crew explore a fantastical world of endless oceans and exotic islands in search of the world's ultimate treasure to become the next Pirate King.",
     year: 2026,
     interpreter: "GAHEZA SIMBA",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#gqcci",
-    downloadLink: "https://agasobanuye.seekplayer.me/#gqcci&dl=1"
+    watchLink: "https://hgcloud.to/ovw2ztj4b983",
+    downloadLink: "https://www.mediafire.com/file/8prfr6gn4ojah14/ONE+PIECE+S2+EP2.mp4/file"
   },
   {
     id: "3",
@@ -9378,12 +9378,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/ON.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "Monkey D. Luffy and his pirate crew explore a fantastical world of endless oceans and exotic islands in search of the world's ultimate treasure to become the next Pirate King.",
     year: 2026,
     interpreter: "GAHEZA SIMBA",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#hjzzl",
-    downloadLink: "https://agasobanuye.seekplayer.me/#hjzzl&dl=1"
+    watchLink: "https://hgcloud.to/dwj0thvor7bh",
+    downloadLink: "https://www.mediafire.com/file/w9l5yhqn5h8z2ic/ONE+PIECE+S2+EP3.mp4/file"
   },
   {
     id: "3",
@@ -9392,12 +9392,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/ON.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "Monkey D. Luffy and his pirate crew explore a fantastical world of endless oceans and exotic islands in search of the world's ultimate treasure to become the next Pirate King.",
     year: 2026,
     interpreter: "GAHEZA SIMBA",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#ozhhp",
-    downloadLink: "https://agasobanuye.seekplayer.me/#ozhhp&dl=1"
+    watchLink: "https://hgcloud.to/0g4xmx0vvqp1",
+    downloadLink: "https://www.mediafire.com/file/6aeg0egz64dtp6n/ONE+PIECE+S2+EP4.mp4/file"
   },
   {
     id: "3",
@@ -9406,12 +9406,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/ON.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "Monkey D. Luffy and his pirate crew explore a fantastical world of endless oceans and exotic islands in search of the world's ultimate treasure to become the next Pirate King.",
     year: 2026,
     interpreter: "GAHEZA SIMBA",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#amxl8",
-    downloadLink: "https://agasobanuye.seekplayer.me/#amxl8&dl=1"
+    watchLink: "https://hgcloud.to/0b3e791ikivc",
+    downloadLink: "https://www.mediafire.com/file/6ekmry56ymsqdpe/ONE+PIECE+SE+EP5.mp4/file"
   },
   {
     id: "3",
@@ -9420,12 +9420,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/ON.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "Monkey D. Luffy and his pirate crew explore a fantastical world of endless oceans and exotic islands in search of the world's ultimate treasure to become the next Pirate King.",
     year: 2026,
     interpreter: "GAHEZA SIMBA",
     genre: ["series"],
     watchLink: "https://agasobanuye.seekplayer.me/#l9v1g",
-    downloadLink: "https://agasobanuye.seekplayer.me/#l9v1g&dl=1"
+    downloadLink: "https://www.mediafire.com/file/i4ncseevpe677w3/ONE+PIECE+SE+EP6.mp4/file"
   },
   {
     id: "3",
@@ -9434,12 +9434,26 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "/images/ON.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "Monkey D. Luffy and his pirate crew explore a fantastical world of endless oceans and exotic islands in search of the world's ultimate treasure to become the next Pirate King.",
     year: 2026,
     interpreter: "GAHEZA SIMBA",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#n8q3q",
-    downloadLink: "https://agasobanuye.seekplayer.me/#n8q3q&dl=1"
+    watchLink: "https://hgcloud.to/7v1oiqdxsr0b",
+    downloadLink: "https://www.mediafire.com/file/f53hgpsmmeuurtd/ONE+PIECE+SE+EP7.mp4/file"
+  },
+  {
+    id: "11600",
+    title: "ONE PIECE S2EP8 FINAL",
+    type: "series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "/images/ON.jpeg",
+    description: "Monkey D. Luffy and his pirate crew explore a fantastical world of endless oceans and exotic islands in search of the world's ultimate treasure to become the next Pirate King.",
+    year: 2026,
+    interpreter: "GAHEZA SIMBA",
+    genre: ["series"],
+    watchLink: "https://hgcloud.to/ij0frd0c9rx7",
+    downloadLink: "https://www.mediafire.com/file/b2d8draimah6ken/One+Piece+S2+Ep8+Final+.mp4/file"
   },
   {
     id: "3",
