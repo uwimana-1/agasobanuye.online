@@ -1,22 +1,12 @@
-// ---------- View counts (trending popularity) ----------
-function hashStr(s) {
-    let h = 0;
-    for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
-    return h;
-}
-// Stable pseudo-baseline per movie so counts look realistic on first load
-function baseViews(movie, idx) {
-    return 400 + (hashStr((movie.title || '') + '#' + idx) % 95000);
-}
+// ---------- View counts ----------
+// Real per-device counts only: starts at 0 and increments each time a
+// user opens the movie detail page. Stored in localStorage.
 function getViewCount(idx) {
-    const m = movies[idx];
-    if (!m) return 0;
-    const extra = parseInt(localStorage.getItem('mv_views_' + idx) || '0', 10);
-    return baseViews(m, idx) + extra;
+    return parseInt(localStorage.getItem('mv_views_' + idx) || '0', 10);
 }
 function recordView(idx) {
     localStorage.setItem('mv_views_' + idx,
-        String((parseInt(localStorage.getItem('mv_views_' + idx) || '0', 10)) + 1));
+        String(getViewCount(idx) + 1));
 }
 function fmtViews(n) {
     if (n >= 1000000) return (n / 1000000).toFixed(1).replace('.0', '') + 'M';
