@@ -194,13 +194,19 @@ function renderSeries() {
         return;
     }
 
-    // Group episodes by series name, preserving first-seen order
+    // Group episodes by series name AND season - one poster per season.
+    // Episodes without a detectable season stay grouped under the base name.
     const groups = {};
     const order = [];
     seriesEpisodes.forEach(ep => {
-        const key = seriesBaseName(ep.title).toUpperCase();
+        const base = seriesBaseName(ep.title);
+        const season = parseEpisodeCode(ep.title).season || 0;
+        const key = base.toUpperCase() + '|S' + season;
         if (!groups[key]) {
-            groups[key] = { name: seriesBaseName(ep.title), episodes: [] };
+            groups[key] = {
+                name: base + (season ? ' — Season ' + season : ''),
+                episodes: []
+            };
             order.push(key);
         }
         groups[key].episodes.push(ep);
@@ -210,16 +216,9 @@ function renderSeries() {
     order.forEach(key => {
         const g = groups[key];
         const tile = document.createElement('div');
-        // One poster card per series - clicking reveals every episode
+        // One poster card per season - clicking reveals that season's episodes
         tile.className = 'movie-card series-tile';
         tile.style.cursor = 'pointer';
-
-        // Count seasons (S1, S2...) from episode titles
-        const seasons = new Set();
-        g.episodes.forEach(ep => {
-            const m = (ep.title || '').match(/S(\d+)\s*E/i);
-            if (m) seasons.add(m[1]);
-        });
 
         tile.innerHTML = `
             <div style="position: relative;">
@@ -229,7 +228,7 @@ function renderSeries() {
             </div>
             <div class="movie-card-info">
                 <div class="movie-card-title">${g.name}</div>
-                <div class="movie-card-interpreter">${seasons.size ? seasons.size + ' Season' + (seasons.size > 1 ? 's' : '') : ''} • Tap for episodes</div>
+                <div class="movie-card-interpreter">${g.episodes.length} episode${g.episodes.length > 1 ? 's' : ''} • Tap for episodes</div>
             </div>
         `;
         tile.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes));
@@ -918,9 +917,17 @@ function displayMovieDetails(movie) {
     if (epContainer) {
         const isSeries = String(movie.type || '').toLowerCase() === 'series' || isMultiPart(movie.title);
         const base = seriesBaseName(movie.title).toUpperCase();
-        const siblings = movies.filter(m =>
-            (String(m.type || '').toLowerCase() === 'series' || isMultiPart(m.title)) &&
-            seriesBaseName(m.title).toUpperCase() === base);
+        const movieSeason = parseEpisodeCode(movie.title).season;
+        const siblings = movies.filter(m => {
+            const sameWork = (String(m.type || '').toLowerCase() === 'series' || isMultiPart(m.title)) &&
+                seriesBaseName(m.title).toUpperCase() === base;
+            // When the season is detectable, only list that season's episodes
+            if (movieSeason > 0) {
+                const s = parseEpisodeCode(m.title).season;
+                return sameWork && (s === movieSeason || s === 0);
+            }
+            return sameWork;
+        });
         if (isSeries && siblings.length > 1) {
             epContainer.innerHTML = '';
             epContainer.appendChild(
