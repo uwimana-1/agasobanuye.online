@@ -21831,4 +21831,125 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/92xu0rzdzkkbu61/Santo_6_Final.mp4/file"
   },
 
+
+  {
+    id: "11517",
+    title: "SIX S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SIX.jpeg",
+    description: "As the members of the US Navy's SEAL Team Six endeavour to covertly exterminate a Taliban leader in Afghanistan, they face a hurdle when they realise a US citizen is collaborating with terrorists.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Drama", "War"],
+    watchLink: "https://hgcloud.to/g81tj6niv3t5",
+    downloadLink: "https://www.mediafire.com/file/aiu88c6jdyjkp85/Six_Ep1hd.mp4_2.mp4/file"
+  },
+
+  {
+    id: "11518",
+    title: "SIX S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SIX.jpeg",
+    description: "As the members of the US Navy's SEAL Team Six endeavour to covertly exterminate a Taliban leader in Afghanistan, they face a hurdle when they realise a US citizen is collaborating with terrorists.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Drama", "War"],
+    watchLink: "https://hgcloud.to/w9dnd5biozx2",
+    downloadLink: "https://www.mediafire.com/file/oaq64uheysy4ivo/Six_Ep2_Hd.mp4.mp4/file"
+  },
+
+  {
+    id: "11519",
+    title: "SIX S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SIX.jpeg",
+    description: "As the members of the US Navy's SEAL Team Six endeavour to covertly exterminate a Taliban leader in Afghanistan, they face a hurdle when they realise a US citizen is collaborating with terrorists.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Drama", "War"],
+    watchLink: "https://hgcloud.to/vv8e880ok213",
+    downloadLink: "https://www.mediafire.com/file/kz4in7ocpfbf4ek/Six_Ep3_Hd.mp4.mp4/file"
+  },
+
+  {
+    id: "11520",
+    title: "SIX S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SIX.jpeg",
+    description: "As the members of the US Navy's SEAL Team Six endeavour to covertly exterminate a Taliban leader in Afghanistan, they face a hurdle when they realise a US citizen is collaborating with terrorists.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Drama", "War"],
+    watchLink: "https://hgcloud.to/m3u53yp5kc94",
+    downloadLink: "https://www.mediafire.com/file/n7zy7k1a2hlvymq/Six+S01+Ep4+Hd.mp4/file"
+  },
+
+  {
+    id: "11521",
+    title: "SIX S1EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SIX.jpeg",
+    description: "As the members of the US Navy's SEAL Team Six endeavour to covertly exterminate a Taliban leader in Afghanistan, they face a hurdle when they realise a US citizen is collaborating with terrorists.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Drama", "War"],
+    watchLink: "https://hgcloud.to/ngt00ksod2zo",
+    downloadLink: "https://www.mediafire.com/file/u1qe20mvi0yj2eh/Six+S01+Ep5+Hd.mp4/file"
+  },
+
+  {
+    id: "11522",
+    title: "SIX S1EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SIX.jpeg",
+    description: "As the members of the US Navy's SEAL Team Six endeavour to covertly exterminate a Taliban leader in Afghanistan, they face a hurdle when they realise a US citizen is collaborating with terrorists.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Drama", "War"],
+    watchLink: "https://hgcloud.to/1obnkplp9tz3",
+    downloadLink: "https://www.mediafire.com/file/eizqkjjxrk20lnk/Six+S01+Ep6+Hd.mp4/file"
+  },
+
+  {
+    id: "11523",
+    title: "SIX S1EP7",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SIX.jpeg",
+    description: "As the members of the US Navy's SEAL Team Six endeavour to covertly exterminate a Taliban leader in Afghanistan, they face a hurdle when they realise a US citizen is collaborating with terrorists.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Drama", "War"],
+    watchLink: "https://hgcloud.to/3ccn3yfo2nda",
+    downloadLink: "https://www.mediafire.com/file/x6pltg02erruywq/Six+S01+Ep7+Hd.mp4/file"
+  },
+
+  {
+    id: "11524",
+    title: "SIX S1EP8",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SIX.jpeg",
+    description: "As the members of the US Navy's SEAL Team Six endeavour to covertly exterminate a Taliban leader in Afghanistan, they face a hurdle when they realise a US citizen is collaborating with terrorists.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Drama", "War"],
+    watchLink: "https://hgcloud.to/13xrddutq8j1",
+    downloadLink: "https://www.mediafire.com/file/k1g9hongv8rypew/Six+S1+Ep8+Final+Hd.mp4/file"
+  },
+
   ];
