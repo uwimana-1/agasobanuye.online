@@ -21198,4 +21198,245 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/cefm2w6qvkfx0i7/The_Oval_25_final.mp4/file"
   },
 
+
+  {
+    id: "11475",
+    title: "LET'S FIGHT GHOST S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/vpmn354lz0gq",
+    downloadLink: "https://www.mediafire.com/file/prpr93q91f4gnw0/Let,S+Fight+Ghost+Ep1+Hd.mp4/file"
+  },
+
+  {
+    id: "11476",
+    title: "LET'S FIGHT GHOST S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/mkrwrbsow7rt",
+    downloadLink: "https://www.mediafire.com/file/k0r7wkhfllotuk1/Let,S+Fight+Ghost+Ep2+Hd.mp4/file"
+  },
+
+  {
+    id: "11477",
+    title: "LET'S FIGHT GHOST S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/9vebiqxhlm8l",
+    downloadLink: "https://www.mediafire.com/file/l2lujdlo9373soy/Let,S+Fight+Ghost+Ep3+Hd.mp4/file"
+  },
+
+  {
+    id: "11478",
+    title: "LET'S FIGHT GHOST S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/n9ojqss8rz2w",
+    downloadLink: "https://www.mediafire.com/file/8ehxmjm149r6w5d/Let,S+Fight+Ghost+Ep4+Hd.mp4/file"
+  },
+
+  {
+    id: "11479",
+    title: "LET'S FIGHT GHOST S1EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/hbngl4d2c9ea",
+    downloadLink: "https://www.mediafire.com/file/7fguo14okeutqnb/Let,S+Fight+Ghost+Ep5+Hd.mp4/file"
+  },
+
+  {
+    id: "11480",
+    title: "LET'S FIGHT GHOST S1EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/5h4t2ebl0mbr",
+    downloadLink: "https://www.mediafire.com/file/2romdc3q29fskc1/Let,S+Fight+Ghost+Ep6+Hd.mp4/file"
+  },
+
+  {
+    id: "11481",
+    title: "LET'S FIGHT GHOST S1EP7",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/boutkpk1muyv",
+    downloadLink: "https://www.mediafire.com/file/re9yidx3ojomsr8/Let,S+Fight+Ghost+Ep7+Hd+1.mp4/file"
+  },
+
+  {
+    id: "11482",
+    title: "LET'S FIGHT GHOST S1EP8",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/z3okzq4hbudn",
+    downloadLink: "https://www.mediafire.com/file/rqt2xt9yfrxjwmi/Let,S+Fight+Ghost+Ep8+Hd.mp4/file"
+  },
+
+  {
+    id: "11483",
+    title: "LET'S FIGHT GHOST S1EP9",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/2ua3486p0qa8",
+    downloadLink: "https://www.mediafire.com/file/2mzhi4xrx79h5i4/Let,S+Fight+Ghost+Ep9+Hd.mp4/file"
+  },
+
+  {
+    id: "11484",
+    title: "LET'S FIGHT GHOST S1EP10",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/09pz1f0dm5bn",
+    downloadLink: "https://www.mediafire.com/file/jetfcrz1yoi8yfp/Ler%252CS_Fight_Ghost_Ep10_Hd.mp4/file"
+  },
+
+  {
+    id: "11485",
+    title: "LET'S FIGHT GHOST S1EP11",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/htmuj0w6f197",
+    downloadLink: "https://www.mediafire.com/file/xputlh1i1pds5d0/Let%252CS_Fight_Ghost_Ep11_Hd.mp4/file"
+  },
+
+  {
+    id: "11486",
+    title: "LET'S FIGHT GHOST S1EP12",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/te5fh1mxn4tn",
+    downloadLink: "https://www.mediafire.com/file/y038avgmiamxugj/Let,S+Fight+Ghost+Ep12+Hd.mp4/file"
+  },
+
+  {
+    id: "11487",
+    title: "LET'S FIGHT GHOST S1EP13",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/aoquq4q7j6tj",
+    downloadLink: "https://www.mediafire.com/file/2vk0ysfjf8pgzqt/Let,Sfight+Ghost+Ep13+Hd.mp4/file"
+  },
+
+  {
+    id: "11488",
+    title: "LET'S FIGHT GHOST S1EP14",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/ot18wf1op5uy",
+    downloadLink: "https://www.mediafire.com/file/8ovba2ansharb4r/Let%252CS_Fight_Ghost_Ep14_Hd.mp4/file"
+  },
+
+  {
+    id: "11489",
+    title: "LET'S FIGHT GHOST S1EP15",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/0uib1qfamtxh",
+    downloadLink: "https://www.mediafire.com/file/liyg1gmfmvwtq3z/Let,S+Fight+Ghost+Ep15+Hd.mp4/file"
+  },
+
+  {
+    id: "11490",
+    title: "LET'S FIGHT GHOST S1EP16",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETSFIGHTGHOST.jpeg",
+    description: "Park Bong-pal, a young exorcist, teams up with an exuberant female ghost named Hyun-Ji who helps him send other spirits to the afterlife while waiting for her turn.",
+    year: 2016,
+    interpreter: "ROCKY",
+    genre: ["Comedy", "Horror", "Romance"],
+    watchLink: "https://hgcloud.to/8u7ljnn3qiiu",
+    downloadLink: "https://www.mediafire.com/file/zsu79t7mhvrb3lj/Let,S+Fight+Gost+Ep16+Final+Hd.mp4/file"
+  },
+
   ];
