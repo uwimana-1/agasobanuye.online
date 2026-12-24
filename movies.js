@@ -7637,7 +7637,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/ANTMAN.jpeg",
+    poster: "images/ANTMAN2.jpeg",
     description: "Scott, a master thief, gains the ability to shrink in scale with the help of a futuristic suit. Now he must rise to the occasion of his superhero status and protect his secret from unsavoury elements.",
     year: 2015,
     interpreter: "SANKARA",
