@@ -14124,5 +14124,61 @@ const movies = [
     watchLink: "https://vsembed.com/hiym3",
     downloadLink: "https://vsembed.com/hiym3"
   },
+  {
+    id: "1029",
+    title: "GRISELDA EP4",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GRISELDA.jpeg",
+    description: "A fictional dramatization inspired by real events. It follows Griselda Blanco's journey from Medellin to becoming the Godmother of Miami's drug empire.",
+    year: 2024,
+    interpreter: "SIKOV",
+    genre: ["Series", "Drama", "Crime"],
+    watchLink: "https://hgcloud.to/8j7b682b4p1f",
+    downloadLink: "https://www.mediafire.com/file/ncsnk0re8qyjl4h/Griselda_Ep4_Hd.mp4/file"
+  },
+  {
+    id: "1030",
+    title: "GRISELDA EP5",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GRISELDA.jpeg",
+    description: "A fictional dramatization inspired by real events. It follows Griselda Blanco's journey from Medellin to becoming the Godmother of Miami's drug empire.",
+    year: 2024,
+    interpreter: "SIKOV",
+    genre: ["Series", "Drama", "Crime"],
+    watchLink: "https://hgcloud.to/0557yd63vvpy",
+    downloadLink: "https://www.mediafire.com/file/fauye1yxruxevdg/griselda_5hd_1.mp4/file"
+  },
+  {
+    id: "1031",
+    title: "GRISELDA EP6",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GRISELDA.jpeg",
+    description: "A fictional dramatization inspired by real events. It follows Griselda Blanco's journey from Medellin to becoming the Godmother of Miami's drug empire.",
+    year: 2024,
+    interpreter: "SIKOV",
+    genre: ["Series", "Drama", "Crime"],
+    watchLink: "https://hgcloud.to/hq7tyztww93f",
+    downloadLink: "https://www.mediafire.com/file/dp1bgb8dvw8bd09/griselda_6_final.mp4/file"
+  },
+  {
+    id: "1032",
+    title: "HERCULES",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HERCULES.jpeg",
+    description: "The governor of Thrace and his daughter request Hercules, a famous wandering mercenary accompanied by his loyal followers, to enable them to trounce a cruel warlord. The task is full of pitfalls.",
+    year: 2014,
+    interpreter: "GAHEZA SIMBA",
+    genre: ["Action", "Adventure"],
+    watchLink: "https://vsembed.com/7k818",
+    downloadLink: "https://www.mediafire.com/file/7nmmtic4nklvz2k/Hercules+Hd.mp4/file"
+  },
 
   ];
