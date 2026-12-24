@@ -1,3 +1,9 @@
+// Preferred URL for watching: a direct video file (directLink/videoLink)
+// skips the third-party player page and its ads entirely.
+function watchUrl(movie) {
+    return (movie && (movie.directLink || movie.videoLink || movie.watchLink)) || '';
+}
+
 // Open a link in a new tab. If the browser blocks popups, fall back to
 // navigating in the same tab so the button ALWAYS works.
 function openLink(url) {
@@ -117,7 +123,7 @@ function renderHero() {
                 <div class="hero-meta">${m.interpreter || ''}${m.year ? ' • ' + m.year : ''}${m.genre && m.genre.length ? ' • ' + m.genre.join(', ') : ''}</div>
                 ${m.description ? `<p class="hero-desc">${m.description}</p>` : ''}
                 <div class="hero-actions">
-                    ${m.watchLink ? `<a class="watch-btn" href="${m.watchLink}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch Now</a>` : ''}
+                    ${watchUrl(m) ? `<a class="watch-btn" href="${watchUrl(m)}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch Now</a>` : ''}
                     ${m.downloadLink ? `<a class="download-btn" href="${m.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>` : ''}
                     ${m.trailerLink ? `<a class="trailer-btn" href="${m.trailerLink}" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Trailer</a>` : ''}
                 </div>
@@ -753,8 +759,8 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
         const seasonTag = code.season && code.season > 1 ? ` (Season ${code.season})` : '';
 
         row.title = ep.title;
-        const watchBtn = ep.watchLink
-            ? `<a class="watch-btn" href="${ep.watchLink}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch</a>`
+        const watchBtn = watchUrl(ep)
+            ? `<a class="watch-btn" href="${watchUrl(ep)}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch</a>`
             : `<span class="watch-btn disabled" title="Watch link unavailable"><i class="fas fa-play"></i> Watch</span>`;
         const dlBtn = ep.downloadLink
             ? `<a class="download-btn" href="${ep.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>`
@@ -967,8 +973,9 @@ function setupMovieActions(movie) {
     const downloadBtn = document.getElementById('download-btn');
 
     if (watchBtn) {
-        if (movie && movie.watchLink) {
-            watchBtn.href = movie.watchLink;
+        const wUrl = watchUrl(movie);
+        if (wUrl) {
+            watchBtn.href = wUrl;
         } else {
             watchBtn.removeAttribute('href');
             watchBtn.style.opacity = '0.5';
