@@ -14573,6 +14573,48 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/ouzzvgmjpz6v54z/DOING+LIFE+__.mp4/file"
   },
   {
+    id: "10420",
+    title: "STEP UP ALL IN PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/STEPUP.jpeg",
+    description: "Sean finally gets an opportunity to participate in an upcoming dance contest after facing much adversity. He teams up with two talented dancers and his old crew to win the competition.",
+    year: 2017,
+    interpreter: "SANKARA",
+    genre: ["Romance", "Music", "Drama"],
+    watchLink: "https://hgcloud.to/ayqzz0vgvkta",
+    downloadLink: "https://www.mediafire.com/file/qvtq7ltyq8nzoez/Step_Up_All_In_A_Hd.mp4/file"
+  },
+  {
+    id: "10421",
+    title: "STEP UP ALL IN PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/STEPUP.jpeg",
+    description: "Sean finally gets an opportunity to participate in an upcoming dance contest after facing much adversity. He teams up with two talented dancers and his old crew to win the competition.",
+    year: 2017,
+    interpreter: "SANKARA",
+    genre: ["Romance", "Music", "Drama"],
+    watchLink: "https://hgcloud.to/wrywb7q7il2z",
+    downloadLink: "https://www.mediafire.com/file/qkt6jdjbb6ay72s/Step+Up+All+In+B+Hd.mp4/file"
+  },
+  {
+    id: "10422",
+    title: "FIFTY SHADES FREED",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FIFTYSHADES.jpeg",
+    description: "Anastasia and Christian, a newly-married couple, look forward to spending their life together. However, Jack Hyde, Anastasia's former boss, poses a threat to their relationship.",
+    year: 2018,
+    interpreter: "PK",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://hgcloud.to/kjtq8kes5jsf",
+    downloadLink: "https://www.mediafire.com/file/2z5h5dwm43clqq4/Watch_Fifty_Shades_Freed_Hd.mp4/file"
+  },
+  {
     id: "10419",
     title: "FRIENDS SEX AND GAMES S1EP1",
     type: "Series",
