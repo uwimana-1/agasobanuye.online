@@ -14629,6 +14629,34 @@ const movies = [
     downloadLink: "https://hgcloud.to/eoa6yohtnzgv"
   },
   {
+    id: "10424",
+    title: "STEP UP REVOLUTION PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/STEPUPREV.jpeg",
+    description: "Emily, an aspiring dancer, falls in love with Sean, a choreographer who leads a crew in a series of flash mobs to protest the development of their neighbourhood, which is proposed by a businessman.",
+    year: 2012,
+    interpreter: "SANKARA",
+    genre: ["Romance", "Music", "Drama"],
+    watchLink: "https://hgcloud.to/178sowruz287",
+    downloadLink: "https://www.mediafire.com/file/hhl0s3rp3epik8s/Step_Up_Revolution_4_A_Hd.mp4/file"
+  },
+  {
+    id: "10425",
+    title: "STEP UP REVOLUTION PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/STEPUPREV.jpeg",
+    description: "Emily, an aspiring dancer, falls in love with Sean, a choreographer who leads a crew in a series of flash mobs to protest the development of their neighbourhood, which is proposed by a businessman.",
+    year: 2012,
+    interpreter: "SANKARA",
+    genre: ["Romance", "Music", "Drama"],
+    watchLink: "https://hgcloud.to/e8ho8phbjuaj",
+    downloadLink: "https://www.mediafire.com/file/8fxv4gsutvg5ybi/Step_Up_Revolution_4_B_Hd.mp4/file"
+  },
+  {
     id: "10419",
     title: "FRIENDS SEX AND GAMES S1EP1",
     type: "Series",
