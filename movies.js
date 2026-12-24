@@ -14685,6 +14685,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/cbc1i4sylr8i61q/BAD+SISTER.mp4/file"
   },
   {
+    id: "10428",
+    title: "FIFTY SHADES OF GREY",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FIFTYGREY.jpeg",
+    description: "Ana, a college student, interviews an enigmatic billionaire entrepreneur, Christian, for her campus' periodical. A steamy sadomasochistic affair starts between the two, whose roots lie in his past.",
+    year: 2015,
+    interpreter: "PK",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://hgcloud.to/ivfxc0cta24w",
+    downloadLink: "https://www.mediafire.com/file/lmlzjjr8rmw5ei9/Fifty_Shades_Of_Grey_Hd.mp4/file"
+  },
+  {
     id: "10419",
     title: "FRIENDS SEX AND GAMES S1EP1",
     type: "Series",
