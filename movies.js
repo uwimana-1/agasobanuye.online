@@ -15628,5 +15628,33 @@ const movies = [
     watchLink: "https://hgcloud.to/v5dzxyz5aoud",
     downloadLink: "https://www.mediafire.com/file/5zwng187l6hcpin/Tunnel_Ep16_Final_Hd_Mp4.mp4/file"
   },
+  {
+    id: "11659",
+    title: "DRISHYAM 1 PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DRISHYAM2B.jpeg",
+    description: "When the disappearance of a policewoman's son threatens to ruin Vijay's family, he leaves no stone unturned in order to shield his family.",
+    year: 2015,
+    interpreter: "ROCKY",
+    genre: ["Thriller", "Mystery"],
+    watchLink: "https://hgcloud.to/iayj0omv3e9u",
+    downloadLink: "https://www.mediafire.com/file/d1915qs1xe6y6vy/Drishyama+HHhD.mp4/file"
+  },
+  {
+    id: "11660",
+    title: "DRISHYAM 1 PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DRISHYAM2B.jpeg",
+    description: "When the disappearance of a policewoman's son threatens to ruin Vijay's family, he leaves no stone unturned in order to shield his family.",
+    year: 2015,
+    interpreter: "ROCKY",
+    genre: ["Thriller", "Mystery"],
+    watchLink: "https://hgcloud.to/t27li1qdbh8x",
+    downloadLink: "https://www.mediafire.com/file/l0p3k4l4hhlvbir/Drishyam+B+HHd.mp4/file"
+  },
 
   ];
