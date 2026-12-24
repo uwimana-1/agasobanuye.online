@@ -4949,12 +4949,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/DRISHYAM2B.jpeg",
-    description: "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
+    description: "In the final chapter of the Drishyam trilogy, Vijay Salgaonkar faces one last threat as the police close in on the secret he has protected for years.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Thriller", "Mystery", "Indian"],
-    watchLink: "https://drive.google.com/file/d/1PviSGYgWXg3UliiRrCbBH-JPNAmubWjg/view",
-    downloadLink: "https://drive.google.com/uc?export=download&id=1PviSGYgWXg3UliiRrCbBH-JPNAmubWjg"
+    watchLink: "https://hgcloud.to/ubhuy24psxi5",
+    downloadLink: "https://www.mediafire.com/file/bfyredtazsm95hi/Drishyam+3A+.mp4/file"
   },
   {
     id: "934",
@@ -4963,12 +4963,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/DRISHYAM2B.jpeg",
-    description: "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
+    description: "In the final chapter of the Drishyam trilogy, Vijay Salgaonkar faces one last threat as the police close in on the secret he has protected for years.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Thriller", "Mystery", "Indian"],
-    watchLink: "https://drive.google.com/file/d/1odCZdHDS0AKktmhIRinonsKomNzdgHEv/view",
-    downloadLink: "https://drive.google.com/uc?export=download&id=1odCZdHDS0AKktmhIRinonsKomNzdgHEv"
+    watchLink: "https://hgcloud.to/96hkh9g7ias2",
+    downloadLink: "https://www.mediafire.com/file/yk7i20ba9itq140/Drishyam+3B+.mp4/file"
   },
   {
     id: "935",
