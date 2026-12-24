@@ -8033,12 +8033,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#wx9ay",
-    downloadLink: "https://agasobanuye.seekplayer.me/#wx9ay&dl=1"
+    watchLink: "https://hgcloud.to/plioojts0ec7",
+    downloadLink: "https://www.mediafire.com/file/7anwuvcl2uthl9h/Legend_Of_The_Blue_Sae_Ep1_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8047,12 +8047,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#pyhik",
-    downloadLink: "https://agasobanuye.seekplayer.me/#pyhik&dl=1"
+    watchLink: "https://hgcloud.to/hpu7hx2uelmc",
+    downloadLink: "https://www.mediafire.com/file/uxpqepjz916tlv3/Legend_Of_The_Blue_Sea_Ep2_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8061,12 +8061,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#56f11",
-    downloadLink: "https://agasobanuye.seekplayer.me/#56f11&dl=1"
+    watchLink: "https://hgcloud.to/0rxo3vk9ry74",
+    downloadLink: "https://www.mediafire.com/file/qbqoxeu1wkp96kh/Legend_Of_The_Blue_Sea_Ep3_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8075,12 +8075,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#8avwn",
-    downloadLink: "https://agasobanuye.seekplayer.me/#8avwn&dl=1"
+    watchLink: "https://hgcloud.to/oy3s6kazgxbz",
+    downloadLink: "https://www.mediafire.com/file/k8c1g6ftb2pvreg/Legend_Of_The_Blue_Sea_Ep4_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8089,12 +8089,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#hjrz8",
-    downloadLink: "https://agasobanuye.seekplayer.me/#hjrz8&dl=1"
+    watchLink: "https://hgcloud.to/oksxx9tde57x",
+    downloadLink: "https://www.mediafire.com/file/idaqhncz243brw2/Legend_Of_The_Blue_Sea_Ep5_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8103,12 +8103,26 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#1lppg",
-    downloadLink: "https://agasobanuye.seekplayer.me/#1lppg&dl=1"
+    watchLink: "https://hgcloud.to/vsf1sxqli2wu",
+    downloadLink: "https://www.mediafire.com/file/n63aj4t0p3a0g53/Legend_Of_The_Blue_Sea_Ep6_Hd_Mp4.mp4/file"
+  },
+  {
+    id: "11596",
+    title: "THE_LEGEND_OF_BLUE_SEA_S1EP7",
+    type: "series",
+    isFeatured: false,
+    isPopular: true,
+    poster: "/images/SEA.jpeg",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["series"],
+    watchLink: "https://hgcloud.to/b2waxlywn8fh",
+    downloadLink: "https://www.mediafire.com/file/w7hw7h4qm4k9u0b/Legend_Of_The_Blue_Sea_Ep7_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8117,12 +8131,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#8avnv",
-    downloadLink: "https://agasobanuye.seekplayer.me/#8avnv&dl=1"
+    watchLink: "https://hgcloud.to/y7pytxbyne3y",
+    downloadLink: "https://www.mediafire.com/file/jk87f761ea3bbws/Legend_Of_The_Blue_Sea_Ep8_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8131,12 +8145,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#1lpbo",
-    downloadLink: "https://agasobanuye.seekplayer.me/#1lpbo&dl=1"
+    watchLink: "https://hgcloud.to/llqyrew6ddyl",
+    downloadLink: "https://www.mediafire.com/file/w05agrg7pq3cba7/Legend_Of_The_Blue_Sea_Ep9_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8145,12 +8159,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#3pqzx",
-    downloadLink: "https://agasobanuye.seekplayer.me/#3pqzx&dl=1"
+    watchLink: "https://hgcloud.to/sq8ro1v19wx9",
+    downloadLink: "https://www.mediafire.com/file/vxaoae28g68oxmc/Legend_Of_The_Blue_Sea_Ep10_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8159,12 +8173,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#ibzfi",
-    downloadLink: "https://agasobanuye.seekplayer.me/#ibzfi&dl=1"
+    watchLink: "https://hgcloud.to/2ar0826j03cm",
+    downloadLink: "https://www.mediafire.com/file/esw1oa1abs45xs9/Legend_Of_The_Blue_Sea_Ep11_Hurt.mp4/file"
   },
   {
     id: "4",
@@ -8173,12 +8187,26 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#6viip",
-    downloadLink: "https://agasobanuye.seekplayer.me/#6viip&dl=1"
+    watchLink: "https://hgcloud.to/a1knevgls2zt",
+    downloadLink: "https://www.mediafire.com/file/1ba224utg0uyrzk/Legend_Of_The_Blue_Sea_Ep12_Sweet.mp4/file"
+  },
+  {
+    id: "11597",
+    title: "THE_LEGEND_OF_BLUE_SEA_S1EP13",
+    type: "series",
+    isFeatured: false,
+    isPopular: true,
+    poster: "/images/SEA.jpeg",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["series"],
+    watchLink: "https://hgcloud.to/g6n5oizol5ye",
+    downloadLink: ""
   },
   {
     id: "4",
@@ -8187,12 +8215,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#codfa",
-    downloadLink: "https://agasobanuye.seekplayer.me/#codfa&dl=1"
+    watchLink: "https://hgcloud.to/a1vbrrcx6fvk",
+    downloadLink: "https://www.mediafire.com/file/idwqqiqmncn5tpq/Legend_Of_Blue_Sea_Ep14_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8201,12 +8229,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#ku113",
-    downloadLink: "https://agasobanuye.seekplayer.me/#ku113&dl=1"
+    watchLink: "https://hgcloud.to/xbii7cdwwpxp",
+    downloadLink: "https://www.mediafire.com/file/k5awq276zx4wgpo/Legend_Of_The_Blue_Sea_Ep15.mp4/file"
   },
   {
     id: "4",
@@ -8215,12 +8243,26 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#pyh58",
-    downloadLink: "https://agasobanuye.seekplayer.me/#pyh58&dl=1"
+    watchLink: "https://hgcloud.to/6j1ab19ueg3p",
+    downloadLink: "https://www.mediafire.com/file/fsl1mske3yrdgc8/Legend_Of_T_He_Blue_Sea_Ep16_Hd_Mp4.mp4/file"
+  },
+  {
+    id: "11598",
+    title: "THE_LEGEND_OF_BLUE_SEA_S1EP17",
+    type: "series",
+    isFeatured: false,
+    isPopular: true,
+    poster: "/images/SEA.jpeg",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["series"],
+    watchLink: "https://hgcloud.to/88wa2w04q6gc",
+    downloadLink: "https://www.mediafire.com/file/1mj3gm4z97hibdi/Legend_Of_The_Blue_Sea_Ep17_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
@@ -8229,12 +8271,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#6vi3j",
-    downloadLink: "https://agasobanuye.seekplayer.me/#6vi3j&dl=1"
+    watchLink: "https://hgcloud.to/ircznqff3jn5",
+    downloadLink: "https://www.mediafire.com/file/vsclwh76efaen77/Legend_of_the_blue_sea_ep18.mp4/file"
   },
   {
     id: "4",
@@ -8243,26 +8285,26 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#hjrr3",
-    downloadLink: "https://agasobanuye.seekplayer.me/#hjrr3&dl=1"
+    watchLink: "https://hgcloud.to/wblefxpqr8fs",
+    downloadLink: "https://www.mediafire.com/file/l0e8875le02wn12/Legend_Of_The_Blue_Sea_Ep19_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
-    title: "THE_LEGEND_OF_BLUE_SEA_S1EP2O FINAL",
+    title: "THE_LEGEND_OF_BLUE_SEA_S1EP20 FINAL",
     type: "series",
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEA.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "A mermaid, Se-hwa, starts following a con man, Joon-jae, who initially helps her out. However, while she tries to adapt to the human world, she finds herself falling in love with him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#n86aj",
-    downloadLink: "https://agasobanuye.seekplayer.me/#n86aj&dl=1"
+    watchLink: "https://hgcloud.to/cam5dzf32j1l",
+    downloadLink: "https://www.mediafire.com/file/74blher9sqbhewy/Legend_Of_T_He_Blue_Sea_Ep20_Final_Hd_Mp4.mp4/file"
   },
   {
     id: "4",
