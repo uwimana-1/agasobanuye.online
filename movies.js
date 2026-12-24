@@ -7326,7 +7326,7 @@ const movies = [
     type: "HORROR",
     isFeatured: true,
     isPopular: true,
-    poster: "images/EVILDEADBURN.jpeg",
+    poster: "images/EVILDEADBURN2.jpeg",
     description: "After the loss of her husband, a grieving woman seeks solace with her in-laws at their secluded family home. However, it soon becomes a reunion from hell as the Book of the Dead unleashes demonic forces that transform them into Deadites one by one.",
     year: 2026,
     interpreter: "SANKARA",
