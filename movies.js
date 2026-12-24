@@ -12096,6 +12096,20 @@ const movies = [
     watchLink: "https://agasobanuye.seekplayer.me/#b158b",
     downloadLink: "https://agasobanuye.seekplayer.me/#b158b&dl=1"
   },
+  {
+    id: "862",
+    title: "THE MANIPULATED EP9",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MANIPULATED.jpeg",
+    description: "Episode 9 of The Manipulated.",
+    year: 2025,
+    interpreter: "ROCKY",
+    genre: ["Series"],
+    watchLink: "https://www.mediafire.com/file/2ttou1ijohs8zlg/The_Manipulated_Ep9_2025.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/2ttou1ijohs8zlg/The_Manipulated_Ep9_2025.mp4/file"
+  },
 
 
   ];
