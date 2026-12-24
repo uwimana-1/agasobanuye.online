@@ -13439,6 +13439,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/a7gqap1w0r9ltej/Dune_Part_One_B.mp4/file"
   },
   {
+    id: "1024",
+    title: "RED ONE",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/REDONE.jpeg",
+    description: "When a villain kidnaps Santa Claus from the North Pole, an E.L.F. (Extremely Large and Formidable) operative joins forces with the world's most accomplished tracker to find him and save Christmas.",
+    year: 2024,
+    interpreter: "ROCKY",
+    genre: ["Action", "Adventure", "Comedy"],
+    watchLink: "https://iplayerhls.com/clg1dgvz2rkb",
+    downloadLink: "https://www.mediafire.com/file/qyfs6khoq33kl0t/RED_ONE_ROCKY.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
