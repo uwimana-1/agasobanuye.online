@@ -14615,6 +14615,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/2z5h5dwm43clqq4/Watch_Fifty_Shades_Freed_Hd.mp4/file"
   },
   {
+    id: "10423",
+    title: "FIFTY SHADES DARKER",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FIFTYDARKER.jpeg",
+    description: "Christian Grey starts getting nightmares after Anastasia Steele leaves him. While he tries to get her back into his life, Jack Hyde, Ana's editor, and Leila, a former submissive, create problems.",
+    year: 2017,
+    interpreter: "PK",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://hgcloud.to/eoa6yohtnzgv",
+    downloadLink: "https://hgcloud.to/eoa6yohtnzgv"
+  },
+  {
     id: "10419",
     title: "FRIENDS SEX AND GAMES S1EP1",
     type: "Series",
