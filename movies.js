@@ -23070,4 +23070,636 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/53y00v2cqbgpzxi/Vampire_dieries_S1_Ep22.mp4/file"
   },
 
+  
+
+  {
+    id: "11601",
+    title: "CHILDREN OF SISTERS S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/lbpj685ilv7cbaw/Children+Of+Sister+Ep+S01e01.mp4/file"
+  },
+
+  {
+    id: "11602",
+    title: "CHILDREN OF SISTERS S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/w9vmc35v3z0l",
+    downloadLink: "https://www.mediafire.com/file/nqqxxi74e72cvz2/Children_Of_Sister_Ep_S01e02.mp4/file"
+  },
+
+  {
+    id: "11603",
+    title: "CHILDREN OF SISTERS S1EP3A",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/tnvneyz2okjg",
+    downloadLink: "https://www.mediafire.com/file/o4khlg7hi4xt8pl/Children_Of_Sister_Ep_S01e03a.mp4/file"
+  },
+
+  {
+    id: "11604",
+    title: "CHILDREN OF SISTERS S1EP3B",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/og5s73wvf58v",
+    downloadLink: "https://www.mediafire.com/file/ib2qjl4v7oj4co7/Children_Of_Sister_Ep_S01e03b.mp4/file"
+  },
+
+  {
+    id: "11605",
+    title: "CHILDREN OF SISTERS S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/adgvb44ouo6o",
+    downloadLink: "https://www.mediafire.com/file/cfzn1owyu6nm2po/Children_Of_Sister_Ep_S01e04.mp4/file"
+  },
+
+  {
+    id: "11606",
+    title: "CHILDREN OF SISTERS S1EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/o748dih0c581",
+    downloadLink: "https://www.mediafire.com/file/fkvtzb3jy3cxluw/Children_Of_Sister_Ep_S01e05.mp4/file"
+  },
+
+  {
+    id: "11607",
+    title: "CHILDREN OF SISTERS S1EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/dqmz86cz5lus",
+    downloadLink: "https://www.mediafire.com/file/pp438s6cjip2z4j/Children_Of_Sister_Ep_S01e06.mp4/file"
+  },
+
+  {
+    id: "11608",
+    title: "CHILDREN OF SISTERS S1EP7",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/pbzav3uv5vpk",
+    downloadLink: "https://www.mediafire.com/file/lg8zmyxnm7rkshz/Children_Of_Sister_Ep_S01e07.mp4/file"
+  },
+
+  {
+    id: "11609",
+    title: "CHILDREN OF SISTERS S1EP8",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/shainkg6poso",
+    downloadLink: "https://www.mediafire.com/file/s47mu5ysmshwdzz/Children_Of_Sister_Ep_S01e08.mp4/file"
+  },
+
+  {
+    id: "11610",
+    title: "CHILDREN OF SISTERS S1EP9",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/wkcz3bv6twx8",
+    downloadLink: "https://www.mediafire.com/file/19pmdhjiw7yncod/Children_Of_Sister_Ep_S01e09.mp4/file"
+  },
+
+  {
+    id: "11611",
+    title: "CHILDREN OF SISTERS S1EP10",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/bucq9zz6jbe4",
+    downloadLink: "https://www.mediafire.com/file/t44hpzhguiopduj/Children_Of_Sister_Ep_S01e10.mp4/file"
+  },
+
+  {
+    id: "11612",
+    title: "CHILDREN OF SISTERS S1EP11",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/9pz4ukgpy51i",
+    downloadLink: "https://www.mediafire.com/file/iadg6td81xj5bzw/Children_Of_Sisters_S01e11.mp4/file"
+  },
+
+  {
+    id: "11613",
+    title: "CHILDREN OF SISTERS S1EP12",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/9k2t6qkxwyj2",
+    downloadLink: "https://www.mediafire.com/file/ol8e24pv3cobrxy/Children_Of_Sisters_S01e12..mp4/file"
+  },
+
+  {
+    id: "11614",
+    title: "CHILDREN OF SISTERS S1EP13",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/3h3z0vqfpyo4",
+    downloadLink: "https://www.mediafire.com/file/ufd1hp6tzs3vi5r/Children_Of_Sisters_S01e13.mp4/file"
+  },
+
+  {
+    id: "11615",
+    title: "CHILDREN OF SISTERS S1EP14",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/9hr3a1w7n9jf",
+    downloadLink: "https://www.mediafire.com/file/b54774ba3lokc7e/Children_Of_Sisters_S01e14.mp4/file"
+  },
+
+  {
+    id: "11616",
+    title: "CHILDREN OF SISTERS S1EP15",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/y7mhya839r60",
+    downloadLink: "https://www.mediafire.com/file/ylrx5x1jpf4wm88/Children_Of_Sister_S01e15.mp4/file"
+  },
+
+  {
+    id: "11617",
+    title: "CHILDREN OF SISTERS S1EP16",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/hfk5swaklzc3",
+    downloadLink: "https://www.mediafire.com/file/ttgphnvezyj54l7/Children+Of+Sister+S01e16.mp4/file"
+  },
+
+  {
+    id: "11618",
+    title: "CHILDREN OF SISTERS S1EP17",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/qdxtzqscgksq",
+    downloadLink: "https://www.mediafire.com/file/ysvigqba21ud9lp/Children+Of+Sister+S01e17.mp4/file"
+  },
+
+  {
+    id: "11619",
+    title: "CHILDREN OF SISTERS S1EP18",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/oq34evuaqvb4",
+    downloadLink: "https://www.mediafire.com/file/8xv6najdmb1jta7/Children+Of+Sister+S01e18.mp4/file"
+  },
+
+  {
+    id: "11620",
+    title: "CHILDREN OF SISTERS S1EP19",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/yj4yopowrpt3",
+    downloadLink: "https://www.mediafire.com/file/s9tzs0bt8iqm6ek/Children+Of+Sister+S01e19.mp4/file"
+  },
+
+  {
+    id: "11621",
+    title: "CHILDREN OF SISTERS S1EP20",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/fy6g5gtjji97",
+    downloadLink: "https://www.mediafire.com/file/osczmazcsbuim4k/Children+Of+Sister+S01e20.mp4/file"
+  },
+
+  {
+    id: "11622",
+    title: "CHILDREN OF SISTERS S1EP21",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/xougx795ikfp",
+    downloadLink: "https://www.mediafire.com/file/in848o9m1r1lw12/Children_Of_Sister_Ep_S01e21.mp4/file"
+  },
+
+  {
+    id: "11623",
+    title: "CHILDREN OF SISTERS S1EP22",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/k8ywdta1ze8n",
+    downloadLink: "https://www.mediafire.com/file/ipbr5w9lzu3wo9b/Children_Of_Sister_Ep_S01e22.mp4/file"
+  },
+
+  {
+    id: "11624",
+    title: "CHILDREN OF SISTERS S1EP23",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/nxkc83cxpjwl",
+    downloadLink: "https://www.mediafire.com/file/hj87th46qy0p7hb/Children_Of_Sister_Ep_S01e23.mp4/file"
+  },
+
+  {
+    id: "11625",
+    title: "CHILDREN OF SISTERS S1EP24",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/kfphbwnp917b",
+    downloadLink: "https://www.mediafire.com/file/kfnhqu66x4hmu42/Children_Of_Sister_Ep_S01e24.mp4/file"
+  },
+
+  {
+    id: "11626",
+    title: "CHILDREN OF SISTERS S1EP25",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/c9bwgpv5wuz8",
+    downloadLink: "https://www.mediafire.com/file/mfsq48a6evtvmdw/Children_Of_Sister_Ep_S01e25.mp4/file"
+  },
+
+  {
+    id: "11627",
+    title: "CHILDREN OF SISTERS S1EP26",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/jsujcp112ne7",
+    downloadLink: "https://www.mediafire.com/file/eoyksa41755rtsq/Children_Of_Sister_Ep_S01e26.mp4/file"
+  },
+
+  {
+    id: "11628",
+    title: "CHILDREN OF SISTERS S1EP27",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/pudw54mqxxyu",
+    downloadLink: "https://www.mediafire.com/file/4srkxhqpr6lrboh/Children_Of_Sister_Ep_S01e27.mp4/file"
+  },
+
+  {
+    id: "11629",
+    title: "CHILDREN OF SISTERS S1EP28",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/4py5wtm67w8e",
+    downloadLink: "https://www.mediafire.com/file/pzn1jwjgxf0vxdm/Children_Of_Sister_Ep_S01e28.mp4/file"
+  },
+
+  {
+    id: "11630",
+    title: "CHILDREN OF SISTERS S1EP29",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/6ymy60oztukg",
+    downloadLink: "https://www.mediafire.com/file/m5y5ery2rw3tbop/Children_Of_Sister_Ep_S01e29.mp4/file"
+  },
+
+  {
+    id: "11631",
+    title: "CHILDREN OF SISTERS S1EP30",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/jt1p71nuyp64",
+    downloadLink: "https://www.mediafire.com/file/6hnkgun91418a5r/Children_Of_Sister_S01e30.mp4/file"
+  },
+
+  {
+    id: "11632",
+    title: "CHILDREN OF SISTERS S1EP31",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/v770hymaqwhj",
+    downloadLink: "https://www.mediafire.com/file/grh5m889218miv4/Children_Of_Sister_Ep_S01e31.mp4/file"
+  },
+
+  {
+    id: "11633",
+    title: "CHILDREN OF SISTERS S1EP32",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/wvs01hziyq4w",
+    downloadLink: "https://www.mediafire.com/file/op5j2hfqg1dceal/Children_Of_Sister_S01e32.mp4/file"
+  },
+
+  {
+    id: "11634",
+    title: "CHILDREN OF SISTERS S1EP33",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/oyt1ltqnya8a",
+    downloadLink: "https://www.mediafire.com/file/mndmn52p8j8tdu7/Children_Of_Sister_S01e33.mp4/file"
+  },
+
+  {
+    id: "11635",
+    title: "CHILDREN OF SISTERS S1EP34",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/58xzhwim5ne6",
+    downloadLink: "https://www.mediafire.com/file/ukz3z3scyoo5h09/Children_Of_Sister_S01e34.mp4/file"
+  },
+
+  {
+    id: "11636",
+    title: "CHILDREN OF SISTERS S1EP35",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/s85jhq1tnj9f",
+    downloadLink: "https://www.mediafire.com/file/hu7fu4o4co3ww37/Children_Of_Sister_S01e35.mp4/file"
+  },
+
+  {
+    id: "11637",
+    title: "CHILDREN OF SISTERS S1EP36",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/8g5tozn3leau",
+    downloadLink: "https://www.mediafire.com/file/d9e58kzuz2h8jnh/Children_Of_Sister_S01e36.mp4/file"
+  },
+
+  {
+    id: "11638",
+    title: "CHILDREN OF SISTERS S1EP37",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/sz493rngx4bw",
+    downloadLink: "https://www.mediafire.com/file/hu4vmn19qm95qds/Children_Of_Sister_S01e37.mp4/file"
+  },
+
+  {
+    id: "11639",
+    title: "CHILDREN OF SISTERS S1EP38",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/yhdyz6sz47be",
+    downloadLink: "https://www.mediafire.com/file/jabwz61u1424rgs/Children_Of_Sister_S01e38.mp4/file"
+  },
+
+  {
+    id: "11640",
+    title: "CHILDREN OF SISTERS S1EP39",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/1jye7lyx9tr9",
+    downloadLink: "https://www.mediafire.com/file/3cbdh8zmd2123bw/Children_Of_Sister_S01e39.mp4/file"
+  },
+
+  {
+    id: "11641",
+    title: "CHILDREN OF SISTERS S1EP40",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/fbi5z2el72b0",
+    downloadLink: "https://www.mediafire.com/file/y28k5jyswrlaol8/Children_Of_Sister_S01e40.mp4/file"
+  },
+
+  {
+    id: "11642",
+    title: "CHILDREN OF SISTERS S1EP41 FINAL",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS2019.jpeg",
+    description: "A Turkish family drama about two sisters whose lives, and those of their children, become entangled through love, rivalry and long-buried family secrets.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/5cfzxu7runpl",
+    downloadLink: "https://www.mediafire.com/file/10r478opep87ykm/Children_Of_Sister_S01e41.mp4/file"
+  },
+
   ];
