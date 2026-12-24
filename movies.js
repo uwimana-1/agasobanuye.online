@@ -22412,4 +22412,275 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/2196hvyobjugjkj/Game_Of_Throne_S6_Ep10_Final.mp4/file"
   },
 
+
+  {
+    id: "11556",
+    title: "SMALLVILLE SEASON 1 S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/baaze3gxsg9e",
+    downloadLink: "https://www.mediafire.com/file/z83vd3fuldl5mkd/Smallville_S01_Ep1_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11557",
+    title: "SMALLVILLE SEASON 1 S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/umysrnz7s084",
+    downloadLink: "https://www.mediafire.com/file/v035jahahrbzl2g/Smallville_S01_Ep2_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11558",
+    title: "SMALLVILLE SEASON 1 S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/740sifhu7fvn",
+    downloadLink: "https://www.mediafire.com/file/0klgqdbjmhmxxqp/Smallville_S01_Ep3_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11559",
+    title: "SMALLVILLE SEASON 1 S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/qpba6h30bb70",
+    downloadLink: "https://www.mediafire.com/file/4exm91tzkqjy5y2/Smallville_S01_Ep4_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11560",
+    title: "SMALLVILLE SEASON 1 S1EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/cg0q6iaoivl9",
+    downloadLink: "https://www.mediafire.com/file/t9hd290m8fmc5mu/Smallville_S01_Ep5_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11561",
+    title: "SMALLVILLE SEASON 1 S1EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/4jcf7sq3mtpi",
+    downloadLink: "https://www.mediafire.com/file/ep8eai0kwm80zw1/Smallville_S01_Ep6_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11562",
+    title: "SMALLVILLE SEASON 1 S1EP7",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/qwubsroho1o9",
+    downloadLink: "https://www.mediafire.com/file/dadw57zz1nsmlxg/Smallville_S01_Ep7_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11563",
+    title: "SMALLVILLE SEASON 1 S1EP8",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/5zni6jq5rhai",
+    downloadLink: "https://www.mediafire.com/file/zzk6qjx140v3i1j/Smallville_S01_Ep8_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11564",
+    title: "SMALLVILLE SEASON 1 S1EP9",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/bnkt2kdamgb9",
+    downloadLink: "https://www.mediafire.com/file/ygxdws7gnlagrvg/Smallville_S01_Ep9_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11565",
+    title: "SMALLVILLE SEASON 1 S1EP10",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/yqdl9xemr281",
+    downloadLink: "https://www.mediafire.com/file/fig54f06rgh7tuu/Smallville_S01_Ep10_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11566",
+    title: "SMALLVILLE SEASON 1 S1EP11",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/fuctrzl0hbvl",
+    downloadLink: "https://www.mediafire.com/file/4pa2qkz6vtiaf8w/Smallville_S01_Ep11_Mp4.mp4/file"
+  },
+
+  {
+    id: "11567",
+    title: "SMALLVILLE SEASON 1 S1EP12",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/4j85hy1jlkji",
+    downloadLink: "https://www.mediafire.com/file/y7qkur4lxshatbs/Smallville_S01_Ep12_Mp4.mp4/file"
+  },
+
+  {
+    id: "11568",
+    title: "SMALLVILLE SEASON 1 S1EP13",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/ii7be38k3z7q",
+    downloadLink: "https://www.mediafire.com/file/jjhqxi6wyidnds7/Smallville_S01_Ep13_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11569",
+    title: "SMALLVILLE SEASON 1 S1EP14",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/cvt3odjxki6b",
+    downloadLink: "https://www.mediafire.com/file/yxhw6gb20whwcm3/Smallville_S01_Ep14__Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11570",
+    title: "SMALLVILLE SEASON 1 S1EP15",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/xst2t7zzfuzx",
+    downloadLink: "https://www.mediafire.com/file/fvlw6lf1t7dm6ub/Smallville_S01_Ep15_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11571",
+    title: "SMALLVILLE SEASON 1 S1EP16",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/y9mu1s36p6n3",
+    downloadLink: "https://www.mediafire.com/file/a6a7ttw9ceb2onv/Smallville_S1_Ep16_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11572",
+    title: "SMALLVILLE SEASON 1 S1EP17",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/kp2hhm6zbmj6",
+    downloadLink: "https://www.mediafire.com/file/bgfk807p2ngzpvi/Smallville_S01_Ep17_Hd_Mp4.mp4/file"
+  },
+
+  {
+    id: "11573",
+    title: "SMALLVILLE SEASON 1 S1EP18",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SMALLVILLESEASON2.jpeg",
+    description: "Clark, the adopted son of Martha and Jonathan Kent, is blessed with supernatural powers. He hides his powers from everyone and makes it his duty to protect teenagers from evil forces.",
+    year: 2001,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Drama", "Sci-Fi"],
+    watchLink: "https://hgcloud.to/d1xhpzt4eyg3",
+    downloadLink: "https://www.mediafire.com/file/whsja7i6dztjov9/Smallville_S01_Ep18_Hd_Mp4.mp4/file"
+  },
+
   ];
