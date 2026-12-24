@@ -12992,5 +12992,33 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_B.mp4",
     downloadLink: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_B.mp4"
   },
+  {
+    id: "947",
+    title: "JAILER 2 PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/JAILER2.jpeg",
+    description: "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
+    year: 2026,
+    interpreter: "PERFECT",
+    genre: ["Action", "Indian"],
+    watchLink: "https://isatafilez.my/files/series/2026/india/JAILER_2_A_2026_perfect.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/india/JAILER_2_A_2026_perfect.mp4"
+  },
+  {
+    id: "948",
+    title: "JAILER 2 PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/JAILER2.jpeg",
+    description: "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
+    year: 2026,
+    interpreter: "PERFECT",
+    genre: ["Action", "Indian"],
+    watchLink: "https://isatafilez.my/files/series/2026/india/JAILER_2_B_2026_perfect.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/india/JAILER_2_B_2026_perfect.mp4"
+  },
 
   ];
