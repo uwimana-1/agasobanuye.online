@@ -20822,4 +20822,380 @@ const movies = [
     downloadLink: "https://drive.google.com/file/d/1FX4aGELUpcw60rmZUpZsl1rkwXO7UY3k/view?usp=sharing"
   },
 
+
+  {
+    id: "11450",
+    title: " THE OVAL S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/36otlagmfaw3",
+    downloadLink: "https://www.mediafire.com/file/zjnmcbcz3ev8nub/The_Oval_Ep1.mp4/file"
+  },
+
+  {
+    id: "11451",
+    title: " THE OVAL S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/35vgpi3x2c35",
+    downloadLink: "https://www.mediafire.com/file/gnxemy4gguxiysh/The_Oval_S1_Ep2.mp4/file"
+  },
+
+  {
+    id: "11452",
+    title: " THE OVAL S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/yqlf5q1ec39w",
+    downloadLink: "https://www.mediafire.com/file/6yed2d1qewh9s4p/The_Oval_S1_Ep3.mp4/file"
+  },
+
+  {
+    id: "11453",
+    title: " THE OVAL S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/0v5q0go14n51",
+    downloadLink: "https://www.mediafire.com/file/yzb1v0del3b5kkr/The_Oval_S1_Ep4.mp4/file"
+  },
+
+  {
+    id: "11454",
+    title: " THE OVAL S1EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/ms1ggxuehuun",
+    downloadLink: "https://www.mediafire.com/file/putxgga00px8hsq/The_Oval_S1_Ep5.mp4/file"
+  },
+
+  {
+    id: "11455",
+    title: " THE OVAL S1EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/e0gcz6oqypw3",
+    downloadLink: "https://www.mediafire.com/file/vbxzfcza2t37606/The.Oval.S01.Ep6.Mp4.mp4/file"
+  },
+
+  {
+    id: "11456",
+    title: " THE OVAL S1EP7",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/socpbg0pd3op",
+    downloadLink: "https://www.mediafire.com/file/d69su7gt5g5pa56/The.Oval.S01.Ep7.Mp4.mp4/file"
+  },
+
+  {
+    id: "11457",
+    title: " THE OVAL S1EP8",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/9yoezjma1q7d",
+    downloadLink: "https://www.mediafire.com/file/ed7v27jads80sg3/The.Oval.S01.Ep8.Mp4.mp4/file"
+  },
+
+  {
+    id: "11458",
+    title: " THE OVAL S1EP9",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/1rejeddlx9e6",
+    downloadLink: "https://www.mediafire.com/file/yor7sq4lvmr8bw5/The.Oval.S01.Ep9.Mp4.mp4/file"
+  },
+
+  {
+    id: "11459",
+    title: " THE OVAL S1EP10",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/p62mo6g7wyry",
+    downloadLink: "https://www.mediafire.com/file/hjmoih800j96ywp/The.Oval.S01.Ep10.Mp4.mp4/file"
+  },
+
+  {
+    id: "11460",
+    title: " THE OVAL S1EP11",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/8e8mbwmzapzu",
+    downloadLink: "https://www.mediafire.com/file/pofzlecmlnbkphe/The.Oval.S01.Ep11.Mp4.mp4/file"
+  },
+
+  {
+    id: "11461",
+    title: " THE OVAL S1EP12",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/0tgmo64vwvgv",
+    downloadLink: "https://www.mediafire.com/file/xu3yyze4xetxgj8/The.Oval.S01.Ep12.Mp4.mp4/file"
+  },
+
+  {
+    id: "11462",
+    title: " THE OVAL S1EP13",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/zwkionzi2eew",
+    downloadLink: "https://www.mediafire.com/file/s6c0z9483ifk0gz/The.Oval.S01.Ep13.Mp4.mp4/file"
+  },
+
+  {
+    id: "11463",
+    title: " THE OVAL S1EP14",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/zwgpgkxknn43",
+    downloadLink: "https://www.mediafire.com/file/kup2bk4vxz6boee/The.Oval.S01.Ep14mp4.mp4/file"
+  },
+
+  {
+    id: "11464",
+    title: " THE OVAL S1EP15",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/4bwf3hrrfa6i",
+    downloadLink: "https://www.mediafire.com/file/eckh7k6kw50sc79/The.Oval.S01.Ep15.Mp4.mp4/file"
+  },
+
+  {
+    id: "11465",
+    title: " THE OVAL S1EP16",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/3v0j3uepcgnk",
+    downloadLink: "https://www.mediafire.com/file/g28zo416tl9rud4/The.Oval.S01.Ep16.Mp4.mp4/file"
+  },
+
+  {
+    id: "11466",
+    title: " THE OVAL S1EP17",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/iv4xyf2a99zv",
+    downloadLink: "https://www.mediafire.com/file/ru8tay6ek4dsxjj/The.Oval.S01.Ep17.Mp4.mp4/file"
+  },
+
+  {
+    id: "11467",
+    title: " THE OVAL S1EP18",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/o9tp7zpgnrui",
+    downloadLink: "https://www.mediafire.com/file/vrxy83hq0dxvci8/The_Oval_S1_Ep18.mp4/file"
+  },
+
+  {
+    id: "11468",
+    title: " THE OVAL S1EP19",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/p6ixmk8xwggm",
+    downloadLink: "https://www.mediafire.com/file/va09vsam86cb3id/The_Oval_S01_Ep19_Mp4.mp4/file"
+  },
+
+  {
+    id: "11469",
+    title: " THE OVAL S1EP20",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/x8n2gonb1gvo",
+    downloadLink: "https://www.mediafire.com/file/9yadkcok93o8yvf/The_Oval_S01_Ep_20_Mp4.mp4/file"
+  },
+
+  {
+    id: "11470",
+    title: " THE OVAL S1EP21",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/lfqjw9tykc8r",
+    downloadLink: "https://www.mediafire.com/file/jpzap8eo947u62p/The_Oval_21.mp4/file"
+  },
+
+  {
+    id: "11471",
+    title: " THE OVAL S1EP22",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/g8128npqvlzm",
+    downloadLink: "https://www.mediafire.com/file/8dy0jh0vvwtbl7w/the_oval_22.mp4/file"
+  },
+
+  {
+    id: "11472",
+    title: " THE OVAL S1EP23",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/l74pbzrz18rx",
+    downloadLink: "https://www.mediafire.com/file/3dcyfzj5nhvsaoo/THE_OVAL_EP_23.mp4/file"
+  },
+
+  {
+    id: "11473",
+    title: " THE OVAL S1EP24",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/lx200evqev8n",
+    downloadLink: "https://www.mediafire.com/file/rdv2di8uiza6669/The_oval_24.mp4/file"
+  },
+
+  {
+    id: "11474",
+    title: " THE OVAL S1EP25",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OVAL.jpg",
+    description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://hgcloud.to/abeqqisbuphg",
+    downloadLink: "https://www.mediafire.com/file/cefm2w6qvkfx0i7/The_Oval_25_final.mp4/file"
+  },
+
   ];
