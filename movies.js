@@ -19037,4 +19037,61 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/jfnhyatyonvvaa1/Vis_A_Vis_E16_Final_Hd.mp4/file"
   },
 
+  {
+    id: "11323",
+    title: "TEACH YOU A LESSON S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TEACHYOUALESSON.jpeg",
+    description: "When respect collapses in schools, unconventional inspectors arrive to set things right, with sharp, no-nonsense lessons you won't find in textbooks.",
+    year: 2024,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Drama", "Action"],
+    watchLink: "https://hgcloud.to/rkcsuqn0s1ro",
+    downloadLink: "https://www.mediafire.com/file/0hu04xih8gm6a6c/TEACH+LEASSON+S01+E01.mp4/file"
+  },
+  {
+    id: "11324",
+    title: "TEACH YOU A LESSON S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TEACHYOUALESSON.jpeg",
+    description: "When respect collapses in schools, unconventional inspectors arrive to set things right, with sharp, no-nonsense lessons you won't find in textbooks.",
+    year: 2024,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Drama", "Action"],
+    watchLink: "https://hgcloud.to/6xtfga0k44qs",
+    downloadLink: "https://www.mediafire.com/file/2m709vv624cjzb8/TEACH+LEASSON+E2+.mp4/file"
+  },
+  {
+    id: "11325",
+    title: "TEACH YOU A LESSON S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TEACHYOUALESSON.jpeg",
+    description: "When respect collapses in schools, unconventional inspectors arrive to set things right, with sharp, no-nonsense lessons you won't find in textbooks.",
+    year: 2024,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Drama", "Action"],
+    watchLink: "https://hgcloud.to/6ri4zyinxxnv",
+    downloadLink: "https://www.mediafire.com/file/yew4563bfrsvvjx/TEACH+LEASSON+E03.mp4/file"
+  },
+  {
+    id: "11326",
+    title: "TEACH YOU A LESSON S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TEACHYOUALESSON.jpeg",
+    description: "When respect collapses in schools, unconventional inspectors arrive to set things right, with sharp, no-nonsense lessons you won't find in textbooks.",
+    year: 2024,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Drama", "Action"],
+    watchLink: "https://avcaption.com/watch/e97e9a3a09b7a653e7adc245b477c4fe",
+    downloadLink: "https://www.mediafire.com/file/v82r7a1eu8lrwma/TEACH+A+LESSON+EP+04__+.mp4/file"
+  },
+
   ];
