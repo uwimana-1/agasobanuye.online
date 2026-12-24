@@ -5032,7 +5032,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/MOWGLI.jpeg",
+    poster: "images/MOWGLI2.jpeg",
     description: "The adventure of Mowgli, a boy raised by wolves in the Indian jungle.",
     year: 2026,
     interpreter: "GAHEZA SIMBA",
