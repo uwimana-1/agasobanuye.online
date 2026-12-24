@@ -12075,12 +12075,12 @@ const movies = [
     isFeatured: true,
     isPopular: false,
     poster: "/images/J.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "John Wick is on the run after killing a member of the international assassins' guild, and with a $14 million price tag on his head, he is the target of hit men and women everywhere.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["ACTION"],
-    watchLink: "https://agasobanuye.seekplayer.me/#hplhs",
-    downloadLink: "https://agasobanuye.seekplayer.me/#hplhs&dl=1"
+    watchLink: "https://dhcplay.com/hmx5zm222ab2",
+    downloadLink: "https://www.mediafire.com/file/g7dc1u0lvzod8xi/JOHN+WICK+3..mp4/file"
   },
   {
     id: "3",
