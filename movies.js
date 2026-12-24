@@ -1272,12 +1272,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#hdfv6",
-     downloadLink: "https://agasobanuye.seekplayer.me/#hdfv6&dl=1"
+    watchLink: "https://hgcloud.to/yw9fa38tep2v",
+     downloadLink: "https://www.mediafire.com/file/idl206gsm8cx4bj/AGENT_KIM_EP_01__.mp4/file"
   },
  {
     id: "5",
@@ -1286,12 +1286,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#s8q9g",
-     downloadLink: "https://agasobanuye.seekplayer.me/#s8q9g&dl=1"
+    watchLink: "https://hgcloud.to/oojzggi5tfor",
+     downloadLink: "https://www.mediafire.com/file/ykc93q8p4okz9ax/AGENT_KIM_EP_02__+(1).mp4/file"
   },
   {
     id: "5",
@@ -1300,12 +1300,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#aldyh",
-     downloadLink: "https://agasobanuye.seekplayer.me/#aldyh&dl=1"
+    watchLink: "https://hgcloud.to/i9s66r2pklq5",
+     downloadLink: "https://www.mediafire.com/file/3826wf7yfonkbxx/AGENT_KIM_EP_03__.mp4/file"
   },
   {
     id: "5",
@@ -1314,12 +1314,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "",
-     downloadLink: "https://agasobanuye.seekplayer.me/#jha5w&dl=1"
+    watchLink: "https://hgcloud.to/tw5jc81kbspb",
+     downloadLink: "https://www.mediafire.com/file/xxnp6l8gducwjqm/AGENT_KIM_EP_4_FINAL.mp4/file"
   },
   {
     id: "5",
@@ -1328,12 +1328,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#kymkk",
-     downloadLink: "https://agasobanuye.seekplayer.me/#kymkk&dl=1"
+    watchLink: "https://hgcloud.to/4fzl5gbmctp6",
+     downloadLink: "https://www.mediafire.com/file/2pjnlgosripcxbe/AGENT_KIM_EP_05.mp4/file"
   },
    {
     id: "5",
@@ -1342,12 +1342,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#vppij",
-     downloadLink: "https://agasobanuye.seekplayer.me/#vppij&dl=1"
+    watchLink: "https://hgcloud.to/y4q38q9ro3g7",
+     downloadLink: "https://www.mediafire.com/file/l964tk0mssnf9n6/AGENT_KIM_EP_6+rocky.mp4/file"
   },
   {
     id: "5",
@@ -1356,12 +1356,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#ck85k",
-     downloadLink: "https://agasobanuye.seekplayer.me/#ck85k&dl=1"
+    watchLink: "https://hgcloud.to/flvcmpo415fx",
+     downloadLink: "https://www.mediafire.com/file/67whjovvwko440p/AGENT+KIM+EP7.mp4/file"
   },
   {
     id: "5",
@@ -1370,12 +1370,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#xy1qq",
-     downloadLink: "https://agasobanuye.seekplayer.me/#xy1qq&dl=1"
+    watchLink: "https://hgcloud.to/06nqlh7k9iby",
+     downloadLink: "https://www.mediafire.com/file/t2fmux9sxyurvff/AGENT+KIM+E08.mp4/file"
   },
  {
     id: "5",
@@ -1384,12 +1384,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#vgbyt",
-     downloadLink: "https://agasobanuye.seekplayer.me/#vgbyt&dl=1"
+    watchLink: "https://hgcloud.to/v6j8g7p13ywr",
+     downloadLink: "https://www.mediafire.com/file/p2ygbt5rjwv9q3s/AGENT+KIM+EP9.mp4/file"
   },
   {
     id: "5",
@@ -1398,12 +1398,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/KIM.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#o9cps",
-     downloadLink: "https://agasobanuye.seekplayer.me/#o9cps&dl=1"
+    watchLink: "https://hgcloud.to/qykvd7bmqgtz",
+     downloadLink: "https://www.mediafire.com/file/9zo3rbkdb6ubbgl/AGENT+KIM+E10.mp4/file"
   },
  {
     id: "5",
