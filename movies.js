@@ -12544,5 +12544,47 @@ const movies = [
     watchLink: "https://www.mediafire.com/file/5hqhl18ia3aon7k/oshakurmovies.party+S01+-+EP03+-+Sisters'+Feud+-+Rocky.mp4/file",
     downloadLink: "https://www.mediafire.com/file/5hqhl18ia3aon7k/oshakurmovies.party+S01+-+EP03+-+Sisters'+Feud+-+Rocky.mp4/file"
   },
+  {
+    id: "900",
+    title: "DATING ALYS PEREZ EP1",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DATING.jpeg",
+    description: "A young woman in a happy relationship returns to her hometown - but her ex is also back, and he still makes her heart race.",
+    year: 2026,
+    interpreter: "SIKOV",
+    genre: ["Series", "Drama", "Romance"],
+    watchLink: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep1.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep1.mp4"
+  },
+  {
+    id: "901",
+    title: "DATING ALYS PEREZ EP2",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DATING.jpeg",
+    description: "A young woman in a happy relationship returns to her hometown - but her ex is also back, and he still makes her heart race.",
+    year: 2026,
+    interpreter: "SIKOV",
+    genre: ["Series", "Drama", "Romance"],
+    watchLink: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep2.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep2.mp4"
+  },
+  {
+    id: "902",
+    title: "DATING ALYS PEREZ EP3",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DATING.jpeg",
+    description: "A young woman in a happy relationship returns to her hometown - but her ex is also back, and he still makes her heart race.",
+    year: 2026,
+    interpreter: "SIKOV",
+    genre: ["Series", "Drama", "Romance"],
+    watchLink: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep3.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep3.mp4"
+  },
 
   ];
