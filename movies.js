@@ -15048,5 +15048,33 @@ const movies = [
     watchLink: "https://hgcloud.to/lgduz94ork82",
     downloadLink: "https://www.mediafire.com/file/dvqwx1mk5up03mi/The+Best+Of+Me+Hd+Mp4.mp4/file"
   },
+  {
+    id: "10516",
+    title: "FRIEND REQUEST PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FRIENDREQUEST.jpeg",
+    description: "Malik, a successful district attorney and a family man, finds his marriage being threatened by his ex-girlfriend, Rayna, who is prepared to go to extreme lengths to have him back in her life.",
+    year: 2023,
+    interpreter: "ROCKY",
+    genre: ["Romance", "Thriller"],
+    watchLink: "https://hglink.to/rmk4zgz4gw4v",
+    downloadLink: "https://www.mediafire.com/file/ytzm6xh1u2vn7oy/Friend_Request_A.mp4/file"
+  },
+  {
+    id: "10517",
+    title: "FRIEND REQUEST PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FRIENDREQUEST.jpeg",
+    description: "Malik, a successful district attorney and a family man, finds his marriage being threatened by his ex-girlfriend, Rayna, who is prepared to go to extreme lengths to have him back in her life.",
+    year: 2023,
+    interpreter: "ROCKY",
+    genre: ["Romance", "Thriller"],
+    watchLink: "https://hglink.to/gdm0pcj6bdyn",
+    downloadLink: "https://www.mediafire.com/file/th9tyuy4p09hn6p/Friend_Request_B.mp4/file"
+  },
 
   ];
