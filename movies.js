@@ -13301,6 +13301,32 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/q1mduwqffttj1f0/MOSUL_WAR_2021B.mp4/file"
   },
   {
+    id: "1014",
+    title: "SECRET SUPERSTAR PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SUPERSTAR.jpeg",
+    description: "A Hindi drama and music movie.",
+    year: 2017,
+    genre: ["Music", "Drama"],
+    watchLink: "https://audinifer.com/l12cojos646q",
+    downloadLink: "https://www.mediafire.com/file/k99bguvrf416kkm/Secret_Superstar_A_Hd.mp4/file"
+  },
+  {
+    id: "1015",
+    title: "SECRET SUPERSTAR PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SUPERSTAR.jpeg",
+    description: "A Hindi drama and music movie.",
+    year: 2017,
+    genre: ["Music", "Drama"],
+    watchLink: "https://hanerix.com/dfkpcsc0ibar",
+    downloadLink: "https://www.mediafire.com/file/04ar7hwjkegc8r6/Secret_Superstar_B_Hd.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
