@@ -14657,6 +14657,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/8fxv4gsutvg5ybi/Step_Up_Revolution_4_B_Hd.mp4/file"
   },
   {
+    id: "10426",
+    title: "ADDICTED",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/ADDICTED.jpeg",
+    description: "Zoe is a businesswoman living an ideal life with her husband and children. But when she begins an affair with a talented artist, she starts to lose control over her life.",
+    year: 2025,
+    interpreter: "SANKARA",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://hgcloud.to/skln11osjf23",
+    downloadLink: "https://www.mediafire.com/file/ycwp6himv0opq36/Addicted+Hd.mp4/file"
+  },
+  {
     id: "10419",
     title: "FRIENDS SEX AND GAMES S1EP1",
     type: "Series",
