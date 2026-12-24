@@ -12110,6 +12110,62 @@ const movies = [
     watchLink: "https://www.mediafire.com/file/2ttou1ijohs8zlg/The_Manipulated_Ep9_2025.mp4/file",
     downloadLink: "https://www.mediafire.com/file/2ttou1ijohs8zlg/The_Manipulated_Ep9_2025.mp4/file"
   },
+  {
+    id: "863",
+    title: "HOTEL KING EP1",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HOTEL.jpeg",
+    description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family's legacy.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Series", "Drama", "Romance"],
+    watchLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep1.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep1.mp4"
+  },
+  {
+    id: "864",
+    title: "HOTEL KING EP2",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HOTEL.jpeg",
+    description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family's legacy.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Series", "Drama", "Romance"],
+    watchLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep2.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep2.mp4"
+  },
+  {
+    id: "865",
+    title: "HOTEL KING EP3",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HOTEL.jpeg",
+    description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family's legacy.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Series", "Drama", "Romance"],
+    watchLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep3.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep3.mp4"
+  },
+  {
+    id: "866",
+    title: "HOTEL KING EP4",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HOTEL.jpeg",
+    description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family's legacy.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Series", "Drama", "Romance"],
+    watchLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep4.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep4.mp4"
+  },
 
 
   ];
