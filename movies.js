@@ -13369,6 +13369,48 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/lyw79kjbafw4t9y/Kabhi+kush+B.mp4/file"
   },
   {
+    id: "1019",
+    title: "KUNG FU GAMES PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/KUNGFU.jpeg",
+    description: "An Indian action-comedy film.",
+    year: 2024,
+    interpreter: "MASTER P",
+    genre: ["Action", "Comedy", "Indian"],
+    watchLink: "https://www.mediafire.com/file/m7z8ym772420xpy/Kung_Fu_Games_A_mujyosi.store%29.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/m7z8ym772420xpy/Kung_Fu_Games_A_mujyosi.store%29.mp4/file"
+  },
+  {
+    id: "1020",
+    title: "KUNG FU GAMES PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/KUNGFU.jpeg",
+    description: "An Indian action-comedy film.",
+    year: 2024,
+    interpreter: "MASTER P",
+    genre: ["Action", "Comedy", "Indian"],
+    watchLink: "https://www.mediafire.com/file/tsodsf3eiqoz5b3/Kung_Fu_Games_B_mujyosi.store%29.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/tsodsf3eiqoz5b3/Kung_Fu_Games_B_mujyosi.store%29.mp4/file"
+  },
+  {
+    id: "1021",
+    title: "KUNG FU GAMES PART 3",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/KUNGFU.jpeg",
+    description: "An Indian action-comedy film.",
+    year: 2024,
+    interpreter: "MASTER P",
+    genre: ["Action", "Comedy", "Indian"],
+    watchLink: "https://www.mediafire.com/file/4q0pgjr2wgf5ur1/Kung_Fu_Games_C.%28mujyosi.store%29.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/4q0pgjr2wgf5ur1/Kung_Fu_Games_C.%28mujyosi.store%29.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
