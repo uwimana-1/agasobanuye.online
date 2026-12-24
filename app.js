@@ -152,11 +152,8 @@ function doSearch() {
                             <button onclick="window.open('${movie.watchLink}', '_blank')" style="background: #e50914; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer;">
                                 <i class="fas fa-play"></i> Watch
                             </button>
-                            <button onclick="window.open('${movie.downloadLink}', '_blank')" style="background: #28a745; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer;">
+                            <button onclick="downloadMovie('${movie.downloadLink}')" style="background: #28a745; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer;">
                                 <i class="fas fa-download"></i> Download
-                            </button>
-                            <button onclick="navigator.clipboard.writeText('${movie.watchLink}'); alert('Link copied!')" style="background: #007bff; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer;">
-                                <i class="fas fa-share"></i> Share
                             </button>
                         </div>
                     </div>
@@ -357,28 +354,20 @@ function clearSearch() {
     }
 }
 
-// Create movie card HTML
+// Create a vertical movie row with Watch + Download buttons (no share)
 function createMovieCard(movie) {
     return `
-        <div class="movie-card">
-            <div style="position: relative;">
-                <img src="${movie.poster}" alt="${movie.title}" class="movie-poster" loading="lazy">
-                <div class="play-button">
-                    <i class="fas fa-play"></i>
-                </div>
-            </div>
-            <div class="movie-card-info">
-                <div class="movie-card-title">${movie.title}</div>
-                <div class="movie-card-interpreter">${movie.interpreter}</div>
-                <div class="movie-actions" id="actions-${movie.id}">
-                    <button class="watch-btn" onclick="window.open('${movie.watchLink}', '_blank')">
+        <div class="movie-row">
+            <img src="${movie.poster}" alt="${movie.title}" class="movie-row-poster" loading="lazy">
+            <div class="movie-row-info">
+                <div class="movie-row-title">${movie.title}</div>
+                <div class="movie-row-meta">${movie.interpreter || ''}${movie.year ? ' • ' + movie.year : ''}</div>
+                <div class="movie-actions">
+                    <button class="watch-btn" onclick="goToMovie('${movie.id}')">
                         <i class="fas fa-play"></i> Watch
                     </button>
-                    <button class="download-btn" onclick="window.open('${movie.downloadLink}', '_blank')">
+                    <button class="download-btn" onclick="downloadMovie('${movie.downloadLink}')">
                         <i class="fas fa-download"></i> Download
-                    </button>
-                    <button class="share-btn" onclick="navigator.clipboard.writeText('${movie.watchLink}'); alert('Link copied!')">
-                        <i class="fas fa-share"></i> Share
                     </button>
                 </div>
             </div>
@@ -408,15 +397,12 @@ function createSeriesSinglePost(seriesName, allEpisodes) {
             <div class="movie-card-title">${seriesName}</div>
             <div class="movie-card-interpreter">${firstEpisode.interpreter}</div>
             <div class="episode-count">${allEpisodes.length > 1 ? allEpisodes.length : ''}</div>
-            <div class="movie-actions" id="actions-${firstEpisode.id}">
+            <div class="movie-actions">
                 <button class="watch-btn" onclick="goToMovie('${firstEpisode.id}')">
                     <i class="fas fa-play"></i> Watch
                 </button>
                 <button class="download-btn" onclick="downloadMovie('${firstEpisode.downloadLink}')">
                     <i class="fas fa-download"></i> Download
-                </button>
-                <button class="share-btn" onclick="shareMovie('${firstEpisode.id}')">
-                    <i class="fas fa-share"></i> Share
                 </button>
             </div>
         </div>
@@ -608,15 +594,12 @@ function createMovieScrollCard(movie) {
         <div class="movie-card-info">
             <div class="movie-card-title">${movie.title}</div>
             <div class="movie-card-interpreter">${movie.interpreter}</div>
-            <div class="movie-actions" id="actions-${movie.id}">
+            <div class="movie-actions">
                 <button class="watch-btn" onclick="goToMovie('${movie.id}')">
                     <i class="fas fa-play"></i> Watch
                 </button>
                 <button class="download-btn" onclick="downloadMovie('${movie.downloadLink}')">
                     <i class="fas fa-download"></i> Download
-                </button>
-                <button class="share-btn" onclick="shareMovie('${movie.id}')">
-                    <i class="fas fa-share"></i> Share
                 </button>
             </div>
         </div>
@@ -668,6 +651,28 @@ function downloadMovie(downloadLink) {
     }
 }
 
+// Wire up Watch / Download buttons on the movie detail page
+function setupMovieActions(movie) {
+    const watchBtn = document.getElementById('watch-btn');
+    const downloadBtn = document.getElementById('download-btn');
+
+    if (watchBtn) {
+        watchBtn.onclick = function () {
+            if (movie && movie.watchLink) {
+                window.open(movie.watchLink, '_blank');
+            } else {
+                alert('Watch link not available for this movie.');
+            }
+        };
+    }
+
+    if (downloadBtn) {
+        downloadBtn.onclick = function () {
+            downloadMovie(movie ? movie.downloadLink : null);
+        };
+    }
+}
+
 // Show movie actions when mouse enters card
 function showMovieActions(movieId) {
     // Hide all other action buttons first
@@ -690,30 +695,6 @@ function hideMovieActions(movieId) {
     }
 }
 
-// Share movie function
-function shareMovie(movieId) {
-    const movie = movies.find(m => m.id === movieId);
-    if (movie) {
-        const shareText = `Check out "${movie.title}" on Agasobanuye! Watch: ${movie.watchLink}`;
-        
-        // Try to use Web Share API if available
-        if (navigator.share) {
-            navigator.share({
-                title: movie.title,
-                text: shareText,
-                url: movie.watchLink
-            }).catch(err => console.log('Share failed:', err));
-        } else {
-            // Fallback: Copy to clipboard
-            navigator.clipboard.writeText(shareText).then(() => {
-                alert('Movie link copied to clipboard!');
-            }).catch(() => {
-                alert('Share link: ' + movie.watchLink);
-            });
-        }
-    }
-}
-
 // Initialize home page
 function initializeHomePage() {
     console.log('Initializing home page...');
@@ -724,31 +705,8 @@ function initializeHomePage() {
     renderActionMovies();
     renderSeries();
     
-    // Initialize scroll buttons after content is loaded
-    setTimeout(initializeScrollButtons, 100);
-    
     // Initialize search functionality
     initializeSearch();
-}
-
-// Share movie functionality
-function shareMovie() {
-    const currentUrl = window.location.href;
-    
-    if (navigator.share) {
-        // Use Web Share API if available
-        navigator.share({
-            title: document.getElementById('movie-title').textContent,
-            text: document.getElementById('movie-description').textContent,
-            url: currentUrl
-        }).catch(err => {
-            console.log('Error sharing:', err);
-            copyToClipboard(currentUrl);
-        });
-    } else {
-        // Fallback to clipboard
-        copyToClipboard(currentUrl);
-    }
 }
 
 // Copy to clipboard helper function
