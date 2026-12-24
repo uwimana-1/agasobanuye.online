@@ -1973,12 +1973,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MIA.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#m5v68",
-     downloadLink: "https://agasobanuye.seekplayer.me/#m5v68&dl=1"
+    watchLink: "https://hgcloud.to/t861ncjuym18",
+     downloadLink: "https://www.mediafire.com/file/st5bscj1l3f1nlt/M.i.a_1_.mp4/file"
   },
   {
     id: "5",
@@ -1987,12 +1987,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MIA.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#gkwux",
-     downloadLink: "https://agasobanuye.seekplayer.me/#gkwux&dl=1"
+    watchLink: "https://hgcloud.to/7yr84p7zsozc",
+     downloadLink: "https://www.mediafire.com/file/eg5ka0q25450rpl/M.i.a_2.mp4/file"
   },
   {
     id: "5",
@@ -2001,12 +2001,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MIA.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#cylji",
-     downloadLink: "https://agasobanuye.seekplayer.me/#cylji&dl=1"
+    watchLink: "https://hgcloud.to/qxutmavyb0hm",
+     downloadLink: "https://www.mediafire.com/file/476d44zlxt0tnu6/M.i.a_3.mp4/file"
   },
   {
     id: "5",
@@ -2015,12 +2015,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MIA.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#mhprz",
-     downloadLink: "https://agasobanuye.seekplayer.me/#mhprz&dl=1"
+    watchLink: "https://hgcloud.to/mmbp2d3runz4",
+     downloadLink: "https://www.mediafire.com/file/lmkdu4mxnnupvot/M.i.a_4.mp4/file"
   },
   {
     id: "5",
@@ -2029,12 +2029,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MIA.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#sf5yg",
-     downloadLink: "https://agasobanuye.seekplayer.me/#sf5yg&dl=1"
+    watchLink: "https://hgcloud.to/dxxz82k0zqrm",
+     downloadLink: "https://www.mediafire.com/file/dlsuczaxsahzgvq/M.i.a_5.mp4/file"
   },
   {
     id: "5",
@@ -2043,12 +2043,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MIA.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#5wd9j",
-     downloadLink: "https://agasobanuye.seekplayer.me/#5wd9j&dl=1"
+    watchLink: "https://hgcloud.to/ep170s5bwj5g",
+     downloadLink: "https://www.mediafire.com/file/432tvbu4jrobm7v/M.i.a_6.mp4/file"
   },
   {
     id: "5",
@@ -2057,12 +2057,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MIA.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#8gzal",
-     downloadLink: "https://agasobanuye.seekplayer.me/#8gzal&dl=1"
+    watchLink: "https://hgcloud.to/hqog6u05jvel",
+     downloadLink: "https://www.mediafire.com/file/vt3gsth0jb35axz/M.i.a_7.mp4/file"
   },
   {
     id: "5",
@@ -2071,12 +2071,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MIA.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#3v8bn",
-     downloadLink: "https://agasobanuye.seekplayer.me/#3v8bn&dl=1"
+    watchLink: "https://hgcloud.to/ye2egd67uttl",
+     downloadLink: "https://www.mediafire.com/file/x8r8nw90ayno55m/M.i.a_8.mp4/file"
   },
   {
     id: "5",
@@ -2085,12 +2085,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MIA.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#urhqv",
-     downloadLink: "https://agasobanuye.seekplayer.me/#urhqv&dl=1"
+    watchLink: "https://hgcloud.to/xace41b8xqrh",
+     downloadLink: "https://www.mediafire.com/file/1ut9kc6jxq4hqk9/M.i.a_9_Final.mp4/file"
   },
   {
     id: "5",
