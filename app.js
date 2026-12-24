@@ -1,3 +1,16 @@
+// Open a link in a new tab. If the browser blocks popups, fall back to
+// navigating in the same tab so the button ALWAYS works.
+function openLink(url) {
+    if (!url) {
+        alert('Link not available for this title.');
+        return;
+    }
+    const w = window.open(url, '_blank');
+    if (!w) {
+        window.location.href = url;
+    }
+}
+
 // ---------- View counts ----------
 // Real per-device counts only: starts at 0 and increments each time a
 // user opens the movie detail page. Stored in localStorage.
@@ -34,7 +47,7 @@ function goToMovie(movieId) {
     
     if (movie && movie.watchLink) {
         // Open the watch link in a new tab
-        window.open(movie.watchLink, '_blank');
+        openLink(movie.watchLink);
     } else {
         // Fallback if no movie or link found
         alert('Watch link not available for this movie.');
@@ -104,9 +117,9 @@ function renderHero() {
                 <div class="hero-meta">${m.interpreter || ''}${m.year ? ' • ' + m.year : ''}${m.genre && m.genre.length ? ' • ' + m.genre.join(', ') : ''}</div>
                 ${m.description ? `<p class="hero-desc">${m.description}</p>` : ''}
                 <div class="hero-actions">
-                    ${m.watchLink ? `<button class="watch-btn" onclick="window.open('${m.watchLink}', '_blank')"><i class="fas fa-play"></i> Watch Now</button>` : ''}
+                    ${m.watchLink ? `<button class="watch-btn" onclick="openLink('${m.watchLink}')"><i class="fas fa-play"></i> Watch Now</button>` : ''}
                     ${m.downloadLink ? `<button class="download-btn" onclick="downloadMovie('${m.downloadLink}')"><i class="fas fa-download"></i> Download</button>` : ''}
-                    ${m.trailerLink ? `<button class="trailer-btn" onclick="window.open('${m.trailerLink}', '_blank')"><i class="fab fa-youtube"></i> Trailer</button>` : ''}
+                    ${m.trailerLink ? `<button class="trailer-btn" onclick="openLink('${m.trailerLink}')"><i class="fab fa-youtube"></i> Trailer</button>` : ''}
                 </div>
             </div>
         </div>
@@ -741,7 +754,7 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
 
         row.title = ep.title;
         const watchBtn = ep.watchLink
-            ? `<button class="watch-btn" onclick="window.open('${ep.watchLink}', '_blank')"><i class="fas fa-play"></i> Watch</button>`
+            ? `<button class="watch-btn" onclick="openLink('${ep.watchLink}')"><i class="fas fa-play"></i> Watch</button>`
             : `<button class="watch-btn" disabled title="Watch link unavailable"><i class="fas fa-play"></i> Watch</button>`;
         const dlBtn = ep.downloadLink
             ? `<button class="download-btn" onclick="downloadMovie('${ep.downloadLink}')"><i class="fas fa-download"></i> Download</button>`
@@ -945,11 +958,7 @@ function initializeMoviePage() {
 
 // Download movie function
 function downloadMovie(downloadLink) {
-    if (downloadLink) {
-        window.open(downloadLink, '_blank');
-    } else {
-        alert('Download link not available for this movie.');
-    }
+    openLink(downloadLink);
 }
 
 // Wire up Watch / Download buttons on the movie detail page
@@ -960,7 +969,7 @@ function setupMovieActions(movie) {
     if (watchBtn) {
         watchBtn.onclick = function () {
             if (movie && movie.watchLink) {
-                window.open(movie.watchLink, '_blank');
+                openLink(movie.watchLink);
             } else {
                 alert('Watch link not available for this movie.');
             }
