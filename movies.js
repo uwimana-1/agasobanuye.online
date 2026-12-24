@@ -7312,7 +7312,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/HOWHIGH.jpeg",
+    poster: "images/HOWHIGH2.jpeg",
     description: "Silas and Jamal smoke some magical weed that helps them get into Harvard College, but once the supply runs out they struggle to stay in the Ivy League institution.",
     year: 2001,
     interpreter: "SANKARA",
