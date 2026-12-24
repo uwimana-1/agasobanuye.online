@@ -15118,5 +15118,19 @@ const movies = [
     watchLink: "https://hgcloud.to/c8gpclalu012",
     downloadLink: "https://www.mediafire.com/file/qzy35cwvc2qe6z3/The+Fate+Of+The+Furious+8+B+Hd.mp4/file"
   },
+  {
+    id: "10521",
+    title: "FURIOUS ATTACK",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FURIOUS.jpeg",
+    description: "A former special forces soldier infiltrates northern Myanmar to rescue his missing daughter, fighting against scam gangs and organ traffickers in a final desperate battle.",
+    year: 2025,
+    interpreter: "SANKARA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://hgcloud.to/vsq6so0gzhrg",
+    downloadLink: "https://www.mediafire.com/file/a5gbis8ujp0qtei/Furios+Attack.mp4/file"
+  },
 
   ];
