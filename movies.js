@@ -12880,5 +12880,19 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series/2026/america/sanka/movie/The_Big_4.mp4",
     downloadLink: "https://isatafilez.my/files/series/2026/america/sanka/movie/The_Big_4.mp4"
   },
+  {
+    id: "939",
+    title: "SAMSON",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SAMSON.jpeg",
+    description: "Samson, a Hebrew with extraordinary strength, must use his God-given gift to rally his people to freedom from the evil Philistines.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Drama"],
+    watchLink: "https://vsembed.com/c60em",
+    downloadLink: "https://www.mediafire.com/file/g3s3x7t47nn50gu/Samson.mp4/file"
+  },
 
   ];
