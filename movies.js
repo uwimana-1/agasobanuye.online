@@ -10896,8 +10896,8 @@ const movies = [
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#umspx",
-    downloadLink: "https://agasobanuye.seekplayer.me/#umspx&dl=1"
+    watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/1",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/1"
   },
    {
     id: "26",
@@ -10910,8 +10910,8 @@ const movies = [
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#gzpna",
-    downloadLink: "https://agasobanuye.seekplayer.me/#gzpna&dl=1"
+    watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/2",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/2"
   },
    {
     id: "26",
@@ -10924,8 +10924,8 @@ const movies = [
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#v8mze",
-    downloadLink: "https://agasobanuye.seekplayer.me/#v8mze&dl=1"
+    watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/3",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/3"
   },
    {
     id: "26",
@@ -10938,8 +10938,8 @@ const movies = [
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#i6ks5",
-    downloadLink: "https://agasobanuye.seekplayer.me/#i6ks5&dl=1"
+    watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/4",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/4"
   },
    {
     id: "26",
@@ -10952,8 +10952,8 @@ const movies = [
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#nxezf",
-    downloadLink: "https://agasobanuye.seekplayer.me/#nxezf&dl=1"
+    watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/5",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/5"
   },
    {
     id: "26",
@@ -10966,8 +10966,8 @@ const movies = [
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#i6kt9",
-    downloadLink: "https://agasobanuye.seekplayer.me/#i6kt9"
+    watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/6",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/6"
   },
   {
     id: "17",
