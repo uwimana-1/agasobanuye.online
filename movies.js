@@ -7623,7 +7623,7 @@ const movies = [
     type: "HORROR",
     isFeatured: true,
     isPopular: true,
-    poster: "images/JIGSAW2020.jpeg",
+    poster: "images/JIGSAW2020B.jpeg",
     description: "The police are at a dead end when investigating numerous ghastly murders in the city that resembles the work of a serial killer who is known to be dead since ten years.",
     year: 2020,
     interpreter: "SANKARA",
