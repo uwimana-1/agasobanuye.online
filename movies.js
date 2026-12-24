@@ -6822,7 +6822,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/FIFTYGREY.jpeg",
+    poster: "images/FIFTYGREY2.jpeg",
     description: "Ana, a college student, interviews an enigmatic billionaire entrepreneur, Christian, for her campus' periodical. A steamy sadomasochistic affair starts between the two, whose roots lie in his past.",
     year: 2015,
     interpreter: "PK",
