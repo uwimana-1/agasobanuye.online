@@ -21439,4 +21439,305 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/zsu79t7mhvrb3lj/Let,S+Fight+Gost+Ep16+Final+Hd.mp4/file"
   },
 
+
+  {
+    id: "11491",
+    title: "PINOCCHIO S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/dru9rlnwmd65",
+    downloadLink: "https://www.mediafire.com/file/bvjqfdpgw3s7sjk/Pinnochio_Ep_1_Hd.mp4/file"
+  },
+
+  {
+    id: "11492",
+    title: "PINOCCHIO S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/jcu9kdiq4pd6",
+    downloadLink: "https://www.mediafire.com/file/xpg7c5fvcd45fq6/Pinnochio_Ep2_Hd.mp4/file"
+  },
+
+  {
+    id: "11493",
+    title: "PINOCCHIO S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/d4sfqmrucrp7",
+    downloadLink: "https://www.mediafire.com/file/t5hq7o5uv6c28in/Pinnochio_Ep3_Hd.mp4/file"
+  },
+
+  {
+    id: "11494",
+    title: "PINOCCHIO S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/xkue2rdmqcgp",
+    downloadLink: "https://www.mediafire.com/file/drpyv9nwfcsctnu/Pinnochio_Ep4_Hd.mp4/file"
+  },
+
+  {
+    id: "11495",
+    title: "PINOCCHIO S1EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/03dkkedttpxh",
+    downloadLink: "https://www.mediafire.com/file/4m8q8k9pw2q72h9/Pinnochio_Ep5_Hd.mp4/file"
+  },
+
+  {
+    id: "11496",
+    title: "PINOCCHIO S1EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/xtmwp75b5zw6",
+    downloadLink: "https://www.mediafire.com/file/jdpe0dcifhofy16/Pinnochio_Ep6_Hd.mp4/file"
+  },
+
+  {
+    id: "11497",
+    title: "PINOCCHIO S1EP7",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/l9ocr2fb4x6b",
+    downloadLink: "https://www.mediafire.com/file/oa7m24102opata8/Pinnochio_Ep7_Hd.mp4/file"
+  },
+
+  {
+    id: "11498",
+    title: "PINOCCHIO S1EP8",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/yltscikpxs87",
+    downloadLink: "https://www.mediafire.com/file/n2lq3oxqlyskv1y/Pinnochio_Ep8_Hd.mp4/file"
+  },
+
+  {
+    id: "11499",
+    title: "PINOCCHIO S1EP9",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/lgiex7uy3myt",
+    downloadLink: "https://www.mediafire.com/file/otqkb9x14saicyc/Pinnochio_Ep9_Hd.mp4/file"
+  },
+
+  {
+    id: "11500",
+    title: "PINOCCHIO S1EP10",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/jj3a2kdfh7i3",
+    downloadLink: "https://www.mediafire.com/file/tyknrxenvgfvtz9/Pinnochio_Ep10_Hd.mp4/file"
+  },
+
+  {
+    id: "11501",
+    title: "PINOCCHIO S1EP11",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/124dvvsah46xnub/PINNOCHIO_11.avi/file"
+  },
+
+  {
+    id: "11502",
+    title: "PINOCCHIO S1EP12",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/g11pjnhtjhxy",
+    downloadLink: "https://www.mediafire.com/file/x4cg6helblyjxtg/Pinnochio_Ep12_Hd.mp4/file"
+  },
+
+  {
+    id: "11503",
+    title: "PINOCCHIO S1EP13",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/cljx9h33dg30",
+    downloadLink: "https://www.mediafire.com/file/btm5t89gb74mc9l/Pinnochio_Ep13_Hd.mp4/file"
+  },
+
+  {
+    id: "11504",
+    title: "PINOCCHIO S1EP14",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/0mdi1xb5nfcp",
+    downloadLink: "https://www.mediafire.com/file/gfslovugcshdbn8/Pinnochio_Ep14_Hd.mp4/file"
+  },
+
+  {
+    id: "11505",
+    title: "PINOCCHIO S1EP15",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/2ix8i52lbp3o",
+    downloadLink: "https://www.mediafire.com/file/al6unfn9gs4f5t6/Pinnochio+Ep15+Hd.mp4/file"
+  },
+
+  {
+    id: "11506",
+    title: "PINOCCHIO S1EP16",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/bxe509xsq9ki",
+    downloadLink: "https://www.mediafire.com/file/mb08h2v5lxnux7r/Pinnochio+Ep16+Hd.mp4/file"
+  },
+
+  {
+    id: "11507",
+    title: "PINOCCHIO S1EP17",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/hxn6ntx7hxxr",
+    downloadLink: "https://www.mediafire.com/file/qf9ywdanfrwvghh/Pinnochio_Ep17_Hd.mp4/file"
+  },
+
+  {
+    id: "11508",
+    title: "PINOCCHIO S1EP18",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/7zdf1q1hjspj",
+    downloadLink: "https://www.mediafire.com/file/1arg5bts2q0w5cz/Pinnochio_Ep18_Hd.mp4/file"
+  },
+
+  {
+    id: "11509",
+    title: "PINOCCHIO S1EP19",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/f72xfs2qha95",
+    downloadLink: "https://www.mediafire.com/file/ue9p4ka14x2ltw8/Pinnochio_Ep19_Hd.mp4/file"
+  },
+
+  {
+    id: "11510",
+    title: "PINOCCHIO S1EP20",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PINOCCHIO.jpeg",
+    description: "Dal-po, a man whose family was ruined by a news channel, and In-ha, his friend who has the Pinocchio Syndrome forbidding her from speaking lies, become journalists and strive to fight for justice.",
+    year: 2014,
+    interpreter: "ROCKY",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hgcloud.to/3gt74zwfhi7f",
+    downloadLink: "https://www.mediafire.com/file/kvtuxxh3gju7k8c/Pinnochio+Ep20+Final+Hd.mp4/file"
+  },
+
   ];
