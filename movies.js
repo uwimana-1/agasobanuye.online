@@ -12726,5 +12726,33 @@ const movies = [
     watchLink: "https://www.mediafire.com/file_premium/vvkxzzut2adpawv/Handsome_Siblings_10.mp4/file",
     downloadLink: "https://www.mediafire.com/file_premium/vvkxzzut2adpawv/Handsome_Siblings_10.mp4/file"
   },
+  {
+    id: "920",
+    title: "READY OR NOT HERE I COME PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/READY.jpeg",
+    description: "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she has reached the next level of the nightmarish game. This time, her estranged sister Faith is at her side. Grace must survive, protect her sister, and claim the High Seat of the Council while four rival families hunt them.",
+    year: 2026,
+    interpreter: "GAHEZA",
+    genre: ["Horror", "Thriller", "Comedy"],
+    watchLink: "https://isatafilez.my/files/series/2026/america/gahe/movie/READY_OR_NOT_2_HERE_I_COME_A.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/america/gahe/movie/READY_OR_NOT_2_HERE_I_COME_A.mp4"
+  },
+  {
+    id: "921",
+    title: "READY OR NOT HERE I COME PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/READY.jpeg",
+    description: "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she has reached the next level of the nightmarish game. This time, her estranged sister Faith is at her side. Grace must survive, protect her sister, and claim the High Seat of the Council while four rival families hunt them.",
+    year: 2026,
+    interpreter: "GAHEZA",
+    genre: ["Horror", "Thriller", "Comedy"],
+    watchLink: "https://isatafilez.my/files/series/2026/america/gahe/movie/READY_OR_NOT_2_HERE_I_COME_B.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/america/gahe/movie/READY_OR_NOT_2_HERE_I_COME_B.mp4"
+  },
 
   ];
