@@ -12936,5 +12936,19 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_B.mp4",
     downloadLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_B.mp4"
   },
+  {
+    id: "943",
+    title: "THE KID WHO WOULD BE KING",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/KIDKING.jpeg",
+    description: "Old-school magic meets the modern world when young Alex stumbles upon the mythical sword Excalibur. He soon unites his friends and enemies, and they become knights who join forces with the legendary wizard Merlin. Together, they must save mankind from the wicked enchantress Morgana and her army of supernatural warriors.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Action", "Adventure", "Family"],
+    watchLink: "https://www.mediafire.com/file/bqvwlilvybj5hu3/THE+KID+WHO+WOULD+BE+KING+CINEVAA.STORE.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/bqvwlilvybj5hu3/THE+KID+WHO+WOULD+BE+KING+CINEVAA.STORE.mp4/file"
+  },
 
   ];
