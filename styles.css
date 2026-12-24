@@ -2066,3 +2066,15 @@ body {
         max-width: 60vw;
     }
 }
+
+/* ===== Buttons rendered as links ===== */
+a.watch-btn, a.download-btn, a.trailer-btn {
+    text-decoration: none;
+    justify-content: center;
+}
+
+.watch-btn.disabled, .download-btn.disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    pointer-events: none;
+}

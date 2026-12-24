@@ -117,9 +117,9 @@ function renderHero() {
                 <div class="hero-meta">${m.interpreter || ''}${m.year ? ' • ' + m.year : ''}${m.genre && m.genre.length ? ' • ' + m.genre.join(', ') : ''}</div>
                 ${m.description ? `<p class="hero-desc">${m.description}</p>` : ''}
                 <div class="hero-actions">
-                    ${m.watchLink ? `<button class="watch-btn" onclick="openLink('${m.watchLink}')"><i class="fas fa-play"></i> Watch Now</button>` : ''}
-                    ${m.downloadLink ? `<button class="download-btn" onclick="downloadMovie('${m.downloadLink}')"><i class="fas fa-download"></i> Download</button>` : ''}
-                    ${m.trailerLink ? `<button class="trailer-btn" onclick="openLink('${m.trailerLink}')"><i class="fab fa-youtube"></i> Trailer</button>` : ''}
+                    ${m.watchLink ? `<a class="watch-btn" href="${m.watchLink}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch Now</a>` : ''}
+                    ${m.downloadLink ? `<a class="download-btn" href="${m.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>` : ''}
+                    ${m.trailerLink ? `<a class="trailer-btn" href="${m.trailerLink}" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Trailer</a>` : ''}
                 </div>
             </div>
         </div>
@@ -754,11 +754,11 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
 
         row.title = ep.title;
         const watchBtn = ep.watchLink
-            ? `<button class="watch-btn" onclick="openLink('${ep.watchLink}')"><i class="fas fa-play"></i> Watch</button>`
-            : `<button class="watch-btn" disabled title="Watch link unavailable"><i class="fas fa-play"></i> Watch</button>`;
+            ? `<a class="watch-btn" href="${ep.watchLink}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch</a>`
+            : `<span class="watch-btn disabled" title="Watch link unavailable"><i class="fas fa-play"></i> Watch</span>`;
         const dlBtn = ep.downloadLink
-            ? `<button class="download-btn" onclick="downloadMovie('${ep.downloadLink}')"><i class="fas fa-download"></i> Download</button>`
-            : `<button class="download-btn" disabled title="Download link unavailable"><i class="fas fa-download"></i> Download</button>`;
+            ? `<a class="download-btn" href="${ep.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>`
+            : `<span class="download-btn disabled" title="Download link unavailable"><i class="fas fa-download"></i> Download</span>`;
         row.innerHTML = `
             <span class="episode-num">Ep ${epNum}${seasonTag}</span>
             <span class="episode-actions">
@@ -961,25 +961,29 @@ function downloadMovie(downloadLink) {
     openLink(downloadLink);
 }
 
-// Wire up Watch / Download buttons on the movie detail page
+// Wire up Watch / Download links on the movie detail page
 function setupMovieActions(movie) {
     const watchBtn = document.getElementById('watch-btn');
     const downloadBtn = document.getElementById('download-btn');
 
     if (watchBtn) {
-        watchBtn.onclick = function () {
-            if (movie && movie.watchLink) {
-                openLink(movie.watchLink);
-            } else {
-                alert('Watch link not available for this movie.');
-            }
-        };
+        if (movie && movie.watchLink) {
+            watchBtn.href = movie.watchLink;
+        } else {
+            watchBtn.removeAttribute('href');
+            watchBtn.style.opacity = '0.5';
+            watchBtn.style.pointerEvents = 'none';
+        }
     }
 
     if (downloadBtn) {
-        downloadBtn.onclick = function () {
-            downloadMovie(movie ? movie.downloadLink : null);
-        };
+        if (movie && movie.downloadLink) {
+            downloadBtn.href = movie.downloadLink;
+        } else {
+            downloadBtn.removeAttribute('href');
+            downloadBtn.style.opacity = '0.5';
+            downloadBtn.style.pointerEvents = 'none';
+        }
     }
 }
 
