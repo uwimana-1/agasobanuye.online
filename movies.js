@@ -5618,7 +5618,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/CHOCOLATE.jpeg",
+    poster: "images/CHOCOLATE2.jpeg",
     description: "A 2008 Thai martial arts action drama. Zen, a young autistic woman with a gift for mimicking fight moves, takes on rival gangs to collect old debts and pay for her mother's cancer treatment.",
     year: 2008,
     interpreter: "SANKARA",
