@@ -238,25 +238,19 @@ function doSearch() {
         movie.interpreter.toLowerCase().includes(term)
     );
     
-    // Create simple HTML with visible buttons
+    // Create simple HTML cards - click opens the detail page
     let html = '';
     results.forEach(movie => {
+        const idx = movies.indexOf(movie);
         html += `
-            <div style="background: #1a1a1a; border-radius: 10px; padding: 15px; margin: 10px; border: 1px solid #333;">
-                <div style="display: flex; gap: 15px;">
-                    <img src="${movie.poster}" style="width: 100px; height: 150px; object-fit: cover; border-radius: 5px;">
-                    <div style="flex: 1;">
-                        <h3 style="color: white; margin: 0 0 10px 0;">${movie.title}</h3>
-                        <p style="color: #ccc; margin: 0 0 15px 0;">${movie.interpreter}</p>
-                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-                            <button onclick="window.open('${movie.watchLink}', '_blank')" style="background: #e50914; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer;">
-                                <i class="fas fa-play"></i> Watch
-                            </button>
-                            <button onclick="downloadMovie('${movie.downloadLink}')" style="background: #28a745; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer;">
-                                <i class="fas fa-download"></i> Download
-                            </button>
-                        </div>
-                    </div>
+            <div class="movie-card" onclick="window.location.href='movie.html?i=${idx}'" style="cursor:pointer">
+                <div style="position: relative;">
+                    <img src="${movie.poster}" alt="${movie.title}" class="movie-poster" loading="lazy" decoding="async">
+                    <div class="play-button"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="movie-card-info">
+                    <div class="movie-card-title">${movie.title}</div>
+                    <div class="movie-card-interpreter">${movie.interpreter || ''}</div>
                 </div>
             </div>
         `;
@@ -454,24 +448,21 @@ function clearSearch() {
     }
 }
 
-// Create a movie card: poster + info + Watch/Download buttons (no share)
+// Create a movie card: poster + info only. Clicking opens the detail page
+// which lists the movie's parts/episodes with Watch/Download buttons.
 function createMovieCard(movie) {
+    const idx = movies.indexOf(movie);
     return `
-        <div class="movie-card">
+        <div class="movie-card" onclick="window.location.href='movie.html?i=${idx}'">
             <div class="movie-poster-wrap">
                 <img src="${movie.poster}" alt="${movie.title}" class="movie-poster" loading="lazy" decoding="async">
+                <div class="play-button">
+                    <i class="fas fa-play"></i>
+                </div>
             </div>
             <div class="movie-card-info">
                 <div class="movie-card-title">${movie.title}</div>
                 <div class="movie-card-interpreter">${movie.interpreter || ''}${movie.year ? ' • ' + movie.year : ''}</div>
-                <div class="movie-actions">
-                    <button class="watch-btn" onclick="window.open('${movie.watchLink}', '_blank')">
-                        <i class="fas fa-play"></i> Watch
-                    </button>
-                    <button class="download-btn" onclick="downloadMovie('${movie.downloadLink}')">
-                        <i class="fas fa-download"></i> Download
-                    </button>
-                </div>
             </div>
         </div>
     `;
@@ -565,11 +556,10 @@ function parseEpisodeCode(title) {
     return { season: 0, ep: 0 };
 }
 
-// Show all seasons and episodes when series card is clicked.
-// Renders a clean vertical list: "#n - TITLE" + Watch/Download buttons.
-function showSeriesAllEpisodes(seriesName, allEpisodes) {
-    const seriesContainer = document.getElementById('series-movies');
-    if (!seriesContainer) return;
+// Build the episode list element shared by the series view and movie detail page.
+// backHTML is the onclick handler for the back button.
+function buildEpisodeList(seriesName, allEpisodes, backHTML) {
+    const wrap = document.createElement('div');
 
     // Sort episodes by season then episode number (unparsed keep original order at the end)
     const sorted = allEpisodes.map((ep, i) => ({ ep, i, code: parseEpisodeCode(ep.title) }))
@@ -579,19 +569,16 @@ function showSeriesAllEpisodes(seriesName, allEpisodes) {
             return a.i - b.i;
         });
 
-    // Header with back button + episode count
     const header = document.createElement('div');
     header.className = 'episodes-header';
     header.innerHTML = `
-        <button class="back-to-series-btn" onclick="renderSeries()">
-            <i class="fas fa-arrow-left"></i> Back to Series
+        <button class="back-to-series-btn" onclick="${backHTML}">
+            <i class="fas fa-arrow-left"></i> Back
         </button>
         <h3>${seriesName}</h3>
         <span class="episode-total">${sorted.length} episode${sorted.length > 1 ? 's' : ''}</span>
     `;
-
-    seriesContainer.innerHTML = '';
-    seriesContainer.appendChild(header);
+    wrap.appendChild(header);
 
     const list = document.createElement('div');
     list.className = 'episode-list';
@@ -619,7 +606,17 @@ function showSeriesAllEpisodes(seriesName, allEpisodes) {
         list.appendChild(row);
     });
 
-    seriesContainer.appendChild(list);
+    wrap.appendChild(list);
+    return wrap;
+}
+
+// Show all seasons and episodes when series card is clicked.
+function showSeriesAllEpisodes(seriesName, allEpisodes) {
+    const seriesContainer = document.getElementById('series-movies');
+    if (!seriesContainer) return;
+    seriesContainer.innerHTML = '';
+    seriesContainer.appendChild(
+        buildEpisodeList(seriesName, allEpisodes, 'renderSeries()'));
 }
 
 // Create series card that shows all episodes when clicked
@@ -686,31 +683,24 @@ function showSeriesEpisodes(seriesName, episodes) {
     seriesContainer.appendChild(episodesContainer);
 }
 
-// Create movie scroll card for horizontal sections
+// Create movie card for grid sections: poster + info only, click opens detail page
 function createMovieScrollCard(movie) {
     const card = document.createElement('div');
     card.className = 'movie-card';
     card.style.cursor = 'pointer';
-    card.style.minWidth = '200px';
-    
+    const idx = movies.indexOf(movie);
+    card.onclick = () => { window.location.href = 'movie.html?i=' + idx; };
+
     card.innerHTML = `
         <div style="position: relative;">
-            <img src="${movie.poster}" alt="${movie.title}" class="movie-poster" loading="lazy">
+            <img src="${movie.poster}" alt="${movie.title}" class="movie-poster" loading="lazy" decoding="async">
             <div class="play-button">
                 <i class="fas fa-play"></i>
             </div>
         </div>
         <div class="movie-card-info">
             <div class="movie-card-title">${movie.title}</div>
-            <div class="movie-card-interpreter">${movie.interpreter}</div>
-            <div class="movie-actions">
-                <button class="watch-btn" onclick="window.open('${movie.watchLink}', '_blank')">
-                    <i class="fas fa-play"></i> Watch
-                </button>
-                <button class="download-btn" onclick="downloadMovie('${movie.downloadLink}')">
-                    <i class="fas fa-download"></i> Download
-                </button>
-            </div>
+            <div class="movie-card-interpreter">${movie.interpreter || ''}${movie.year ? ' • ' + movie.year : ''}</div>
         </div>
     `;
     
@@ -732,23 +722,24 @@ function scrollSection(sectionId, direction) {
 // Initialize movie detail page
 function initializeMoviePage() {
     const urlParams = new URLSearchParams(window.location.search);
+    // Prefer the array index (?i=) because many episodes share the same id
+    const idxParam = urlParams.get('i');
     const movieId = urlParams.get('id');
-    
-    if (!movieId) {
-        showError();
-        return;
-    }
-    
-    // Simulate loading
+
     setTimeout(() => {
-        const movie = movies.find(m => m.id === movieId);
-        
+        let movie = null;
+        if (idxParam !== null && movies[parseInt(idxParam, 10)]) {
+            movie = movies[parseInt(idxParam, 10)];
+        } else if (movieId) {
+            movie = movies.find(m => m.id === movieId) || null;
+        }
+
         if (movie) {
             displayMovieDetails(movie);
         } else {
             showError();
         }
-    }, 500);
+    }, 300);
 }
 
 // Download movie function
@@ -892,7 +883,26 @@ function displayMovieDetails(movie) {
     
     // Setup button actions
     setupMovieActions(movie);
-    
+
+    // If this title belongs to a multi-part series, list every part/episode
+    // with its own Watch/Download buttons
+    const epContainer = document.getElementById('episode-list-container');
+    if (epContainer) {
+        const isSeries = String(movie.type || '').toLowerCase() === 'series';
+        const base = seriesBaseName(movie.title).toUpperCase();
+        const siblings = movies.filter(m =>
+            String(m.type || '').toLowerCase() === 'series' &&
+            seriesBaseName(m.title).toUpperCase() === base);
+        if (isSeries && siblings.length > 1) {
+            epContainer.innerHTML = '';
+            epContainer.appendChild(
+                buildEpisodeList(seriesBaseName(movie.title), siblings, 'history.back()'));
+            epContainer.style.display = 'block';
+        } else {
+            epContainer.style.display = 'none';
+        }
+    }
+
     // Load popular movies in detail page
     loadPopularMoviesInDetail();
 }
