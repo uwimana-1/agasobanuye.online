@@ -12964,5 +12964,33 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series/2026/america/rocky/movi/Warrior_Kid.mp4",
     downloadLink: "https://isatafilez.my/files/series/2026/america/rocky/movi/Warrior_Kid.mp4"
   },
+  {
+    id: "945",
+    title: "THE ISLAND PART 1",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/ISLAND.jpeg",
+    description: "In 2019, Lincoln Six-Echo is a resident of a seemingly Utopian but contained facility. Like all of the inhabitants of this carefully controlled environment, Lincoln hopes to be chosen to go to The Island, reportedly the last uncontaminated location on the planet. But Lincoln soon discovers that everything about his existence is a lie.",
+    year: 2005,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Sci-Fi", "Thriller"],
+    watchLink: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_A.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_A.mp4"
+  },
+  {
+    id: "946",
+    title: "THE ISLAND PART 2",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/ISLAND.jpeg",
+    description: "In 2019, Lincoln Six-Echo is a resident of a seemingly Utopian but contained facility. Like all of the inhabitants of this carefully controlled environment, Lincoln hopes to be chosen to go to The Island, reportedly the last uncontaminated location on the planet. But Lincoln soon discovers that everything about his existence is a lie.",
+    year: 2005,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action", "Sci-Fi", "Thriller"],
+    watchLink: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_B.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_B.mp4"
+  },
 
   ];
