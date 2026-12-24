@@ -22149,4 +22149,155 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/ngr6luiqbtgdlsw/Game_Of_Throne_S8_Final.mp4/file"
   },
 
+
+  {
+    id: "11538",
+    title: "GAME OF THRONES S6EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/wd9x81benpxommp/Game_Of_Throne_S6_Ep1.mp4/file"
+  },
+
+  {
+    id: "11539",
+    title: "GAME OF THRONES S6EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/d7ulnku1sd91c5a/Game_Of_Throne_S6_Ep2.mp4/file"
+  },
+
+  {
+    id: "11540",
+    title: "GAME OF THRONES S6EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/nrjpf8c0y466d10/Game_Of_Throne_S6_Ep3.mp4/file"
+  },
+
+  {
+    id: "11541",
+    title: "GAME OF THRONES S6EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/80fctm43imjncvu/Game_Of_Throne_S6_Ep4.mp4/file"
+  },
+
+  {
+    id: "11542",
+    title: "GAME OF THRONES S6EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/9cihjv00m2tuvhx/Game_Of_Throne_S6_Ep5.mp4/file"
+  },
+
+  {
+    id: "11543",
+    title: "GAME OF THRONES S6EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/myorslpighngrwe/Game_Of_Throne_S6_Ep6.mp4/file"
+  },
+
+  {
+    id: "11544",
+    title: "GAME OF THRONES S6EP7",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/s4p20s5qjcvi9ek/Game_Of_Throne_S6_Ep7.mp4/file"
+  },
+
+  {
+    id: "11545",
+    title: "GAME OF THRONES S6EP8",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/saqitnol1oh3a94/Game_Of_Throne_S6_Ep8.mp4/file"
+  },
+
+  {
+    id: "11546",
+    title: "GAME OF THRONES S6EP9",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/7qdoh22hywav5oq/Game_Of_Throne_S6_Ep9.mp4/file"
+  },
+
+  {
+    id: "11547",
+    title: "GAME OF THRONES S6EP10",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GOT.jpeg",
+    description: "Nine noble families wage war against each other in order to gain control over the mythical land of Westeros. Meanwhile, a force is rising after millenniums and threatens the existence of living men.",
+    year: 2016,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Drama", "Fantasy"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/2196hvyobjugjkj/Game_Of_Throne_S6_Ep10_Final.mp4/file"
+  },
+
   ];
