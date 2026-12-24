@@ -2365,12 +2365,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#jderd",
-     downloadLink: "https://agasobanuye.seekplayer.me/#jderd&dl=1"
+    watchLink: "https://hgcloud.to/wa88fn01tcni",
+     downloadLink: "https://www.mediafire.com/file/ybmjgzucj8mbuim/50_STATES_OF_FRIGHT_HD_EP1.mp4/file"
   },
   {
     id: "5",
@@ -2379,12 +2379,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#ekncg",
-     downloadLink: "https://agasobanuye.seekplayer.me/#ekncg&dl=1"
+    watchLink: "https://hgcloud.to/qmj6b07keuxe",
+     downloadLink: "https://www.mediafire.com/file/njg5eljid3k2kdk/50_STATES_OF_FRIGHT_HD_EP2.mp4/file"
   },
   {
     id: "5",
@@ -2393,12 +2393,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#5oh1j",
-     downloadLink: "https://agasobanuye.seekplayer.me/#5oh1j&dl=1"
+    watchLink: "https://hgcloud.to/95alepupaziw",
+     downloadLink: "https://www.mediafire.com/file/jwei3ci8y2joorx/50_STATES_OF_FRIGHT_HD_EP3.mp4/file"
   },
   {
     id: "5",
@@ -2407,12 +2407,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#mlvlm",
-     downloadLink: "https://agasobanuye.seekplayer.me/#mlvlm&dl=1"
+    watchLink: "https://hgcloud.to/vwev2mdunpl0",
+     downloadLink: "https://www.mediafire.com/file/gl5us1owf27fc4z/50_STATES_OF_FRIGHT_HD_EP4.mp4/file"
   },
   {
     id: "5",
@@ -2421,12 +2421,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#igczw",
-     downloadLink: "https://agasobanuye.seekplayer.me/#igczw&dl=1"
+    watchLink: "https://hgcloud.to/njrohv9qz0io",
+     downloadLink: "https://www.mediafire.com/file/9xc4nubgebd6i5f/50_STATES_OF_FRIGHT_HD_EP5.mp4/file"
   },
   {
     id: "5",
@@ -2435,12 +2435,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#igcmb",
-     downloadLink: "https://agasobanuye.seekplayer.me/#igcmb&dl=1"
+    watchLink: "https://hgcloud.to/gcho4ilmqodv",
+     downloadLink: "https://www.mediafire.com/file/wj7t71ipqk8r5hj/50_STATES_OF_FRIGHT_HD_EP6_A.mp4/file"
   },
   {
     id: "5",
@@ -2449,12 +2449,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#kpijn",
-     downloadLink: "https://agasobanuye.seekplayer.me/#kpijn&dl=1"
+    watchLink: "https://hgcloud.to/17kqqu607k3r",
+     downloadLink: "https://www.mediafire.com/file/j92m1684yty8e11/50_STATES_OF_FRIGHT_HD_EP6_B.mp4/file"
   },
   {
     id: "5",
@@ -2463,12 +2463,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#lj31s",
-     downloadLink: "https://agasobanuye.seekplayer.me/#lj31s&dl=1"
+    watchLink: "https://hgcloud.to/bmr1m063zafc",
+     downloadLink: "https://www.mediafire.com/file/vwhsgz0txf3rrpu/50_STATES_OF_FRIGHT_HD_EP7.mp4/file"
   },
   {
     id: "5",
@@ -2477,12 +2477,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#6zjzd",
-     downloadLink: "https://agasobanuye.seekplayer.me/#6zjzd&dl=1"
+    watchLink: "https://hgcloud.to/dviiv545la68",
+     downloadLink: "https://www.mediafire.com/file/1l8iwxr9rhd6zvw/50_STATES_OF_FRIGHT_HD_EP8.mp4/file"
   },
   {
     id: "5",
@@ -2491,12 +2491,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#snuyl",
-     downloadLink: "https://agasobanuye.seekplayer.me/#snuyl&dl=1"
+    watchLink: "https://hgcloud.to/xt5oshtf12vc",
+     downloadLink: "https://www.mediafire.com/file/q5og9864dj7cck9/50_STATES_OF_FRIGHT_HD_EP9.mp4/file"
   },
   {
     id: "5",
@@ -2505,12 +2505,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/50.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#igczr",
-     downloadLink: "https://agasobanuye.seekplayer.me/#igczr&dl=1"
+    watchLink: "https://hgcloud.to/9gq0bgc7j6xi",
+     downloadLink: "https://www.mediafire.com/file/mpxl4kx9f2jk6ua/50_STATES_OF_FRIGHT_HD_EP10.mp4/file"
   },
   {
     id: "5",
