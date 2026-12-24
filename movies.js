@@ -14560,6 +14560,20 @@ const movies = [
   },
   {
     id: "10419",
+    title: "DOING LIFE",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DOINGLIFE.jpeg",
+    description: "A single mother and an incarcerated man forge an unlikely bond through heartfelt letters, unlocking a door to redemption, hope and love against all odds.",
+    year: 2025,
+    interpreter: "ROCKY",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://hgcloud.to/z5hx9zqrl642",
+    downloadLink: "https://www.mediafire.com/file/ouzzvgmjpz6v54z/DOING+LIFE+__.mp4/file"
+  },
+  {
+    id: "10419",
     title: "FRIENDS SEX AND GAMES S1EP1",
     type: "Series",
     isFeatured: true,
