@@ -174,6 +174,30 @@ function renderFeaturedMovies() {
     });
 }
 
+// Render trending movies section: top titles by view count
+function renderTrending() {
+    const trendingContainer = document.getElementById('trending-movies');
+    if (!trendingContainer) return;
+
+    const trendingMovies = movies
+        .map((movie, idx) => ({ movie, idx }))
+        .filter(({ movie }) =>
+            String(movie.type || '').toLowerCase() !== 'series' && !isMultiPart(movie.title))
+        .sort((a, b) => getViewCount(b.idx) - getViewCount(a.idx))
+        .slice(0, 12)
+        .map(({ movie }) => movie);
+
+    if (trendingMovies.length === 0) {
+        trendingContainer.innerHTML = '<p class="no-movies">No trending movies available.</p>';
+        return;
+    }
+
+    trendingContainer.innerHTML = '';
+    trendingMovies.forEach(movie => {
+        trendingContainer.appendChild(createMovieScrollCard(movie));
+    });
+}
+
 // Render action movies section
 function renderActionMovies() {
     const actionContainer = document.getElementById('action-movies');
@@ -902,6 +926,7 @@ function initializeHomePage() {
     console.log('Sample movie:', movies[0]);
     
     renderHero();
+    renderTrending();
     renderFeaturedMovies();
     renderActionMovies();
     renderSeries();
@@ -1025,7 +1050,11 @@ function displayMovieDetails(movie) {
 // Load popular movies in detail page
 function loadPopularMoviesInDetail() {
     const popularContainer = document.getElementById('detail-popular-movies');
-    const popularMovies = movies.filter(movie => movie.isPopular);
+    const popularMovies = movies
+        .map((movie, idx) => ({ movie, idx }))
+        .filter(({ movie }) => movie.isPopular)
+        .sort((a, b) => getViewCount(b.idx) - getViewCount(a.idx))
+        .map(({ movie }) => movie);
     
     if (popularMovies.length === 0) {
         popularContainer.innerHTML = '<p class="no-movies">No popular movies available.</p>';
