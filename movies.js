@@ -4010,7 +4010,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "images/MANIPULATED.jpeg",
+    poster: "images/MANIPULATED2.jpeg",
     description: "Episode 9 of The Manipulated.",
     year: 2025,
     interpreter: "ROCKY",
