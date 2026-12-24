@@ -13341,6 +13341,34 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/u66ird68xftyolv/AUGAST_RUSH_DJ_ERIC_0790881712.mp4/file"
   },
   {
+    id: "1017",
+    title: "KABHI KHUSHI KABHIE GHAM PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/K3G.jpeg",
+    description: "A wealthy Indian family torn apart by ambition and pride is slowly reunited when the estranged father returns, testing the bonds of love between brothers, parents and children.",
+    year: 2001,
+    interpreter: "JUNIOR GITI",
+    genre: ["Drama", "Family", "Indian"],
+    watchLink: "https://www.mediafire.com/file/n05h1oialt2c5et/Kabhi+Kush+A+Hd.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/n05h1oialt2c5et/Kabhi+Kush+A+Hd.mp4/file"
+  },
+  {
+    id: "1018",
+    title: "KABHI KHUSHI KABHIE GHAM PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/K3G.jpeg",
+    description: "A wealthy Indian family torn apart by ambition and pride is slowly reunited when the estranged father returns, testing the bonds of love between brothers, parents and children.",
+    year: 2001,
+    interpreter: "JUNIOR GITI",
+    genre: ["Drama", "Family", "Indian"],
+    watchLink: "https://www.mediafire.com/file/lyw79kjbafw4t9y/Kabhi+kush+B.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/lyw79kjbafw4t9y/Kabhi+kush+B.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
