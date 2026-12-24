@@ -13118,5 +13118,19 @@ const movies = [
     watchLink: "https://www.mediafire.com/file/npi0lya5qxf9bea/KEY_TO_THE_PHOENIX_HEART_EP04.mp4/file",
     downloadLink: "https://www.mediafire.com/file/npi0lya5qxf9bea/KEY_TO_THE_PHOENIX_HEART_EP04.mp4/file"
   },
+  {
+    id: "954",
+    title: "WONDER WOMAN 2",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/WONDER2.jpeg",
+    description: "In 1984, Diana Prince faces a powerful new threat when a mysterious wish-granting artifact brings unexpected consequences and puts the world in danger.",
+    year: 2020,
+    interpreter: "B THE GREAT",
+    genre: ["Action", "Adventure", "Fantasy"],
+    watchLink: "https://www.mediafire.com/file/dacqufuspsf7dih/www.agasobanuyenow.com+-+Wonder+Woman+2.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/dacqufuspsf7dih/www.agasobanuyenow.com+-+Wonder+Woman+2.mp4/file"
+  },
 
   ];
