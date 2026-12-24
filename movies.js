@@ -6304,7 +6304,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/HERCULES.jpeg",
+    poster: "images/HERCULES2.jpeg",
     description: "The governor of Thrace and his daughter request Hercules, a famous wandering mercenary accompanied by his loyal followers, to enable them to trounce a cruel warlord. The task is full of pitfalls.",
     year: 2014,
     interpreter: "GAHEZA SIMBA",
