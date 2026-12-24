@@ -5074,7 +5074,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/KIDKING.jpeg",
+    poster: "images/KIDKING2.jpeg",
     description: "Old-school magic meets the modern world when young Alex stumbles upon the mythical sword Excalibur. He soon unites his friends and enemies, and they become knights who join forces with the legendary wizard Merlin. Together, they must save mankind from the wicked enchantress Morgana and her army of supernatural warriors.",
     year: 2019,
     interpreter: "ROCKY",
