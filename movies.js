@@ -13175,6 +13175,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/qcks854b0w3pbbn/JURASSIC+WORLD+C.mp4/file"
   },
   {
+    id: "990",
+    title: "WONDER WOMAN 1",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/WONDERWOMAN.jpeg",
+    description: "An Amazon princess leaves her sheltered island home to explore the world and discovers her true powers while fighting to stop a devastating war.",
+    year: 2017,
+    interpreter: "PK",
+    genre: ["Action", "Adventure", "Fantasy"],
+    watchLink: "https://www.mediafire.com/file/ptjc7atb8ouwh9p/www.agasobanuyenow.com+-+Wonder+Woman+1.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/ptjc7atb8ouwh9p/www.agasobanuyenow.com+-+Wonder+Woman+1.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
