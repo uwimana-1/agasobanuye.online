@@ -18289,4 +18289,47 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/rca8h2n1shwdl4t/BEAUTY+IN+BLACK+S03E08.mp4/file"
   },
 
+  {
+    id: "11261",
+    title: "OASIS S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OASIS.jpeg",
+    description: "Oasis is the most luxurious vacation resort in the country - a paradise for the wealthiest families; everything falls apart when the police storm in to investigate a mysterious disappearance; until it is solved, no one is allowed to leave the resort.",
+    year: 2025,
+    interpreter: "DYLAN",
+    genre: ["Drama", "Mystery"],
+    watchLink: "https://hgcloud.to/dgs2wsdzbz5f",
+    downloadLink: "https://www.mediafire.com/file/2y4p5uh92avwk9e/Oasis_Ep1.mp4/file"
+  },
+  {
+    id: "11262",
+    title: "OASIS S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OASIS.jpeg",
+    description: "Oasis is the most luxurious vacation resort in the country - a paradise for the wealthiest families; everything falls apart when the police storm in to investigate a mysterious disappearance; until it is solved, no one is allowed to leave the resort.",
+    year: 2025,
+    interpreter: "DYLAN",
+    genre: ["Drama", "Mystery"],
+    watchLink: "https://hgcloud.to/n25u2k6yuarx",
+    downloadLink: "https://www.mediafire.com/file/w617dfnlygyhok6/Oasis_Ep2.mp4/file"
+  },
+  {
+    id: "11263",
+    title: "OASIS S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OASIS.jpeg",
+    description: "Oasis is the most luxurious vacation resort in the country - a paradise for the wealthiest families; everything falls apart when the police storm in to investigate a mysterious disappearance; until it is solved, no one is allowed to leave the resort.",
+    year: 2025,
+    interpreter: "DYLAN",
+    genre: ["Drama", "Mystery"],
+    watchLink: "https://hgcloud.to/3wgi8fe2llsz",
+    downloadLink: "https://www.mediafire.com/file/crcmu0fdyp9shw3/Oasis_Ep3.mp4/file"
+  },
+
   ];
