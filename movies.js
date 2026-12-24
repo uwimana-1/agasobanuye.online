@@ -12502,5 +12502,47 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep8.mp4",
     downloadLink: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep8.mp4"
   },
+  {
+    id: "890",
+    title: "SISTERS FEUD EP1",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS.jpeg",
+    description: "A romance series following two sisters caught in a bitter feud.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", "Romance"],
+    watchLink: "https://www.mediafire.com/file/vns3eqzdyu536h6/www.agasobanuyenow.com+-+S01+-+EP01+-+Sisters'+Feud+-+Rocky.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/vns3eqzdyu536h6/www.agasobanuyenow.com+-+S01+-+EP01+-+Sisters'+Feud+-+Rocky.mp4/file"
+  },
+  {
+    id: "891",
+    title: "SISTERS FEUD EP2",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS.jpeg",
+    description: "A romance series following two sisters caught in a bitter feud.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", "Romance"],
+    watchLink: "https://www.mediafire.com/file/tz9x4qeua52mlic/S01+-+EP02+-+Sisters'+Feud+-+Rocky.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/tz9x4qeua52mlic/S01+-+EP02+-+Sisters'+Feud+-+Rocky.mp4/file"
+  },
+  {
+    id: "892",
+    title: "SISTERS FEUD EP3",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SISTERS.jpeg",
+    description: "A romance series following two sisters caught in a bitter feud.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", "Romance"],
+    watchLink: "https://www.mediafire.com/file/5hqhl18ia3aon7k/oshakurmovies.party+S01+-+EP03+-+Sisters'+Feud+-+Rocky.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/5hqhl18ia3aon7k/oshakurmovies.party+S01+-+EP03+-+Sisters'+Feud+-+Rocky.mp4/file"
+  },
 
   ];
