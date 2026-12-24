@@ -12894,5 +12894,19 @@ const movies = [
     watchLink: "https://vsembed.com/c60em",
     downloadLink: "https://www.mediafire.com/file/g3s3x7t47nn50gu/Samson.mp4/file"
   },
+  {
+    id: "940",
+    title: "MOWGLI",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MOWGLI.jpeg",
+    description: "The adventure of Mowgli, a boy raised by wolves in the Indian jungle.",
+    year: 2026,
+    interpreter: "GAHEZA SIMBA",
+    genre: ["Adventure", "Family"],
+    watchLink: "https://www.mediafire.com/file/6kf51zzc27uu20g/MOWGLI.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/6kf51zzc27uu20g/MOWGLI.mp4/file"
+  },
 
   ];
