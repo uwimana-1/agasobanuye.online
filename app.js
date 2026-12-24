@@ -688,7 +688,8 @@ function parseEpisodeCode(title) {
 
 // Build the episode list element shared by the series view and movie detail page.
 // backHTML is the onclick handler for the back button.
-function buildEpisodeList(seriesName, allEpisodes, backHTML) {
+// posterUrl (optional) shows the season's poster as a banner on top of the list.
+function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
     const wrap = document.createElement('div');
 
     // Sort episodes by season then episode number (unparsed keep original order at the end)
@@ -709,6 +710,20 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML) {
         <span class="episode-total">${sorted.length} episode${sorted.length > 1 ? 's' : ''}</span>
     `;
     wrap.appendChild(header);
+
+    // Season poster banner at the top of the episode list
+    if (posterUrl) {
+        const banner = document.createElement('div');
+        banner.className = 'season-banner';
+        banner.innerHTML = `
+            <img src="${posterUrl}" alt="${seriesName}" class="season-banner-poster" loading="lazy" decoding="async">
+            <div class="season-banner-info">
+                <div class="season-banner-title">${seriesName}</div>
+                <div class="season-banner-meta">${sorted.length} episode${sorted.length > 1 ? 's' : ''}</div>
+            </div>
+        `;
+        wrap.appendChild(banner);
+    }
 
     const list = document.createElement('div');
     list.className = 'episode-list';
@@ -750,7 +765,8 @@ function showSeriesAllEpisodes(seriesName, allEpisodes, groupKey) {
     if (!seriesContainer) return;
     seriesContainer.innerHTML = '';
 
-    const detail = buildEpisodeList(seriesName, allEpisodes, 'renderSeries()');
+    const detail = buildEpisodeList(seriesName, allEpisodes, 'renderSeries()',
+        allEpisodes[0] && allEpisodes[0].poster);
 
     // Right sidebar: other series/multi-part posters, vertical stack
     const groups = window.__seriesGroups || [];
@@ -1085,7 +1101,7 @@ function displayMovieDetails(movie) {
         if (isSeries && siblings.length > 1) {
             epContainer.innerHTML = '';
             epContainer.appendChild(
-                buildEpisodeList(seriesBaseName(movie.title), siblings, 'history.back()'));
+                buildEpisodeList(seriesBaseName(movie.title), siblings, 'history.back()', movie.poster));
             epContainer.style.display = 'block';
         } else {
             epContainer.style.display = 'none';

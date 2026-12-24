@@ -1969,3 +1969,55 @@ body {
 .movie-views i {
     color: var(--primary, #e50914);
 }
+
+/* ===== Season poster banner above episode list ===== */
+.season-banner {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--card-bg, #1a1a1a);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.season-banner-poster {
+    width: 72px;
+    height: 108px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.season-banner-info {
+    min-width: 0;
+}
+
+.season-banner-title {
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.season-banner-meta {
+    color: var(--muted-text);
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+
+@media (max-width: 600px) {
+    .season-banner-poster {
+        width: 56px;
+        height: 84px;
+    }
+    .season-banner-title {
+        font-size: 1rem;
+    }
+}
