@@ -1889,6 +1889,10 @@ body {
     display: flex;
     gap: 1.5rem;
     align-items: flex-start;
+    /* The series container is a poster grid - the detail view must span
+       the full row so the episode list and sidebar sit on opposite sides */
+    grid-column: 1 / -1;
+    width: 100%;
 }
 
 .series-detail-main {
