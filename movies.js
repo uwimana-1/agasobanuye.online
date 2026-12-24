@@ -13020,5 +13020,33 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series/2026/india/JAILER_2_B_2026_perfect.mp4",
     downloadLink: "https://isatafilez.my/files/series/2026/india/JAILER_2_B_2026_perfect.mp4"
   },
+  {
+    id: "949",
+    title: "THE FAMILY PLAN PART 1",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FAMILYPLAN.jpeg",
+    description: "A hitman must go into witness protection with an unsuspecting suburban family while staying one step ahead of the mob.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Action", "Comedy"],
+    watchLink: "https://isatafilez.my/files/Serie%2FRocky%2FFAMILY_PLAN_A.mp4",
+    downloadLink: "https://isatafilez.my/files/Serie%2FRocky%2FFAMILY_PLAN_A.mp4"
+  },
+  {
+    id: "950",
+    title: "THE FAMILY PLAN PART 2",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FAMILYPLAN.jpeg",
+    description: "A hitman must go into witness protection with an unsuspecting suburban family while staying one step ahead of the mob.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Action", "Comedy"],
+    watchLink: "https://isatafilez.my/files/Serie%2FRocky%2FFAMILY_PLAN_B.mp4",
+    downloadLink: "https://isatafilez.my/files/Serie%2FRocky%2FFAMILY_PLAN_B.mp4"
+  },
 
   ];
