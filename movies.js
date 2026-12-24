@@ -12950,5 +12950,19 @@ const movies = [
     watchLink: "https://www.mediafire.com/file/bqvwlilvybj5hu3/THE+KID+WHO+WOULD+BE+KING+CINEVAA.STORE.mp4/file",
     downloadLink: "https://www.mediafire.com/file/bqvwlilvybj5hu3/THE+KID+WHO+WOULD+BE+KING+CINEVAA.STORE.mp4/file"
   },
+  {
+    id: "944",
+    title: "WAY OF THE WARRIOR KID",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/WARRIOR.jpeg",
+    description: "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to become a Warrior Kid as he enters high school.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Action", "Drama"],
+    watchLink: "https://isatafilez.my/files/series/2026/america/rocky/movi/Warrior_Kid.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/america/rocky/movi/Warrior_Kid.mp4"
+  },
 
   ];
