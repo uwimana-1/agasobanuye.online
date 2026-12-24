@@ -13203,6 +13203,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/ptih5wvw7ed61st/THE_MIDNIGHT_MEAT_TRAIN_BY_SANKARA.mp4/file"
   },
   {
+    id: "1001",
+    title: "KATE",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/KATE.jpeg",
+    description: "A black ops assassin who has been poisoned has just 24 hours to get revenge on her enemies before she dies.",
+    year: 2022,
+    interpreter: "ROCKY",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://www.mediafire.com/file/jn9jhhn4a338sbi/KATE+cinevaa.store.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/jn9jhhn4a338sbi/KATE+cinevaa.store.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
