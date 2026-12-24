@@ -5636,12 +5636,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#hogo3",
-     downloadLink: "https://agasobanuye.seekplayer.me/#hogo3&dl=1"
+    watchLink: "https://hgcloud.to/a0qb4ety3yea",
+     downloadLink: "https://www.mediafire.com/file/ukj328musq5brsx/Queen_For_Seven_Days_Ep1_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5650,12 +5650,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#8u9bb",
-     downloadLink: "https://agasobanuye.seekplayer.me/#8u9bb&dl=1"
+    watchLink: "https://hgcloud.to/yzetfyd6tt49",
+     downloadLink: "https://www.mediafire.com/file/h9ym0vkgcducscr/Queen_For_Seven_Days_Ep2_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5664,12 +5664,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#hogwt",
-     downloadLink: "https://agasobanuye.seekplayer.me/#hogwt&dl=1"
+    watchLink: "https://hgcloud.to/goxxjjtwnv4a",
+     downloadLink: "https://www.mediafire.com/file/tc375i59reowbji/Queen_For_Seven_Days_Ep3_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5678,12 +5678,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#k96gu",
-     downloadLink: "https://agasobanuye.seekplayer.me/#k96gu&dl=1"
+    watchLink: "https://hgcloud.to/gdgv32kip4nb",
+     downloadLink: "https://www.mediafire.com/file/c82hh8n4gmzf4kt/Queen_For_Seven_Days_Ep4_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5692,12 +5692,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#ipjw5",
-     downloadLink: "https://agasobanuye.seekplayer.me/#ipjw5&dl=1"
+    watchLink: "https://hgcloud.to/kl7ztgmfn0g4",
+     downloadLink: "https://www.mediafire.com/file/w1ruq39886xslb8/Queen_for_Seven_Days_Ep5_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5706,12 +5706,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#jzqlv",
-     downloadLink: "https://agasobanuye.seekplayer.me/#jzqlv&dl=1"
+    watchLink: "https://hgcloud.to/y2corpwob7q0",
+     downloadLink: "https://www.mediafire.com/file/hhssr1dvjxjoylv/Queen_For_Seven_Days_Ep6_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5720,12 +5720,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#byf81",
-     downloadLink: "https://agasobanuye.seekplayer.me/#byf81&dl=1"
+    watchLink: "https://hgcloud.to/y6cffdfbnziu",
+     downloadLink: "https://www.mediafire.com/file/9nh9jawtg6dl8bf/Queen_For_Seven_Days_Ep7_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5734,12 +5734,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#w8kcl",
-     downloadLink: "https://agasobanuye.seekplayer.me/#w8kcl&dl=1"
+    watchLink: "https://hgcloud.to/d0xj808px70o",
+     downloadLink: "https://www.mediafire.com/file/qt9yttehlvztz6d/Queen_For_Seven_Days_Ep8_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5748,12 +5748,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#8u9gg",
-     downloadLink: "https://agasobanuye.seekplayer.me/#8u9gg&dl=1"
+    watchLink: "https://hgcloud.to/tecr9dwfnvp6",
+     downloadLink: "https://www.mediafire.com/file/oh2oip9rdg1820e/Queen_For_Seven_Days_Ep9_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5762,12 +5762,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#awnqi",
-     downloadLink: "https://agasobanuye.seekplayer.me/#awnqi&dl=1"
+    watchLink: "https://hgcloud.to/f9sa9wmp5wn4",
+     downloadLink: "https://www.mediafire.com/file/qt2nuvtbheak26g/Queen_For_Seven_Days_Ep10_Hd.mp4/file"
   },
    {
     id: "5",
@@ -5776,12 +5776,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#hogy6",
-     downloadLink: "https://agasobanuye.seekplayer.me/#hogy6&dl=1"
+    watchLink: "https://hgcloud.to/br94er8nmyjj",
+     downloadLink: "https://www.mediafire.com/file/2bor4aw4qkl5bqc/Queen+For+Seven+Days+Ep11+Hd.mp4/file"
   },
   {
     id: "5",
@@ -5790,12 +5790,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#snex8",
-     downloadLink: "https://agasobanuye.seekplayer.me/#snex8&dl=1"
+    watchLink: "https://hgcloud.to/jyt9qyswi6mp",
+     downloadLink: "https://www.mediafire.com/file/d7902foumxvrdin/Queen+For+Seven+Days+Ep12+Hd.mp4/file"
   },
   {
     id: "5",
@@ -5804,12 +5804,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#prfcm",
-     downloadLink: "https://agasobanuye.seekplayer.me/#prfcm&dl=1"
+    watchLink: "https://hgcloud.to/gey7fuu5acsy",
+     downloadLink: "https://www.mediafire.com/file/wf7b8brb8nsrcy5/Queen+For+Seven+Days+Ep13+Hd.mp4/file"
   },
   {
     id: "5",
@@ -5818,12 +5818,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#ljacg",
-     downloadLink: "https://agasobanuye.seekplayer.me/#ljacg&dl=1"
+    watchLink: "https://hgcloud.to/p0cwl4dkoyqy",
+     downloadLink: "https://www.mediafire.com/file/t75zo82z5dx3l65/Queen+For+Seven+Days+Ep14+Hd.mp4/file"
   },
   {
     id: "5",
@@ -5832,12 +5832,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#5outq",
-     downloadLink: "https://agasobanuye.seekplayer.me/#5outq&dl=1"
+    watchLink: "https://hgcloud.to/7m25d1oisplv",
+     downloadLink: "https://www.mediafire.com/file/gq38i8rnz8t8top/Queen+For+Seven+Days+Ep15+Hd.mp4/file"
   },
   {
     id: "5",
@@ -5846,12 +5846,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#lj6fl",
-     downloadLink: "https://agasobanuye.seekplayer.me/#lj6fl&dl=1"
+    watchLink: "https://hgcloud.to/xrnt4ncsgyv6",
+     downloadLink: "https://www.mediafire.com/file/9ud4nf4687xfhww/Queen+For+Seven+Days+Ep16+Hd.mp4/file"
   },
   {
     id: "5",
@@ -5860,12 +5860,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#ljaaw",
-     downloadLink: "https://agasobanuye.seekplayer.me/#ljaaw&dl=1"
+    watchLink: "https://hgcloud.to/hkvyv791sxsj",
+     downloadLink: "https://www.mediafire.com/file/vz2mq0n5ejvtqmi/Queen+For+Seven+Days+Ep17+Hd.mp4/file"
   },
   {
     id: "5",
@@ -5874,12 +5874,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#hmoxv",
-     downloadLink: "https://agasobanuye.seekplayer.me/#hmoxv&dl=1"
+    watchLink: "https://hgcloud.to/yn86hwlmr5c0",
+     downloadLink: "https://www.mediafire.com/file/ej4dmiiaj4nt88k/Queen+For+Seven+Days+Ep18+Hd.mp4/file"
   },
   {
     id: "5",
@@ -5888,12 +5888,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#8bu1q",
-     downloadLink: "https://agasobanuye.seekplayer.me/#8bu1q&dl=1"
+    watchLink: "https://hgcloud.to/33ijes4nh99n",
+     downloadLink: "https://www.mediafire.com/file/0h1lqfqd4ap6q26/Queen+For+Seven+Days+Ep19+Hd.mp4/file"
   },
   {
     id: "5",
@@ -5902,12 +5902,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/7.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#w58b6",
-     downloadLink: "https://agasobanuye.seekplayer.me/#w58b6&dl=1"
+    watchLink: "https://hgcloud.to/rnmzppfy22am",
+     downloadLink: "https://www.mediafire.com/file/mhgnuwp9lzzrar6/Queen+For+Seven+Days+Ep20+Final+Hd.mp4/file"
   },
    {
     id: "5",
