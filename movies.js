@@ -13327,6 +13327,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/04ar7hwjkegc8r6/Secret_Superstar_B_Hd.mp4/file"
   },
   {
+    id: "1016",
+    title: "AUGUST RUSH",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/AUGUST.jpeg",
+    description: "A Kinyarwanda music film.",
+    year: 2019,
+    interpreter: "ROCKY",
+    genre: ["Music", "Drama"],
+    watchLink: "https://www.mediafire.com/file/u66ird68xftyolv/AUGAST_RUSH_DJ_ERIC_0790881712.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/u66ird68xftyolv/AUGAST_RUSH_DJ_ERIC_0790881712.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
