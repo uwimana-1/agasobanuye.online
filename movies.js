@@ -3445,12 +3445,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#pfz3b",
-     downloadLink: "https://agasobanuye.seekplayer.me/#pfz3b&dl=1"
+    watchLink: "https://hgcloud.to/dfnsim6bxggn",
+     downloadLink: "https://www.mediafire.com/file/poxnbv6h5izfjco/All+American+S01+E01+Hd.mp4/file"
   },
   {
     id: "5",
@@ -3459,12 +3459,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#tmwxt",
-     downloadLink: "https://agasobanuye.seekplayer.me/#tmwxt&dl=1"
+    watchLink: "https://hgcloud.to/xm75b4lla3xy",
+     downloadLink: "https://www.mediafire.com/file/7xogfh62xcttddv/All_American_S01_E02_Hd.mp4/file"
   },
   {
     id: "5",
@@ -3473,12 +3473,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#vl5by",
-     downloadLink: "https://agasobanuye.seekplayer.me/#vl5by&dl=1"
+    watchLink: "https://hgcloud.to/0wynoasn73wb",
+     downloadLink: "https://www.mediafire.com/file/o02zgh3csn3elp5/All_American_S01_E03_Hd.Mp4.mp4/file"
   },
   {
     id: "5",
@@ -3487,12 +3487,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#5bpfh",
-     downloadLink: "https://agasobanuye.seekplayer.me/#5bpfh&dl=1"
+    watchLink: "https://hgcloud.to/njdazxc1ao0s",
+     downloadLink: "https://www.mediafire.com/file/8nb8ugu3d7w66wm/All+American+S01+E04+Hd.mp4/file"
   },
   {
     id: "5",
@@ -3501,12 +3501,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#ipjzt",
-     downloadLink: "https://agasobanuye.seekplayer.me/#ipjzt&dl=1"
+    watchLink: "https://hgcloud.to/rdtyjy7xpvog",
+     downloadLink: "https://www.mediafire.com/file/jnawvqe1e02rb68/All+American+S01+E05+Hd.mp4/file"
   },
   {
     id: "5",
@@ -3515,12 +3515,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#15ipd",
-     downloadLink: "https://agasobanuye.seekplayer.me/#15ipd&dl=1"
+    watchLink: "https://hgcloud.to/sda6l0elfcdc",
+     downloadLink: "https://www.mediafire.com/file/p7cdq97pu6fu6w5/All+American+S01+E06+Hd.mp4/file"
   },
   {
     id: "5",
@@ -3529,12 +3529,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#hogrb",
-     downloadLink: "https://agasobanuye.seekplayer.me/#hogrb&dl=1"
+    watchLink: "https://hgcloud.to/ptvazzpaqodc",
+     downloadLink: "https://www.mediafire.com/file/dlv63qzocjg505l/All+American+S01+E07+Hd.mp4/file"
   },
   {
     id: "5",
@@ -3543,12 +3543,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#nkl6x",
-     downloadLink: "https://agasobanuye.seekplayer.me/#nkl6x&dl=1"
+    watchLink: "https://hgcloud.to/cb3kodjrbcit",
+     downloadLink: "https://www.mediafire.com/file/wb1cllblgdck63y/All_American_S01_E08_Hd.mp4/file"
   },
   {
     id: "5",
@@ -3557,7 +3557,7 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
@@ -3571,7 +3571,7 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
@@ -3585,7 +3585,7 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
@@ -3599,7 +3599,7 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
@@ -3613,7 +3613,7 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
@@ -3627,7 +3627,7 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
@@ -3641,7 +3641,7 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
@@ -3655,7 +3655,7 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/ALL.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
