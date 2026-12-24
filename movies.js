@@ -12796,5 +12796,33 @@ const movies = [
     watchLink: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file",
     downloadLink: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file"
   },
+  {
+    id: "933",
+    title: "DRISHYAM 3 PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DRISHYAM3.jpeg",
+    description: "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Thriller", "Mystery", "Indian"],
+    watchLink: "https://drive.google.com/file/d/1PviSGYgWXg3UliiRrCbBH-JPNAmubWjg/view",
+    downloadLink: "https://drive.google.com/uc?export=download&id=1PviSGYgWXg3UliiRrCbBH-JPNAmubWjg"
+  },
+  {
+    id: "934",
+    title: "DRISHYAM 3 PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DRISHYAM3.jpeg",
+    description: "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Thriller", "Mystery", "Indian"],
+    watchLink: "https://drive.google.com/file/d/1odCZdHDS0AKktmhIRinonsKomNzdgHEv/view",
+    downloadLink: "https://drive.google.com/uc?export=download&id=1odCZdHDS0AKktmhIRinonsKomNzdgHEv"
+  },
 
   ];
