@@ -231,9 +231,12 @@ function renderSeries() {
                 <div class="movie-card-interpreter">${g.episodes.length} episode${g.episodes.length > 1 ? 's' : ''} • Tap for episodes</div>
             </div>
         `;
-        tile.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes));
+        tile.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes, key));
         seriesContainer.appendChild(tile);
     });
+
+    // Remember groups so the detail view can show "other movies" on the side
+    window.__seriesGroups = order.map(k => ({ key: k, ...groups[k] }));
 }
 
 // Ultra-simple search with guaranteed visible buttons
@@ -638,12 +641,49 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML) {
 }
 
 // Show all seasons and episodes when series card is clicked.
-function showSeriesAllEpisodes(seriesName, allEpisodes) {
+// Layout: episode list on the left, other movies stacked vertically on the right.
+function showSeriesAllEpisodes(seriesName, allEpisodes, groupKey) {
     const seriesContainer = document.getElementById('series-movies');
     if (!seriesContainer) return;
     seriesContainer.innerHTML = '';
-    seriesContainer.appendChild(
-        buildEpisodeList(seriesName, allEpisodes, 'renderSeries()'));
+
+    const detail = buildEpisodeList(seriesName, allEpisodes, 'renderSeries()');
+
+    // Right sidebar: other series/multi-part posters, vertical stack
+    const groups = window.__seriesGroups || [];
+    const others = groups.filter(g => g.key !== groupKey);
+    let sidebar = null;
+    if (others.length) {
+        sidebar = document.createElement('div');
+        sidebar.className = 'related-col';
+        sidebar.innerHTML = '<div class="related-title">More Series</div>';
+        others.forEach(g => {
+            const card = document.createElement('div');
+            card.className = 'movie-card related-card';
+            card.style.cursor = 'pointer';
+            card.innerHTML = `
+                <div style="position: relative;">
+                    <img src="${g.episodes[0].poster}" alt="${g.name}" class="movie-poster" loading="lazy" decoding="async">
+                    <span class="series-badge">${g.episodes.length} EP</span>
+                </div>
+                <div class="movie-card-info">
+                    <div class="movie-card-title">${g.name}</div>
+                    <div class="movie-card-interpreter">${g.episodes.length} eps</div>
+                </div>
+            `;
+            card.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes, g.key));
+            sidebar.appendChild(card);
+        });
+    }
+
+    const wrap = document.createElement('div');
+    wrap.className = 'series-detail-wrap';
+    const main = document.createElement('div');
+    main.className = 'series-detail-main';
+    main.appendChild(detail);
+    wrap.appendChild(main);
+    if (sidebar) wrap.appendChild(sidebar);
+    seriesContainer.appendChild(wrap);
 }
 
 // Create series card that shows all episodes when clicked
