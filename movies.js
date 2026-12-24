@@ -15698,4 +15698,75 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/2lqnduv43vy4erw/LUPIN+S03+EP07__.mp4/file"
   },
 
+  {
+    id: "11011",
+    title: "LUPIN SEASON 2 S2EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LUPINSEASON2.jpeg",
+    description: "A retelling of the classic French story about Arsène Lupin, the world-famous gentleman thief and master of disguise.",
+    year: 2021,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Drama", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/2mkdfrriod2w",
+    downloadLink: "https://www.mediafire.com/file/0uijoksnkv9g6o8/LUPIN_S02_EP_01_1.mp4/file"
+  },
+  {
+    id: "11012",
+    title: "LUPIN SEASON 2 S2EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LUPINSEASON2.jpeg",
+    description: "A retelling of the classic French story about Arsène Lupin, the world-famous gentleman thief and master of disguise.",
+    year: 2021,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Drama", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/9u9sne1b7rzq",
+    downloadLink: "https://www.mediafire.com/file/pzx44y1zrpm7wkg/LUPIN_S02_EP_02_1.mp4/file"
+  },
+  {
+    id: "11013",
+    title: "LUPIN SEASON 2 S2EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LUPINSEASON2.jpeg",
+    description: "A retelling of the classic French story about Arsène Lupin, the world-famous gentleman thief and master of disguise.",
+    year: 2021,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Drama", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/l8942hx38mfb",
+    downloadLink: "https://www.mediafire.com/file/j4wxqj0h8ooo0fs/LUPIN_S02_EP_03_1.mp4/file"
+  },
+  {
+    id: "11014",
+    title: "LUPIN SEASON 2 S2EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LUPINSEASON2.jpeg",
+    description: "A retelling of the classic French story about Arsène Lupin, the world-famous gentleman thief and master of disguise.",
+    year: 2021,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Drama", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/2ydxelonzysz",
+    downloadLink: "https://www.mediafire.com/file/v7rybdo7hjhgi9m/LUPIN_S02_EP_04_1.mp4/file"
+  },
+  {
+    id: "11015",
+    title: "LUPIN SEASON 2 S2EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LUPINSEASON2.jpeg",
+    description: "A retelling of the classic French story about Arsène Lupin, the world-famous gentleman thief and master of disguise.",
+    year: 2021,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Drama", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/pc1uejuw447f",
+    downloadLink: "https://www.mediafire.com/file/l3vm5inz0in79lc/LUPIN+S02+EP+05_1.mp4/file"
+  },
+
   ];
