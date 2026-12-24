@@ -20714,4 +20714,19 @@ const movies = [
     downloadLink: "https://agasobanuyenow.com/movies/kena:-bridge-of-spirits-by-mr.nice/watch"
   },
 
+  {
+    id: "11442",
+    title: "THE ELDER SCROLLS 2026",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/ELDERSCROLLS.jpeg",
+    description: "The Elder Scrolls is a series of action role-playing video games primarily developed by Bethesda Game Studios and published by Bethesda Softworks. The series focuses on free-form gameplay in an open world.",
+    year: 2026,
+    interpreter: "FRED",
+    genre: ["Action"],
+    watchLink: "https://agasobanuyenow.com/movies/the-elder-scrolls-by-fred/watch",
+    downloadLink: "https://agasobanuyenow.com/movies/the-elder-scrolls-by-fred/watch"
+  },
+
   ];
