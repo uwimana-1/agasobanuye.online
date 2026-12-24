@@ -5590,7 +5590,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/BORNTOFIGHT.jpeg",
+    poster: "images/BORNTOFIGHT2.jpeg",
     description: "A 2004 Thai martial arts action film. A cop teams up with national athletes to rescue a border village from a drug lord's militia.",
     year: 2004,
     interpreter: "YANGA",
