@@ -2281,12 +2281,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MEMO.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#protx",
-     downloadLink: "https://agasobanuye.seekplayer.me/#protx&dl=1"
+    watchLink: "https://hgcloud.to/c5394fg4y09c",
+     downloadLink: "https://www.mediafire.com/file/ulo3e8m0xe0kpob/Memorist_Ep_01_Hd.mp4/file"
   },
   {
     id: "5",
@@ -2295,12 +2295,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MEMO.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#tvu5f",
-     downloadLink: "https://agasobanuye.seekplayer.me/#tvu5f&dl=1"
+    watchLink: "https://hgcloud.to/0fla05m2s7w0",
+     downloadLink: "https://www.mediafire.com/file/so53e7gkx1ii7ue/Memorist_Ep_02_Hd.mp4/file"
   },
   {
     id: "5",
@@ -2309,12 +2309,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MEMO.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#1hfo6",
-     downloadLink: "https://agasobanuye.seekplayer.me/#1hfo6&dl=1"
+    watchLink: "https://hgcloud.to/eopr0bv3huth",
+     downloadLink: "https://www.mediafire.com/file/jeuz5qpk0xraz58/Memorist_Ep_03_Hd.mp4/file"
   },
   {
     id: "5",
@@ -2323,12 +2323,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MEMO.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#ni1pb",
-     downloadLink: "https://agasobanuye.seekplayer.me/#ni1pb&dl=1"
+    watchLink: "https://hgcloud.to/cidldzly1x7u",
+     downloadLink: "https://www.mediafire.com/file/rjlfyayr5bl2gad/Memorist_Ep_04_Hd.mp4/file"
   },
   {
     id: "5",
@@ -2337,40 +2337,26 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/MEMO.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#hmsx8",
-     downloadLink: "https://agasobanuye.seekplayer.me/#hmsx8&dl=1"
+    watchLink: "https://hgcloud.to/4pspq7s70dfx",
+     downloadLink: "https://www.mediafire.com/file/ccv3eixvjbgxqqj/Memorist_Ep_05_Hd.mp4/file"
   },
   {
     id: "5",
-    title:"Memorist S1EP6",
+    title:"Memorist S1EP6 final",
     type: "Series",
     isFeatured: true,
     isPopular: true,
     poster: "images/MEMO.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#jdgtu",
-     downloadLink: "https://agasobanuye.seekplayer.me/#jdgtu&dl=1"
-  },
-  {
-    id: "5",
-    title:"Memorist S1EP7 final",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/MEMO.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
-    year: 2026,
-    interpreter: "ROCKY",
-    genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#6qis1",
-     downloadLink: "https://agasobanuye.seekplayer.me/#6qis1&dl=1"
+    watchLink: "https://hgcloud.to/pmecd09ghjqi",
+     downloadLink: "https://www.mediafire.com/file/camo6e5dtpmnbdj/Memorist_Ep_06_Final_Hd.mp4/file"
   },
   {
     id: "5",
