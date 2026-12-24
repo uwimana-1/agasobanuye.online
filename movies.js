@@ -12768,5 +12768,19 @@ const movies = [
     watchLink: "https://isatafilez.my/files/SANKAR%2FTEXAS_CHAINSAW_MASSACR.MP4",
     downloadLink: "https://isatafilez.my/files/SANKAR%2FTEXAS_CHAINSAW_MASSACR.MP4"
   },
+  {
+    id: "931",
+    title: "DRISHYAM PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DRISHYAM.jpeg",
+    description: "",
+    year: 2021,
+    interpreter: "",
+    genre: ["Thriller", "Mystery"],
+    watchLink: "https://www.mediafire.com/file/1y8v3d59s43h3ue/DRISHYAM_2.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/1y8v3d59s43h3ue/DRISHYAM_2.mp4/file"
+  },
 
   ];
