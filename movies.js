@@ -15188,5 +15188,19 @@ const movies = [
     watchLink: "https://hgcloud.to/r7nr9lvuego3",
     downloadLink: "https://www.mediafire.com/file/ep7h2xmkvm81o01/How+High+1+Hd.mp4/file"
   },
+  {
+    id: "10526",
+    title: "EVIL DEAD BURN",
+    type: "HORROR",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/EVILDEADBURN.jpeg",
+    description: "After the loss of her husband, a grieving woman seeks solace with her in-laws at their secluded family home. However, it soon becomes a reunion from hell as the Book of the Dead unleashes demonic forces that transform them into Deadites one by one.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Horror", "Thriller"],
+    watchLink: "https://hgcloud.to/mojfz67ovev0",
+    downloadLink: "https://www.mediafire.com/file/rasdl65qreqsfkh/Evil+dead+burn+2026.mp4/file"
+  },
 
   ];
