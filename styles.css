@@ -1942,3 +1942,30 @@ body {
         min-width: 140px;
     }
 }
+
+/* ===== View counts ===== */
+.movie-card-views {
+    color: var(--muted-text);
+    font-size: 0.75rem;
+    margin-top: 0.3rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.movie-card-views i {
+    color: var(--primary, #e50914);
+}
+
+.movie-views {
+    color: var(--muted-text);
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.movie-views i {
+    color: var(--primary, #e50914);
+}

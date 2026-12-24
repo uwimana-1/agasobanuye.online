@@ -1,3 +1,32 @@
+// ---------- View counts (trending popularity) ----------
+function hashStr(s) {
+    let h = 0;
+    for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+    return h;
+}
+// Stable pseudo-baseline per movie so counts look realistic on first load
+function baseViews(movie, idx) {
+    return 400 + (hashStr((movie.title || '') + '#' + idx) % 95000);
+}
+function getViewCount(idx) {
+    const m = movies[idx];
+    if (!m) return 0;
+    const extra = parseInt(localStorage.getItem('mv_views_' + idx) || '0', 10);
+    return baseViews(m, idx) + extra;
+}
+function recordView(idx) {
+    localStorage.setItem('mv_views_' + idx,
+        String((parseInt(localStorage.getItem('mv_views_' + idx) || '0', 10)) + 1));
+}
+function fmtViews(n) {
+    if (n >= 1000000) return (n / 1000000).toFixed(1).replace('.0', '') + 'M';
+    if (n >= 1000) return (n / 1000).toFixed(1).replace('.0', '') + 'K';
+    return String(n);
+}
+function viewsBadge(idx) {
+    return `<div class="movie-card-views"><i class="fas fa-eye"></i> ${fmtViews(getViewCount(idx))} views</div>`;
+}
+
 // Main application logic
 document.addEventListener('DOMContentLoaded', function() {
     // Check if we're on the home page or movie detail page
@@ -229,6 +258,7 @@ function renderSeries() {
             <div class="movie-card-info">
                 <div class="movie-card-title">${g.name}</div>
                 <div class="movie-card-interpreter">${g.episodes.length} episode${g.episodes.length > 1 ? 's' : ''} • Tap for episodes</div>
+                ${viewsBadge(movies.indexOf(g.episodes[0]))}
             </div>
         `;
         tile.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes, key));
@@ -490,6 +520,7 @@ function createMovieCard(movie) {
             <div class="movie-card-info">
                 <div class="movie-card-title">${movie.title}</div>
                 <div class="movie-card-interpreter">${movie.interpreter || ''}${movie.year ? ' • ' + movie.year : ''}</div>
+                ${viewsBadge(idx)}
             </div>
         </div>
     `;
@@ -768,6 +799,7 @@ function createMovieScrollCard(movie) {
         <div class="movie-card-info">
             <div class="movie-card-title">${movie.title}</div>
             <div class="movie-card-interpreter">${movie.interpreter || ''}${movie.year ? ' • ' + movie.year : ''}</div>
+            ${viewsBadge(idx)}
         </div>
     `;
     
@@ -802,6 +834,7 @@ function initializeMoviePage() {
         }
 
         if (movie) {
+            recordView(movies.indexOf(movie));
             displayMovieDetails(movie);
         } else {
             showError();
@@ -947,6 +980,13 @@ function displayMovieDetails(movie) {
     genreContainer.innerHTML = movie.genre.map(genre => 
         `<span class="genre-tag">${genre}</span>`
     ).join('');
+
+    // Display view count (trending popularity)
+    const viewsEl = document.getElementById('movie-views');
+    if (viewsEl) {
+        const idx = movies.indexOf(movie);
+        viewsEl.innerHTML = `<i class="fas fa-eye"></i> ${fmtViews(getViewCount(idx))} views`;
+    }
     
     // Setup button actions
     setupMovieActions(movie);
