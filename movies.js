@@ -21740,4 +21740,95 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/kvtuxxh3gju7k8c/Pinnochio+Ep20+Final+Hd.mp4/file"
   },
 
+
+  {
+    id: "11511",
+    title: "SANTO S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SANTO.jpeg",
+    description: "Two cops must learn to work together to catch the world's most-wanted drug dealer, whose face has never been revealed.",
+    year: 2022,
+    interpreter: "SIKOV",
+    genre: ["Action", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/davut9311t6h",
+    downloadLink: "https://www.mediafire.com/file/bgy9onz94smr7cn/Santo_1.mp4/file"
+  },
+
+  {
+    id: "11512",
+    title: "SANTO S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SANTO.jpeg",
+    description: "Two cops must learn to work together to catch the world's most-wanted drug dealer, whose face has never been revealed.",
+    year: 2022,
+    interpreter: "SIKOV",
+    genre: ["Action", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/xuaefonbzz2z",
+    downloadLink: "https://www.mediafire.com/file/s2n9wyqri1g8raw/Santo_2.mp4/file"
+  },
+
+  {
+    id: "11513",
+    title: "SANTO S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SANTO.jpeg",
+    description: "Two cops must learn to work together to catch the world's most-wanted drug dealer, whose face has never been revealed.",
+    year: 2022,
+    interpreter: "SIKOV",
+    genre: ["Action", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/ny1zmk4ez9ef",
+    downloadLink: "https://www.mediafire.com/file/vrdeygcc4agyz3q/Santo_3.mp4/file"
+  },
+
+  {
+    id: "11514",
+    title: "SANTO S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SANTO.jpeg",
+    description: "Two cops must learn to work together to catch the world's most-wanted drug dealer, whose face has never been revealed.",
+    year: 2022,
+    interpreter: "SIKOV",
+    genre: ["Action", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/fomrgyccvwl1",
+    downloadLink: "https://www.mediafire.com/file/2fas2lr600i7k21/Santo_4.mp4/file"
+  },
+
+  {
+    id: "11515",
+    title: "SANTO S1EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SANTO.jpeg",
+    description: "Two cops must learn to work together to catch the world's most-wanted drug dealer, whose face has never been revealed.",
+    year: 2022,
+    interpreter: "SIKOV",
+    genre: ["Action", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/ryh6pv6zw16c",
+    downloadLink: "https://www.mediafire.com/file/azylq95yffwvx7t/Santo_5.mp4/file"
+  },
+
+  {
+    id: "11516",
+    title: "SANTO S1EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SANTO.jpeg",
+    description: "Two cops must learn to work together to catch the world's most-wanted drug dealer, whose face has never been revealed.",
+    year: 2022,
+    interpreter: "SIKOV",
+    genre: ["Action", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/nyry46x003dn",
+    downloadLink: "https://www.mediafire.com/file/92xu0rzdzkkbu61/Santo_6_Final.mp4/file"
+  },
+
   ];
