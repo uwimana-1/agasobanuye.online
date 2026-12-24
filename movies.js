@@ -5604,7 +5604,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/BADDAY.jpeg",
+    poster: "images/BADDAY2.jpeg",
     description: "A 2026 American action-comedy starring Cameron Diaz. A single mom tries to keep a promise to her daughter as everything spirals out of control on the worst day of her life.",
     year: 2026,
     interpreter: "SIKOV",
