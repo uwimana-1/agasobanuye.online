@@ -13495,6 +13495,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/kd2f6za3f9c2lz1/Chocolate_Hd_sankra.mp4/file"
   },
   {
+    id: "1028",
+    title: "KUNG FU",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/KUNGFU2.jpeg",
+    description: "A 2026 Taiwanese Mandarin action-fantasy comedy. Two bullied high school outcasts get pulled into a centuries-old martial arts feud under an eccentric master.",
+    year: 2026,
+    interpreter: "PERFECT",
+    genre: ["Action", "Comedy", "Fantasy"],
+    watchLink: "https://vsembed.com/9msw0",
+    downloadLink: "https://www.mediafire.com/file/95nzosbs3izpsw5/KUNG_FU_QUI_2026_perfect.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
