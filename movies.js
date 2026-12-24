@@ -849,12 +849,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#1ggq9",
-     downloadLink: "https://agasobanuye.seekplayer.me/#1ggq9&dl=1"
+    watchLink: "https://hgcloud.to/oo1gqo9lv2s3",
+     downloadLink: "https://www.mediafire.com/file/7bihkv62706kntp/Harper%252CS_Island_S01_Ep1_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -863,12 +863,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#t555b",
-     downloadLink: "https://agasobanuye.seekplayer.me/#t555b&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/fse4lz79cu7pkx0/Harper%252CS_Island_S01_Ep2_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -877,12 +877,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#vojn5",
-     downloadLink: "https://agasobanuye.seekplayer.me/#vojn5&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/i2ortw4duno5hdw/Harper%252CS_Island_S01_Ep3_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -891,12 +891,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#t555b",
-     downloadLink: "https://agasobanuye.seekplayer.me/#t555b&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/e2fkz8iyizjte7n/Harper%252CS_Island_S01_Ep4_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -905,12 +905,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#wpjvg",
-     downloadLink: "https://agasobanuye.seekplayer.me/#wpjvg&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/w0dkgmsu27w1hd8/Harper%252CS_Island_S01_Ep5_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -919,12 +919,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#aiika",
-     downloadLink: "https://agasobanuye.seekplayer.me/#aiika&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/zr40aasw7bn4pja/Harper%252CS_Island_S01_Ep6_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -933,12 +933,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#t5ubo",
-     downloadLink: "https://agasobanuye.seekplayer.me/#t5ubo&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/iip9copr2xdkq00/Harper%252CS_Island_S01_Ep7_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -947,12 +947,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#6ch6h",
-     downloadLink: "https://agasobanuye.seekplayer.me/#6ch6h&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/bg4qa9hnhsbmano/Harper%252CS_Island_S01_Ep8_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -961,12 +961,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#h88z6",
-     downloadLink: "https://agasobanuye.seekplayer.me/#h88z6&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/dbk5xp3z251oet5/Harper%252CS_Island_S01_Ep9_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -975,12 +975,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#t5ubo",
-     downloadLink: "https://agasobanuye.seekplayer.me/#t5ubo&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/yzgbsgfnp9wf8un/Harper%252CS_Island_S01_Ep10_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
@@ -989,12 +989,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/HERPERS.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#8ff5i",
-     downloadLink: "https://agasobanuye.seekplayer.me/#8ff5i&dl=1"
+    watchLink: "",
+     downloadLink: "https://www.mediafire.com/file/p29jttgcco8p1ye/Harper%252CS_Island_S01_Ep11_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
