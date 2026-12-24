@@ -7432,10 +7432,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "ROCKY KIMOMO",
+    interpreter: "VJ KING",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://filemoon.org/de/0rpmvZNJmRgZ/file",
-    downloadLink: "https://www.mediafire.com/file/9qxlplnnsp9p79z/BEAUTY+IN+BLACK+S03+E01___.mp4/file"
+    watchLink: "https://hgcloud.to/su07zz1zx87z",
+    downloadLink: "https://www.mediafire.com/file/spd09olx6eaj1ci/BEAUTY+IN+BLACK+S03+E01.mp4/file"
   },
   {
     id: "7",
@@ -7446,10 +7446,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "ROCKY KIMOMO",
+    interpreter: "VJ KING",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/wnjyu2ytkcie",
-    downloadLink: "https://www.mediafire.com/file/jrae1lbbhdhrl87/BEAUTY+IN+BLACK+S03+E02+(1).mp4/file"
+    watchLink: "https://hgcloud.to/rtcp7blq1okz",
+    downloadLink: "https://www.mediafire.com/file/8da8e2jz07oamqn/BEAUTY+IN+BLACK+S03+E02.mp4/file"
   },
   {
     id: "3",
@@ -7460,10 +7460,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "ROCKY KIMOMO",
+    interpreter: "VJ KING",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/fl7gff2yb54e",
-    downloadLink: "https://www.mediafire.com/file/lsqtxtw2d6e9x7k/BEAUTY_IN_BLACK_S03_E03_%25281%2529.mp4/file"
+    watchLink: "https://hgcloud.to/qhb8v3toi7mp",
+    downloadLink: "https://www.mediafire.com/file/qgq2r3v7y9zhuk1/BEAUTY_IN_BLACK_S03_E03.mp4/file"
   },
   {
     id: "3",
@@ -7474,10 +7474,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "ROCKY KIMOMO",
+    interpreter: "VJ KING",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/0pm715owyj7p",
-    downloadLink: "https://www.mediafire.com/file/qmgeueamdnfo36b/BEAUTY+IN+BLACK+S03+E04+(1).mp4/file"
+    watchLink: "https://hgcloud.to/a9fyinuybv4z",
+    downloadLink: "https://www.mediafire.com/file/mm2tqbj2mvnejvb/Beauty+In+Black+S03+E04.mp4/file"
   },
   {
     id: "3",
@@ -7488,10 +7488,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "ROCKY KIMOMO",
+    interpreter: "VJ KING",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/9vopqjymmfp9",
-    downloadLink: "https://www.mediafire.com/file/xp8p9z1op25si6b/BEAUTY+IN+BLACK+S03+E05+(1).mp4/file"
+    watchLink: "https://hgcloud.to/wlzd9co25i4b",
+    downloadLink: "https://www.mediafire.com/file/kpt3sezkkrz6kz7/BEAUTY_IN_BLACK_S03_E05.mp4/file"
   },
   {
     id: "3",
@@ -7502,10 +7502,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "ROCKY KIMOMO",
+    interpreter: "VJ KING",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/lgve2s04uz8v",
-    downloadLink: "https://www.mediafire.com/file/bux5yeh17pcz2yj/BEAUTY+IN+BLACK+S03+E06.mp4/file"
+    watchLink: "https://hgcloud.to/xzq8vutremgx",
+    downloadLink: "https://www.mediafire.com/file/rhw6w2b7uvq9sne/BEAUTY_IN_BLACK_S03_E06.mp4/file"
   },
   {
     id: "3",
@@ -7516,10 +7516,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "ROCKY KIMOMO",
+    interpreter: "VJ KING",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/qxnt8bj91pc5",
-    downloadLink: "https://www.mediafire.com/file/gnndv3p3mlp6yph/BEAUTY+IN+BLACK+S03E07.mp4/file"
+    watchLink: "https://hgcloud.to/g4r7io1n2op3",
+    downloadLink: "https://www.mediafire.com/file/m5nf2hw64bncwzo/Beauty_In_Black_S03_E07_KING_FILMS_STUDIO.mp4/file"
   },
   {
     id: "4",
@@ -18283,10 +18283,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "ROCKY KIMOMO",
+    interpreter: "VJ KING",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/1chty97xk8fb",
-    downloadLink: "https://www.mediafire.com/file/rca8h2n1shwdl4t/BEAUTY+IN+BLACK+S03E08.mp4/file"
+    watchLink: "https://hgcloud.to/aw1338h1bjpa",
+    downloadLink: "https://www.mediafire.com/file/c9p1v116ymjhtbz/Beauty_In_Black_S03_E08_FINAL_KING_FILMS_STUDIO.mp4/file"
   },
 
   {
@@ -18769,117 +18769,5 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/k7h9tpeoty2wn8f/Vis_A_Vis_S02_E13_Hd.mp4/file"
   },
 
-  {
-    id: "11304",
-    title: "BEAUTY IN BLACK SEASON 3 VJ KING S3EP1",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/BEAUTYINBLACKSEASON3.jpeg",
-    description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
-    year: 2025,
-    interpreter: "VJ KING",
-    genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/su07zz1zx87z",
-    downloadLink: "https://www.mediafire.com/file/spd09olx6eaj1ci/BEAUTY+IN+BLACK+S03+E01.mp4/file"
-  },
-  {
-    id: "11305",
-    title: "BEAUTY IN BLACK SEASON 3 VJ KING S3EP2",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/BEAUTYINBLACKSEASON3.jpeg",
-    description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
-    year: 2025,
-    interpreter: "VJ KING",
-    genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/rtcp7blq1okz",
-    downloadLink: "https://www.mediafire.com/file/8da8e2jz07oamqn/BEAUTY+IN+BLACK+S03+E02.mp4/file"
-  },
-  {
-    id: "11306",
-    title: "BEAUTY IN BLACK SEASON 3 VJ KING S3EP3",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/BEAUTYINBLACKSEASON3.jpeg",
-    description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
-    year: 2025,
-    interpreter: "VJ KING",
-    genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/qhb8v3toi7mp",
-    downloadLink: "https://www.mediafire.com/file/qgq2r3v7y9zhuk1/BEAUTY_IN_BLACK_S03_E03.mp4/file"
-  },
-  {
-    id: "11307",
-    title: "BEAUTY IN BLACK SEASON 3 VJ KING S3EP4",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/BEAUTYINBLACKSEASON3.jpeg",
-    description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
-    year: 2025,
-    interpreter: "VJ KING",
-    genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/a9fyinuybv4z",
-    downloadLink: "https://www.mediafire.com/file/mm2tqbj2mvnejvb/Beauty+In+Black+S03+E04.mp4/file"
-  },
-  {
-    id: "11308",
-    title: "BEAUTY IN BLACK SEASON 3 VJ KING S3EP5",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/BEAUTYINBLACKSEASON3.jpeg",
-    description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
-    year: 2025,
-    interpreter: "VJ KING",
-    genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/wlzd9co25i4b",
-    downloadLink: "https://www.mediafire.com/file/kpt3sezkkrz6kz7/BEAUTY_IN_BLACK_S03_E05.mp4/file"
-  },
-  {
-    id: "11309",
-    title: "BEAUTY IN BLACK SEASON 3 VJ KING S3EP6",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/BEAUTYINBLACKSEASON3.jpeg",
-    description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
-    year: 2025,
-    interpreter: "VJ KING",
-    genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/xzq8vutremgx",
-    downloadLink: "https://www.mediafire.com/file/rhw6w2b7uvq9sne/BEAUTY_IN_BLACK_S03_E06.mp4/file"
-  },
-  {
-    id: "11310",
-    title: "BEAUTY IN BLACK SEASON 3 VJ KING S3EP7",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/BEAUTYINBLACKSEASON3.jpeg",
-    description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
-    year: 2025,
-    interpreter: "VJ KING",
-    genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/g4r7io1n2op3",
-    downloadLink: "https://www.mediafire.com/file/m5nf2hw64bncwzo/Beauty_In_Black_S03_E07_KING_FILMS_STUDIO.mp4/file"
-  },
-  {
-    id: "11311",
-    title: "BEAUTY IN BLACK SEASON 3 VJ KING S3EP8",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/BEAUTYINBLACKSEASON3.jpeg",
-    description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
-    year: 2025,
-    interpreter: "VJ KING",
-    genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/aw1338h1bjpa",
-    downloadLink: "https://www.mediafire.com/file/c9p1v116ymjhtbz/Beauty_In_Black_S03_E08_FINAL_KING_FILMS_STUDIO.mp4/file"
-  },
 
   ];
