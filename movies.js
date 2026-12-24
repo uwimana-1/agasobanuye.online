@@ -12908,5 +12908,33 @@ const movies = [
     watchLink: "https://www.mediafire.com/file/6kf51zzc27uu20g/MOWGLI.mp4/file",
     downloadLink: "https://www.mediafire.com/file/6kf51zzc27uu20g/MOWGLI.mp4/file"
   },
+  {
+    id: "941",
+    title: "THE MARINE 5 PART 1",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MARINE5.jpeg",
+    description: "While working as an EMT back stateside, Jake Carter responds to a distress call and finds himself caught up protecting a person of interest from a biker gang ruthlessly hunting them down.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action"],
+    watchLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_A.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_A.mp4"
+  },
+  {
+    id: "942",
+    title: "THE MARINE 5 PART 2",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MARINE5.jpeg",
+    description: "While working as an EMT back stateside, Jake Carter responds to a distress call and finds himself caught up protecting a person of interest from a biker gang ruthlessly hunting them down.",
+    year: 2017,
+    interpreter: "JUNIOR GITI",
+    genre: ["Action"],
+    watchLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_B.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_B.mp4"
+  },
 
   ];
