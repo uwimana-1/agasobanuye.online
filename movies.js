@@ -12061,12 +12061,12 @@ const movies = [
     isFeatured: true,
     isPopular: false,
     poster: "/images/J.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "After returning to the criminal underworld to repay a debt, John Wick discovers that a large bounty has been put on his life.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["ACTION"],
-    watchLink: "https://agasobanuye.seekplayer.me/#i68kr",
-    downloadLink: "https://agasobanuye.seekplayer.me/#i68kr&dl=1"
+    watchLink: "https://dhcplay.com/r30p2e9dzw0f",
+    downloadLink: "https://www.mediafire.com/file/3npd92kvlb89tbp/JOHN+WICK+2.mp4/file"
   },
   {
     id: "3",
