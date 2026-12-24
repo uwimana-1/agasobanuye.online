@@ -68,17 +68,26 @@ function renderHero() {
     heroSlides = picks.slice(0, 6);
     if (heroSlides.length === 0) { slider.innerHTML = ''; return; }
 
+    const typeLabel = (t) => {
+        const v = String(t || '').toLowerCase();
+        if (v === 'series') return 'SERIES';
+        if (v.includes('action')) return 'ACTION MOVIE';
+        return 'MOVIE';
+    };
+
     slider.innerHTML = heroSlides.map((m, i) => `
         <div class="hero-slide ${i === 0 ? 'active' : ''}" data-idx="${i}">
             <div class="hero-slide-bg" style="background-image:url('${m.poster}')"></div>
             <div class="hero-slide-gradient"></div>
             <div class="hero-slide-content">
-                <span class="hero-badge"><i class="fas fa-fire"></i> TRENDING</span>
+                <span class="hero-badge">${typeLabel(m.type)}</span>
                 <h2 class="hero-title">${m.title}</h2>
                 <div class="hero-meta">${m.interpreter || ''}${m.year ? ' • ' + m.year : ''}${m.genre && m.genre.length ? ' • ' + m.genre.join(', ') : ''}</div>
+                ${m.description ? `<p class="hero-desc">${m.description}</p>` : ''}
                 <div class="hero-actions">
                     <button class="watch-btn" onclick="window.open('${m.watchLink}', '_blank')"><i class="fas fa-play"></i> Watch Now</button>
                     <button class="download-btn" onclick="downloadMovie('${m.downloadLink}')"><i class="fas fa-download"></i> Download</button>
+                    ${m.trailerLink ? `<button class="trailer-btn" onclick="window.open('${m.trailerLink}', '_blank')"><i class="fab fa-youtube"></i> Trailer</button>` : ''}
                 </div>
             </div>
         </div>
@@ -155,19 +164,30 @@ function renderActionMovies() {
     });
 }
 
-// Extract the series base name from an episode title like "OUTER BANKS S5EP1"
+// Extract the base name from multi-part titles like "OUTER BANKS S5EP1",
+// "SHOW EP7" or "FILM PART 2"
 function seriesBaseName(title) {
     if (!title) return 'Series';
-    const cleaned = title.replace(/\s*S\d+\s*E\d+.*$/i, '').trim();
+    let cleaned = title
+        .replace(/\s*S\d+\s*E\d+.*$/i, '')
+        .replace(/\s*EP(?:ISODE)?\s*\d+.*$/i, '')
+        .replace(/\s*PART\s*\d+.*$/i, '')
+        .trim();
     return cleaned || title.trim();
+}
+
+// True when a title looks like one part/episode of a larger work
+function isMultiPart(title) {
+    return /S\d+\s*E\d+|EP(?:ISODE)?\s*\d+|PART\s*\d+/i.test(title || '');
 }
 
 // Render series section: ONE tile per series; click to see all seasons/episodes
 function renderSeries() {
     const seriesContainer = document.getElementById('series-movies');
-    // Match both "series" and "Series" type values
+    // Series section: every multi-part work (series type OR titles with
+    // episode/part markers) grouped under ONE poster
     const seriesEpisodes = movies.filter(movie =>
-        String(movie.type || '').toLowerCase() === 'series');
+        String(movie.type || '').toLowerCase() === 'series' || isMultiPart(movie.title));
 
     if (seriesEpisodes.length === 0) {
         seriesContainer.innerHTML = '<p class="no-movies">No series available.</p>';
@@ -896,10 +916,10 @@ function displayMovieDetails(movie) {
     // with its own Watch/Download buttons
     const epContainer = document.getElementById('episode-list-container');
     if (epContainer) {
-        const isSeries = String(movie.type || '').toLowerCase() === 'series';
+        const isSeries = String(movie.type || '').toLowerCase() === 'series' || isMultiPart(movie.title);
         const base = seriesBaseName(movie.title).toUpperCase();
         const siblings = movies.filter(m =>
-            String(m.type || '').toLowerCase() === 'series' &&
+            (String(m.type || '').toLowerCase() === 'series' || isMultiPart(m.title)) &&
             seriesBaseName(m.title).toUpperCase() === base);
         if (isSeries && siblings.length > 1) {
             epContainer.innerHTML = '';

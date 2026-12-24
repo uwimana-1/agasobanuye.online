@@ -1854,3 +1854,32 @@ body {
     border-radius: 6px;
     z-index: 5;
 }
+
+/* Hero description + trailer button */
+.hero-desc {
+    color: #ccc;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.trailer-btn {
+    background: #ff0000;
+    color: #fff;
+    border: none;
+    padding: 0.7rem 1.4rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    transition: background 0.2s;
+}
+
+.trailer-btn:hover { background: #cc0000; }
