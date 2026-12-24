@@ -7651,7 +7651,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/CRUELWAR.jpeg",
+    poster: "images/CRUELWAR2.jpeg",
     description: "A security captain leads his team against a local drug lord to protect a scientist's super rubber seed, developed to help plants survive natural disasters.",
     year: 2026,
     interpreter: "SANKARA",
