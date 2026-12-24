@@ -15132,5 +15132,47 @@ const movies = [
     watchLink: "https://hgcloud.to/vsq6so0gzhrg",
     downloadLink: "https://www.mediafire.com/file/a5gbis8ujp0qtei/Furios+Attack.mp4/file"
   },
+  {
+    id: "10522",
+    title: "KUNG FU JUNGLE PART 1",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/KUNGFUJUNGLE.jpeg",
+    description: "Martial arts instructor Hahou Mo is jailed for killing a man during a fight. When a few kung fu experts are murdered, Hahou Mo offers to help the police in exchange for his freedom.",
+    year: 2014,
+    interpreter: "SANKARA",
+    genre: ["Action", "Martial Arts"],
+    watchLink: "https://hgcloud.to/mjajegxiwx6s",
+    downloadLink: "https://www.mediafire.com/file/kds6dvvixn3t4iy/Kung+Fu+Jungle+A+Hd.Mp4.mp4/file"
+  },
+  {
+    id: "10523",
+    title: "KUNG FU JUNGLE PART 2",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/KUNGFUJUNGLE.jpeg",
+    description: "Martial arts instructor Hahou Mo is jailed for killing a man during a fight. When a few kung fu experts are murdered, Hahou Mo offers to help the police in exchange for his freedom.",
+    year: 2014,
+    interpreter: "SANKARA",
+    genre: ["Action", "Martial Arts"],
+    watchLink: "https://hgcloud.to/7757v2eha2by",
+    downloadLink: "https://www.mediafire.com/file/9mie4kwccjle3aq/Kung+Fu+Jungle+B+Hd.Mp4.mp4/file"
+  },
+  {
+    id: "10524",
+    title: "KUNG FU JUNGLE PART 3",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/KUNGFUJUNGLE.jpeg",
+    description: "Martial arts instructor Hahou Mo is jailed for killing a man during a fight. When a few kung fu experts are murdered, Hahou Mo offers to help the police in exchange for his freedom.",
+    year: 2014,
+    interpreter: "SANKARA",
+    genre: ["Action", "Martial Arts"],
+    watchLink: "https://hgcloud.to/j35szpe4922y",
+    downloadLink: "https://www.mediafire.com/file/501yy66m4pezfyd/Kung+Fu+Jungle+D+Hd.Mp4.mp4/file"
+  },
 
   ];
