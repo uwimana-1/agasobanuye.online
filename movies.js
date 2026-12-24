@@ -13120,7 +13120,7 @@ const movies = [
   },
   {
     id: "936",
-    title: "RAMAYANA PART 1",
+    title: "RAMAYANA: RISE OF A LEGEND 2026",
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
@@ -13129,22 +13129,8 @@ const movies = [
     year: 2026,
     interpreter: "PERFECT",
     genre: ["Action", "Adventure", "Drama"],
-    watchLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_A_2026.mp4",
-    downloadLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_A_2026.mp4"
-  },
-  {
-    id: "937",
-    title: "RAMAYANA PART 2",
-    type: "MOVIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/RAMAYANA.jpeg",
-    description: "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-    year: 2026,
-    interpreter: "PERFECT",
-    genre: ["Action", "Adventure", "Drama"],
-    watchLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_B_2026.mp4",
-    downloadLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_B_2026.mp4"
+    watchLink: "https://agasobanuyenow.com/movies/ramayana:-rise-of-a-legend-by-perfect/watch",
+    downloadLink: "https://agasobanuyenow.com/movies/ramayana:-rise-of-a-legend-by-perfect/watch"
   },
   {
     id: "938",
