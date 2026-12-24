@@ -104,8 +104,8 @@ function renderHero() {
                 <div class="hero-meta">${m.interpreter || ''}${m.year ? ' • ' + m.year : ''}${m.genre && m.genre.length ? ' • ' + m.genre.join(', ') : ''}</div>
                 ${m.description ? `<p class="hero-desc">${m.description}</p>` : ''}
                 <div class="hero-actions">
-                    <button class="watch-btn" onclick="window.open('${m.watchLink}', '_blank')"><i class="fas fa-play"></i> Watch Now</button>
-                    <button class="download-btn" onclick="downloadMovie('${m.downloadLink}')"><i class="fas fa-download"></i> Download</button>
+                    ${m.watchLink ? `<button class="watch-btn" onclick="window.open('${m.watchLink}', '_blank')"><i class="fas fa-play"></i> Watch Now</button>` : ''}
+                    ${m.downloadLink ? `<button class="download-btn" onclick="downloadMovie('${m.downloadLink}')"><i class="fas fa-download"></i> Download</button>` : ''}
                     ${m.trailerLink ? `<button class="trailer-btn" onclick="window.open('${m.trailerLink}', '_blank')"><i class="fab fa-youtube"></i> Trailer</button>` : ''}
                 </div>
             </div>
@@ -740,15 +740,17 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
         const seasonTag = code.season && code.season > 1 ? ` (Season ${code.season})` : '';
 
         row.title = ep.title;
+        const watchBtn = ep.watchLink
+            ? `<button class="watch-btn" onclick="window.open('${ep.watchLink}', '_blank')"><i class="fas fa-play"></i> Watch</button>`
+            : `<button class="watch-btn" disabled title="Watch link unavailable"><i class="fas fa-play"></i> Watch</button>`;
+        const dlBtn = ep.downloadLink
+            ? `<button class="download-btn" onclick="downloadMovie('${ep.downloadLink}')"><i class="fas fa-download"></i> Download</button>`
+            : `<button class="download-btn" disabled title="Download link unavailable"><i class="fas fa-download"></i> Download</button>`;
         row.innerHTML = `
             <span class="episode-num">Ep ${epNum}${seasonTag}</span>
             <span class="episode-actions">
-                <button class="watch-btn" onclick="window.open('${ep.watchLink}', '_blank')">
-                    <i class="fas fa-play"></i> Watch
-                </button>
-                <button class="download-btn" onclick="downloadMovie('${ep.downloadLink}')">
-                    <i class="fas fa-download"></i> Download
-                </button>
+                ${watchBtn}
+                ${dlBtn}
             </span>
         `;
         list.appendChild(row);
