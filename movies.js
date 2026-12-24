@@ -12866,5 +12866,19 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_B_2026.mp4",
     downloadLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_B_2026.mp4"
   },
+  {
+    id: "938",
+    title: "THE BIG 4",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BIG4.jpeg",
+    description: "A by-the-book female detective teams up with four down-on-their-luck assassins to investigate her father's murder.",
+    year: 2022,
+    interpreter: "SANKARA",
+    genre: ["Action", "Comedy", "Crime"],
+    watchLink: "https://isatafilez.my/files/series/2026/america/sanka/movie/The_Big_4.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/america/sanka/movie/The_Big_4.mp4"
+  },
 
   ];
