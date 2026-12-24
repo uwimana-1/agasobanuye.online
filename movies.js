@@ -20747,8 +20747,53 @@ const movies = [
 
 
   {
+    id: "11446",
+    title: "BAGHEERA PART A",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BAGHEERA.jpeg",
+    description: "Bagheera is a 2024 Indian Kannada-language superhero film. Vedanth Prabhakar dreams of becoming a superhero as a child but grows up to become a police officer; after a series of tragic events he takes on the identity of the masked vigilante Bagheera to fight crime.",
+    year: 2024,
+    interpreter: "FEY",
+    genre: ["INDIAN", "Action"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/988l16k43c9b1qq/bagheera_FEY_A.mp4/file"
+  },
+
+  {
+    id: "11447",
+    title: "BAGHEERA PART B",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BAGHEERA.jpeg",
+    description: "Bagheera is a 2024 Indian Kannada-language superhero film. Vedanth Prabhakar dreams of becoming a superhero as a child but grows up to become a police officer; after a series of tragic events he takes on the identity of the masked vigilante Bagheera to fight crime.",
+    year: 2024,
+    interpreter: "FEY",
+    genre: ["INDIAN", "Action"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/upagakhjhiun9w6/bagheera_FEY_B.mp4/file"
+  },
+
+  {
+    id: "11448",
+    title: "BAGHEERA PART C",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BAGHEERA.jpeg",
+    description: "Bagheera is a 2024 Indian Kannada-language superhero film. Vedanth Prabhakar dreams of becoming a superhero as a child but grows up to become a police officer; after a series of tragic events he takes on the identity of the masked vigilante Bagheera to fight crime.",
+    year: 2024,
+    interpreter: "FEY",
+    genre: ["INDIAN", "Action"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/ykaszt170geeh2q/bagheera_FEY_C.mp4/file"
+  },
+
+  {
     id: "11445",
-    title: "BAGHEERA 2024",
+    title: "BAGHEERA PART D",
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
