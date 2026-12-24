@@ -12770,7 +12770,7 @@ const movies = [
   },
   {
     id: "931",
-    title: "DRISHYAM PART 2",
+    title: "DRISHYAM 2 PART 1",
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
@@ -12781,6 +12781,20 @@ const movies = [
     genre: ["Thriller", "Mystery"],
     watchLink: "https://www.mediafire.com/file/1y8v3d59s43h3ue/DRISHYAM_2.mp4/file",
     downloadLink: "https://www.mediafire.com/file/1y8v3d59s43h3ue/DRISHYAM_2.mp4/file"
+  },
+  {
+    id: "932",
+    title: "DRISHYAM 2 PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DRISHYAM.jpeg",
+    description: "",
+    year: 2021,
+    interpreter: "",
+    genre: ["Thriller", "Mystery"],
+    watchLink: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file"
   },
 
   ];
