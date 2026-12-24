@@ -6318,7 +6318,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/SYSTEM.jpeg",
+    poster: "images/SYSTEM2.jpeg",
     description: "After a drug bust, a former marine is recruited by authorities to go undercover in a notoriously dangerous prison. After discovering an underground fight ring, he must fight to stay alive and take down the corrupt system.",
     year: 2025,
     interpreter: "ROCKY",
