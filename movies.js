@@ -5576,7 +5576,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/REDONE.jpeg",
+    poster: "images/REDONE2.jpeg",
     description: "When a villain kidnaps Santa Claus from the North Pole, an E.L.F. (Extremely Large and Formidable) operative joins forces with the world's most accomplished tracker to find him and save Christmas.",
     year: 2024,
     interpreter: "ROCKY",
