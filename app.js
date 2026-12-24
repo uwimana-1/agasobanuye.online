@@ -915,21 +915,32 @@ function initializeMoviePage() {
     const idxParam = urlParams.get('i');
     const movieId = urlParams.get('id');
 
-    setTimeout(() => {
+    const run = () => {
         let movie = null;
-        if (idxParam !== null && movies[parseInt(idxParam, 10)]) {
-            movie = movies[parseInt(idxParam, 10)];
-        } else if (movieId) {
-            movie = movies.find(m => m.id === movieId) || null;
-        }
+        try {
+            if (idxParam !== null && movies[parseInt(idxParam, 10)]) {
+                movie = movies[parseInt(idxParam, 10)];
+            } else if (movieId) {
+                movie = movies.find(m => m.id === movieId) || null;
+            }
 
-        if (movie) {
-            recordView(movies.indexOf(movie));
-            displayMovieDetails(movie);
-        } else {
+            if (movie) {
+                recordView(movies.indexOf(movie));
+                displayMovieDetails(movie);
+            } else {
+                showError();
+            }
+        } catch (err) {
+            console.error('Failed to load movie details:', err);
             showError();
         }
-    }, 300);
+    };
+    // No artificial delay - render as soon as the data is parsed
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', run);
+    } else {
+        run();
+    }
 }
 
 // Download movie function
@@ -1066,10 +1077,31 @@ function displayMovieDetails(movie) {
     
     // Fill in movie details
     document.getElementById('movie-title').textContent = movie.title;
-    
+
+    // Poster + meta + description (all optional fields guarded)
+    const posterEl = document.getElementById('movie-poster');
+    if (posterEl) {
+        posterEl.src = movie.poster || '';
+        posterEl.alt = movie.title || '';
+        posterEl.style.display = movie.poster ? '' : 'none';
+    }
+    const metaEl = document.getElementById('movie-meta');
+    if (metaEl) {
+        const parts = [movie.interpreter, movie.year, movie.type]
+            .filter(Boolean);
+        metaEl.textContent = parts.join(' • ');
+        metaEl.style.display = parts.length ? '' : 'none';
+    }
+    const descEl = document.getElementById('movie-description');
+    if (descEl) {
+        descEl.textContent = movie.description || '';
+        descEl.style.display = movie.description ? '' : 'none';
+    }
+
     // Display genres
     const genreContainer = document.getElementById('movie-genre');
-    genreContainer.innerHTML = movie.genre.map(genre => 
+    const genres = Array.isArray(movie.genre) ? movie.genre : (movie.genre ? [movie.genre] : []);
+    genreContainer.innerHTML = genres.map(genre =>
         `<span class="genre-tag">${genre}</span>`
     ).join('');
 

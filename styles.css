@@ -2025,3 +2025,44 @@ body {
         font-size: 1rem;
     }
 }
+
+/* ===== Movie detail hero (poster + info) ===== */
+.movie-detail-hero {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.movie-detail-poster {
+    width: 200px;
+    max-width: 40vw;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+.movie-meta {
+    color: var(--muted-text);
+    font-size: 0.95rem;
+    margin: 0.4rem 0 0.6rem;
+}
+
+.movie-description {
+    color: var(--text-color, #ddd);
+    line-height: 1.7;
+    margin: 0.8rem 0 1.2rem;
+    max-width: 70ch;
+}
+
+@media (max-width: 700px) {
+    .movie-detail-hero {
+        flex-direction: column;
+    }
+    .movie-detail-poster {
+        width: 160px;
+        max-width: 60vw;
+    }
+}
