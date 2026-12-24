@@ -16023,4 +16023,47 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/0vjvfmm1evkadvh/Devious+Maids+S02e011+Hd.mp4/file"
   },
 
+  {
+    id: "11051",
+    title: "THE CHOSEN SEASON 2 S2EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/THECHOSENSEASON2.jpeg",
+    description: "Jesus, the son of a carpenter, helps numerous people, including a fisherman and a woman battling demons. Moreover, He preaches to all who lend Him their ears.",
+    year: 2021,
+    interpreter: "MUSSA SAVIMBI",
+    genre: ["Drama", "History"],
+    watchLink: "https://hgcloud.to/9gi2z62ety3b",
+    downloadLink: "https://www.mediafire.com/file/33jiiak998oig65/CHOSEN_S2_EP1.mp4/file"
+  },
+  {
+    id: "11052",
+    title: "THE CHOSEN SEASON 2 S2EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/THECHOSENSEASON2.jpeg",
+    description: "Jesus, the son of a carpenter, helps numerous people, including a fisherman and a woman battling demons. Moreover, He preaches to all who lend Him their ears.",
+    year: 2021,
+    interpreter: "MUSSA SAVIMBI",
+    genre: ["Drama", "History"],
+    watchLink: "https://hgcloud.to/dacxfvo1zhii",
+    downloadLink: "https://www.mediafire.com/file/t4oa24dr7elhxbe/CHOSEN_S2_EP2.mp4/file"
+  },
+  {
+    id: "11053",
+    title: "THE CHOSEN SEASON 2 S2EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/THECHOSENSEASON2.jpeg",
+    description: "Jesus, the son of a carpenter, helps numerous people, including a fisherman and a woman battling demons. Moreover, He preaches to all who lend Him their ears.",
+    year: 2021,
+    interpreter: "MUSSA SAVIMBI",
+    genre: ["Drama", "History"],
+    watchLink: "https://hgcloud.to/x0tnb438hq5d",
+    downloadLink: "https://www.mediafire.com/file/7pdvv1e4amk2yeq/CHOSEN_S2_EP3.mp4/file"
+  },
+
   ];
