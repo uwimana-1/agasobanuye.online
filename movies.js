@@ -15528,4 +15528,61 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/i73td307nfcbtkh/CRUEL+WAR.mp4/file"
   },
 
+  {
+    id: "10901",
+    title: "DESPERATE LIES S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DESPERATELIES.jpeg",
+    description: "Desperate Lies follows Liana, a woman trying to live well whose marriage is falling apart. Through her struggles she makes mistakes that pull her into a darkness of her own making, starting with an affair and a pregnancy whose father she cannot identify.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hglink.to/cjdanz6ticva",
+    downloadLink: "https://www.mediafire.com/file/b26qjisnmfqdcza/Desperate_Lies_Ep1.mp4/file"
+  },
+  {
+    id: "10902",
+    title: "DESPERATE LIES S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DESPERATELIES.jpeg",
+    description: "Desperate Lies follows Liana, a woman trying to live well whose marriage is falling apart. Through her struggles she makes mistakes that pull her into a darkness of her own making, starting with an affair and a pregnancy whose father she cannot identify.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hglink.to/3seaimpdsucv",
+    downloadLink: "https://www.mediafire.com/file/qpqxor7k1v3b2g7/Desperate_Lies_ep2.mp4/file"
+  },
+  {
+    id: "10903",
+    title: "DESPERATE LIES S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DESPERATELIES.jpeg",
+    description: "Desperate Lies follows Liana, a woman trying to live well whose marriage is falling apart. Through her struggles she makes mistakes that pull her into a darkness of her own making, starting with an affair and a pregnancy whose father she cannot identify.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hglink.to/nwztj9rhbcz5",
+    downloadLink: "https://www.mediafire.com/file/jyjxt4omf9o6m9i/Desperate_Lies_ep3.mp4/file"
+  },
+  {
+    id: "10904",
+    title: "DESPERATE LIES S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DESPERATELIES.jpeg",
+    description: "Desperate Lies follows Liana, a woman trying to live well whose marriage is falling apart. Through her struggles she makes mistakes that pull her into a darkness of her own making, starting with an affair and a pregnancy whose father she cannot identify.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Romance"],
+    watchLink: "https://hglink.to/akatij7vg9xa",
+    downloadLink: "https://www.mediafire.com/file/rkjbkbfh79cgzpv/Desperate_Lies_ep_4.mp4/file"
+  },
+
   ];
