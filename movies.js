@@ -5464,7 +5464,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/AUGUST.jpeg",
+    poster: "images/AUGUST2.jpeg",
     description: "A Kinyarwanda music film.",
     year: 2019,
     interpreter: "ROCKY",
