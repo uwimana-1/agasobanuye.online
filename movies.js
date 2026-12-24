@@ -15034,5 +15034,19 @@ const movies = [
     watchLink: "https://hgcloud.to/22k0x23sd3so",
     downloadLink: "https://www.mediafire.com/file/vicplpv9rf0t9nm/Watching_you_Ep6.mp4/file"
   },
+  {
+    id: "10515",
+    title: "THE BEST OF ME",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BESTOFME.jpeg",
+    description: "When Dawson gets back to his hometown to attend his surrogate father's funeral, he reunites again with his former high school sweetheart.",
+    year: 2023,
+    interpreter: "PK",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://hgcloud.to/lgduz94ork82",
+    downloadLink: "https://www.mediafire.com/file/dvqwx1mk5up03mi/The+Best+Of+Me+Hd+Mp4.mp4/file"
+  },
 
   ];
