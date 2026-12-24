@@ -7172,7 +7172,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/BESTOFME.jpeg",
+    poster: "images/BESTOFME2.jpeg",
     description: "When Dawson gets back to his hometown to attend his surrogate father's funeral, he reunites again with his former high school sweetheart.",
     year: 2023,
     interpreter: "PK",
