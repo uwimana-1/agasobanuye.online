@@ -15485,5 +15485,19 @@ const movies = [
     watchLink: "https://hgcloud.to/6g9th4v95lnl",
     downloadLink: "https://www.mediafire.com/file/4pb161afzfglt38/Prisoner_Ep6_Final_%25282026%2529.mp4/file"
   },
+  {
+    id: "10807",
+    title: "JIGSAW 2020",
+    type: "HORROR",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/JIGSAW2020.jpeg",
+    description: "The police are at a dead end when investigating numerous ghastly murders in the city that resembles the work of a serial killer who is known to be dead since ten years.",
+    year: 2020,
+    interpreter: "SANKARA",
+    genre: ["Horror", "Thriller", "Mystery"],
+    watchLink: "https://hgcloud.to/wjyov7oz8yid",
+    downloadLink: "https://www.mediafire.com/file/mhw95tu3g3x02bo/Jigsaw_2020.mp4/file"
+  },
 
   ];
