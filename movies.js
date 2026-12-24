@@ -6738,7 +6738,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/FIFTYSHADES.jpeg",
+    poster: "images/FIFTYSHADES2.jpeg",
     description: "Anastasia and Christian, a newly-married couple, look forward to spending their life together. However, Jack Hyde, Anastasia's former boss, poses a threat to their relationship.",
     year: 2018,
     interpreter: "PK",
