@@ -138,10 +138,10 @@ function heroGoTo(i) {
 // Render featured movies section (HOME - Newest movies first)
 function renderFeaturedMovies() {
     const featuredContainer = document.getElementById('featured-movies');
-    // Show all non-series, non-action movies, sorted by newest first
-    // HOME = all non-series titles (newest first); series have their own section
+    // HOME = regular movies only (no series, action or cartoons — those
+    // have their own sections), sorted by newest first
     const featuredMovies = movies.filter(movie =>
-        String(movie.type || '').toLowerCase() !== 'series');
+        !isSeriesWork(movie) && !isActionMovie(movie) && !isCartoonMovie(movie));
     
     // Sort movies by upload date (newest first)
     featuredMovies.sort((a, b) => {
@@ -191,9 +191,8 @@ function renderTrending() {
 // Render action movies section
 function renderActionMovies() {
     const actionContainer = document.getElementById('action-movies');
-    // Show only action movies (type: "ACTION")
-    const actionMovies = movies.filter(movie =>
-        String(movie.type || '').toUpperCase().includes('ACTION'));
+    // ACTION section: action movies only (cartoons excluded — own section)
+    const actionMovies = movies.filter(movie => isActionMovie(movie));
     
     if (actionMovies.length === 0) {
         actionContainer.innerHTML = '<p class="no-movies">No action movies available.</p>';
@@ -204,6 +203,38 @@ function renderActionMovies() {
     actionMovies.forEach(movie => {
         const movieCard = createMovieScrollCard(movie);
         actionContainer.appendChild(movieCard);
+    });
+}
+
+// Render cartoons section: animated/kids titles only.
+// Cartoon series are grouped one-poster-per-season like the Series section.
+function renderCartoons() {
+    const cartoonsContainer = document.getElementById('cartoon-movies');
+    if (!cartoonsContainer) return;
+
+    const cartoonItems = movies.filter(movie => isCartoonMovie(movie));
+    const cartoonSeries = cartoonItems.filter(movie => isSeriesWork(movie));
+    const cartoonMovies = cartoonItems
+        .filter(movie => !isSeriesWork(movie))
+        .sort((a, b) => {
+            if (!a.uploadDate) return 1;
+            if (!b.uploadDate) return -1;
+            return new Date(b.uploadDate) - new Date(a.uploadDate);
+        });
+
+    if (cartoonItems.length === 0) {
+        cartoonsContainer.innerHTML = '<p class="no-movies">No cartoons available yet — check back soon!</p>';
+        return;
+    }
+
+    cartoonsContainer.innerHTML = '';
+    // Season-grouped posters for cartoon series first
+    if (cartoonSeries.length) {
+        renderSeasonTiles(cartoonsContainer, cartoonSeries);
+    }
+    // Then single cartoon movies
+    cartoonMovies.forEach(movie => {
+        cartoonsContainer.appendChild(createMovieScrollCard(movie));
     });
 }
 
@@ -224,24 +255,31 @@ function isMultiPart(title) {
     return /S\d+\s*E\d+|EP(?:ISODE)?\s*\d+|PART\s*\d+/i.test(title || '');
 }
 
-// Render series section: ONE tile per series; click to see all seasons/episodes
-function renderSeries() {
-    const seriesContainer = document.getElementById('series-movies');
-    // Series section: every multi-part work (series type OR titles with
-    // episode/part markers) grouped under ONE poster
-    const seriesEpisodes = movies.filter(movie =>
-        String(movie.type || '').toLowerCase() === 'series' || isMultiPart(movie.title));
+// ---------- Category helpers (Action / Series / Cartoons stay separate) ----------
+const CARTOON_KEYWORDS = /cartoon|anime|animated|animation|disney|pixar|spongebob|sponge\s*bob|paw\s*patrol|peppa|shrek|tom\s*(?:and|&)\s*jerry|scooby|naruto|dragon\s*ball|hello\s*kitty|mickey|minnie|frozen|moana|lion\s*king|ben\s*10|teenage\s*mutant|powerpuff|sailor\s*moon|pokemon|digimon|one\s*piece/i;
 
-    if (seriesEpisodes.length === 0) {
-        seriesContainer.innerHTML = '<p class="no-movies">No series available.</p>';
-        return;
-    }
+function isCartoonMovie(movie) {
+    if (!movie) return false;
+    if (movie.isCartoon || String(movie.type || '').toLowerCase() === 'cartoon') return true;
+    return CARTOON_KEYWORDS.test(movie.title || '');
+}
 
+function isSeriesWork(movie) {
+    return /series/i.test(movie.type || '') || isMultiPart(movie.title || '');
+}
+
+function isActionMovie(movie) {
+    return String(movie.type || '').toUpperCase().includes('ACTION') && !isCartoonMovie(movie);
+}
+
+// Render ONE poster tile per season for a list of episodes.
+// Clicking a tile opens that season's episode list via showSeriesAllEpisodes.
+function renderSeasonTiles(container, episodes) {
     // Group episodes by series name AND season - one poster per season.
     // Episodes without a detectable season stay grouped under the base name.
     const groups = {};
     const order = [];
-    seriesEpisodes.forEach(ep => {
+    episodes.forEach(ep => {
         const base = seriesBaseName(ep.title);
         const season = parseEpisodeCode(ep.title).season || 0;
         const key = base.toUpperCase() + '|S' + season;
@@ -255,7 +293,7 @@ function renderSeries() {
         groups[key].episodes.push(ep);
     });
 
-    seriesContainer.innerHTML = '';
+    container.innerHTML = '';
     order.forEach(key => {
         const g = groups[key];
         const tile = document.createElement('div');
@@ -276,11 +314,29 @@ function renderSeries() {
             </div>
         `;
         tile.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes, key));
-        seriesContainer.appendChild(tile);
+        container.appendChild(tile);
     });
 
+    return order.map(k => ({ key: k, ...groups[k] }));
+}
+
+// Render series section: ONE tile per series; click to see all seasons/episodes
+function renderSeries() {
+    const seriesContainer = document.getElementById('series-movies');
+    // Series section: multi-part works only — action/cartoon titles stay
+    // in their own sections even if their name contains "Part 2" etc.
+    const seriesEpisodes = movies.filter(movie =>
+        isSeriesWork(movie) && !isActionMovie(movie) && !isCartoonMovie(movie));
+
+    if (seriesEpisodes.length === 0) {
+        seriesContainer.innerHTML = '<p class="no-movies">No series available.</p>';
+        return;
+    }
+
+    const groups = renderSeasonTiles(seriesContainer, seriesEpisodes);
+
     // Remember groups so the detail view can show "other movies" on the side
-    window.__seriesGroups = order.map(k => ({ key: k, ...groups[k] }));
+    window.__seriesGroups = groups;
 }
 
 // Ultra-simple search with guaranteed visible buttons
@@ -296,6 +352,7 @@ function doSearch() {
     // Hide all sections
     document.getElementById('featured').style.display = 'none';
     document.getElementById('action').style.display = 'none';
+    document.getElementById('cartoons').style.display = 'none';
     document.getElementById('series').style.display = 'none';
     
     // Show search results
@@ -340,6 +397,7 @@ function clearAll() {
     // Show all sections
     document.getElementById('featured').style.display = 'block';
     document.getElementById('action').style.display = 'block';
+    document.getElementById('cartoons').style.display = 'block';
     document.getElementById('series').style.display = 'block';
 }
 
@@ -919,6 +977,7 @@ function initializeHomePage() {
     renderTrending();
     renderFeaturedMovies();
     renderActionMovies();
+    renderCartoons();
     renderSeries();
     
     // Initialize search functionality
