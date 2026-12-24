@@ -15076,5 +15076,19 @@ const movies = [
     watchLink: "https://hglink.to/gdm0pcj6bdyn",
     downloadLink: "https://www.mediafire.com/file/th9tyuy4p09hn6p/Friend_Request_B.mp4/file"
   },
+  {
+    id: "10518",
+    title: "WHEN THE BOUGH BREAKS",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BOUGHBREAKS.jpeg",
+    description: "Eager to have a baby after three miscarriages, John and Laura Taylor hire Anna to be a surrogate mother. However, Anna's psychotic obsession with John turns out to be dangerous for the couple.",
+    year: 2020,
+    interpreter: "SANKARA",
+    genre: ["Romance", "Thriller"],
+    watchLink: "https://hglink.to/h3pibmhwiy9f",
+    downloadLink: "https://www.mediafire.com/file/gw72rjdwckkd014/The_Bough_Breaks_2020.mp4/file"
+  },
 
   ];
