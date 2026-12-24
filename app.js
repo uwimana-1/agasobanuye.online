@@ -50,13 +50,70 @@ function initializeScrollButtons() {
     });
 }
 
+// Render hero slider: trending / newest uploads at the top of the page
+let heroIndex = 0;
+let heroTimer = null;
+let heroSlides = [];
+
+function renderHero() {
+    const slider = document.getElementById('hero-slider');
+    if (!slider) return;
+
+    // Pick up to 6 non-series movies, preferring featured/popular flags
+    let picks = movies.filter(m =>
+        String(m.type || '').toLowerCase() !== 'series' && (m.isFeatured || m.isPopular));
+    if (picks.length < 2) {
+        picks = movies.filter(m => String(m.type || '').toLowerCase() !== 'series');
+    }
+    heroSlides = picks.slice(0, 6);
+    if (heroSlides.length === 0) { slider.innerHTML = ''; return; }
+
+    slider.innerHTML = heroSlides.map((m, i) => `
+        <div class="hero-slide ${i === 0 ? 'active' : ''}" data-idx="${i}">
+            <div class="hero-slide-bg" style="background-image:url('${m.poster}')"></div>
+            <div class="hero-slide-gradient"></div>
+            <div class="hero-slide-content">
+                <span class="hero-badge"><i class="fas fa-fire"></i> TRENDING</span>
+                <h2 class="hero-title">${m.title}</h2>
+                <div class="hero-meta">${m.interpreter || ''}${m.year ? ' • ' + m.year : ''}${m.genre && m.genre.length ? ' • ' + m.genre.join(', ') : ''}</div>
+                <div class="hero-actions">
+                    <button class="watch-btn" onclick="window.open('${m.watchLink}', '_blank')"><i class="fas fa-play"></i> Watch Now</button>
+                    <button class="download-btn" onclick="downloadMovie('${m.downloadLink}')"><i class="fas fa-download"></i> Download</button>
+                </div>
+            </div>
+        </div>
+    `).join('') + `
+        <button class="hero-arrow prev" onclick="heroGo(-1)">‹</button>
+        <button class="hero-arrow next" onclick="heroGo(1)">›</button>
+        <div class="hero-dots">${heroSlides.map((_, i) =>
+            `<button class="hero-dot ${i === 0 ? 'active' : ''}" onclick="heroGoTo(${i})"></button>`).join('')}
+        </div>`;
+
+    heroIndex = 0;
+    if (heroTimer) clearInterval(heroTimer);
+    heroTimer = setInterval(() => heroGo(1), 6000);
+}
+
+function heroGo(dir) {
+    if (!heroSlides.length) return;
+    heroGoTo((heroIndex + dir + heroSlides.length) % heroSlides.length);
+}
+
+function heroGoTo(i) {
+    heroIndex = i;
+    document.querySelectorAll('.hero-slide').forEach((s, idx) =>
+        s.classList.toggle('active', idx === i));
+    document.querySelectorAll('.hero-dot').forEach((d, idx) =>
+        d.classList.toggle('active', idx === i));
+}
+
 // Render featured movies section (HOME - Newest movies first)
 function renderFeaturedMovies() {
     const featuredContainer = document.getElementById('featured-movies');
     // Show all non-series, non-action movies, sorted by newest first
-    const featuredMovies = movies.filter(movie => {
-        return movie.type !== 'series' && movie.type !== 'ACTION';
-    });
+    // HOME = all non-series titles (newest first); series have their own section
+    const featuredMovies = movies.filter(movie =>
+        String(movie.type || '').toLowerCase() !== 'series');
     
     // Sort movies by upload date (newest first)
     featuredMovies.sort((a, b) => {
@@ -83,7 +140,8 @@ function renderFeaturedMovies() {
 function renderActionMovies() {
     const actionContainer = document.getElementById('action-movies');
     // Show only action movies (type: "ACTION")
-    const actionMovies = movies.filter(movie => movie.type === 'ACTION');
+    const actionMovies = movies.filter(movie =>
+        String(movie.type || '').toUpperCase().includes('ACTION'));
     
     if (actionMovies.length === 0) {
         actionContainer.innerHTML = '<p class="no-movies">No action movies available.</p>';
@@ -97,19 +155,61 @@ function renderActionMovies() {
     });
 }
 
-// Render series section
+// Extract the series base name from an episode title like "OUTER BANKS S5EP1"
+function seriesBaseName(title) {
+    if (!title) return 'Series';
+    const cleaned = title.replace(/\s*S\d+\s*E\d+.*$/i, '').trim();
+    return cleaned || title.trim();
+}
+
+// Render series section: ONE tile per series; click to see all seasons/episodes
 function renderSeries() {
     const seriesContainer = document.getElementById('series-movies');
-    // Show only series movies (type: "series")
-    const series = movies.filter(movie => movie.type === 'series');
-    
-    if (series.length === 0) {
+    // Match both "series" and "Series" type values
+    const seriesEpisodes = movies.filter(movie =>
+        String(movie.type || '').toLowerCase() === 'series');
+
+    if (seriesEpisodes.length === 0) {
         seriesContainer.innerHTML = '<p class="no-movies">No series available.</p>';
         return;
     }
-    
-    // Show individual series episodes as separate cards
-    seriesContainer.innerHTML = series.map(movie => createMovieCard(movie)).join('');
+
+    // Group episodes by series name, preserving first-seen order
+    const groups = {};
+    const order = [];
+    seriesEpisodes.forEach(ep => {
+        const key = seriesBaseName(ep.title).toUpperCase();
+        if (!groups[key]) {
+            groups[key] = { name: seriesBaseName(ep.title), episodes: [] };
+            order.push(key);
+        }
+        groups[key].episodes.push(ep);
+    });
+
+    seriesContainer.innerHTML = '';
+    order.forEach(key => {
+        const g = groups[key];
+        const tile = document.createElement('div');
+        tile.className = 'series-tile';
+
+        // Count seasons (S1, S2...) from episode titles
+        const seasons = new Set();
+        g.episodes.forEach(ep => {
+            const m = (ep.title || '').match(/S(\d+)\s*E/i);
+            if (m) seasons.add(m[1]);
+        });
+
+        tile.innerHTML = `
+            <img src="${g.episodes[0].poster}" alt="${g.name}" class="series-tile-poster" loading="lazy">
+            <div class="series-tile-info">
+                <div class="series-tile-title">${g.name}</div>
+                <div class="series-tile-meta">${g.episodes.length} episode${g.episodes.length > 1 ? 's' : ''}${seasons.size ? ' • ' + seasons.size + ' season' + (seasons.size > 1 ? 's' : '') : ''}</div>
+                <button class="series-tile-cta"><i class="fas fa-play"></i> Watch Series</button>
+            </div>
+        `;
+        tile.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes));
+        seriesContainer.appendChild(tile);
+    });
 }
 
 // Ultra-simple search with guaranteed visible buttons
@@ -363,7 +463,7 @@ function createMovieCard(movie) {
                 <div class="movie-row-title">${movie.title}</div>
                 <div class="movie-row-meta">${movie.interpreter || ''}${movie.year ? ' • ' + movie.year : ''}</div>
                 <div class="movie-actions">
-                    <button class="watch-btn" onclick="goToMovie('${movie.id}')">
+                    <button class="watch-btn" onclick="window.open('${movie.watchLink}', '_blank')">
                         <i class="fas fa-play"></i> Watch
                     </button>
                     <button class="download-btn" onclick="downloadMovie('${movie.downloadLink}')">
@@ -595,7 +695,7 @@ function createMovieScrollCard(movie) {
             <div class="movie-card-title">${movie.title}</div>
             <div class="movie-card-interpreter">${movie.interpreter}</div>
             <div class="movie-actions">
-                <button class="watch-btn" onclick="goToMovie('${movie.id}')">
+                <button class="watch-btn" onclick="window.open('${movie.watchLink}', '_blank')">
                     <i class="fas fa-play"></i> Watch
                 </button>
                 <button class="download-btn" onclick="downloadMovie('${movie.downloadLink}')">
@@ -701,6 +801,7 @@ function initializeHomePage() {
     console.log('Movies data loaded:', movies.length, 'movies');
     console.log('Sample movie:', movies[0]);
     
+    renderHero();
     renderFeaturedMovies();
     renderActionMovies();
     renderSeries();
