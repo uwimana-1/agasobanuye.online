@@ -13132,5 +13132,47 @@ const movies = [
     watchLink: "https://www.mediafire.com/file/dacqufuspsf7dih/www.agasobanuyenow.com+-+Wonder+Woman+2.mp4/file",
     downloadLink: "https://www.mediafire.com/file/dacqufuspsf7dih/www.agasobanuyenow.com+-+Wonder+Woman+2.mp4/file"
   },
+  {
+    id: "960",
+    title: "JURASSIC WORLD REBIRTH PART 1",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/JURASSIC.jpeg",
+    description: "A new chapter in the Jurassic World saga as dinosaurs once again threaten the modern world.",
+    year: 2025,
+    interpreter: "SIKOV",
+    genre: ["Action", "Sci-Fi", "Adventure"],
+    watchLink: "https://www.mediafire.com/file/7ddc3c8ibzofpa3/Jurasic_World_Rebirth_A-1.m4v/file",
+    downloadLink: "https://www.mediafire.com/file/7ddc3c8ibzofpa3/Jurasic_World_Rebirth_A-1.m4v/file"
+  },
+  {
+    id: "961",
+    title: "JURASSIC WORLD REBIRTH PART 2",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/JURASSIC.jpeg",
+    description: "A new chapter in the Jurassic World saga as dinosaurs once again threaten the modern world.",
+    year: 2025,
+    interpreter: "SIKOV",
+    genre: ["Action", "Sci-Fi", "Adventure"],
+    watchLink: "https://www.mediafire.com/file/j8a6qpj7924zw76/Jurassic+World+Rebirth+B+-1.m4v/file",
+    downloadLink: "https://www.mediafire.com/file/j8a6qpj7924zw76/Jurassic+World+Rebirth+B+-1.m4v/file"
+  },
+  {
+    id: "962",
+    title: "JURASSIC WORLD REBIRTH PART 3",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/JURASSIC.jpeg",
+    description: "A new chapter in the Jurassic World saga as dinosaurs once again threaten the modern world.",
+    year: 2025,
+    interpreter: "SIKOV",
+    genre: ["Action", "Sci-Fi", "Adventure"],
+    watchLink: "https://www.mediafire.com/file/qcks854b0w3pbbn/JURASSIC+WORLD+C.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/qcks854b0w3pbbn/JURASSIC+WORLD+C.mp4/file"
+  },
 
   ];
