@@ -5340,7 +5340,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/KATE.jpeg",
+    poster: "images/KATE2.jpeg",
     description: "A black ops assassin who has been poisoned has just 24 hours to get revenge on her enemies before she dies.",
     year: 2022,
     interpreter: "ROCKY",
