@@ -4921,12 +4921,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/DRISHYAM2B.jpeg",
-    description: "",
+    description: "Seven years after facing traumatic events, the Salgaonkars have moved on with life. However, unforeseen circumstances threaten to bring dark truths to light.",
     year: 2021,
-    interpreter: "",
+    interpreter: "ROCKY",
     genre: ["Thriller", "Mystery"],
-    watchLink: "https://www.mediafire.com/file/1y8v3d59s43h3ue/DRISHYAM_2.mp4/file",
-    downloadLink: "https://www.mediafire.com/file/1y8v3d59s43h3ue/DRISHYAM_2.mp4/file"
+    watchLink: "https://vsembed.com/o25zd",
+    downloadLink: "https://www.mediafire.com/file/f05c1hg2hxmxyco/Grishyam_2AHd.mp4/file"
   },
   {
     id: "932",
@@ -4935,12 +4935,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/DRISHYAM2B.jpeg",
-    description: "",
+    description: "Seven years after facing traumatic events, the Salgaonkars have moved on with life. However, unforeseen circumstances threaten to bring dark truths to light.",
     year: 2021,
-    interpreter: "",
+    interpreter: "ROCKY",
     genre: ["Thriller", "Mystery"],
-    watchLink: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file",
-    downloadLink: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file"
+    watchLink: "https://hgcloud.to/gfw10uzm8qa3",
+    downloadLink: "https://www.mediafire.com/file/phjixizk2imhzl5/DRISHYAM+2+C.mp4/file"
   },
   {
     id: "933",
