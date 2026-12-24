@@ -5004,7 +5004,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/BIG4.jpeg",
+    poster: "images/BIG4B.jpeg",
     description: "A by-the-book female detective teams up with four down-on-their-luck assassins to investigate her father's murder.",
     year: 2022,
     interpreter: "SANKARA",
