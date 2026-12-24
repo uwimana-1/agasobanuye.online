@@ -6696,7 +6696,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/DOINGLIFE.jpeg",
+    poster: "images/DOINGLIFE2.jpeg",
     description: "A single mother and an incarcerated man forge an unlikely bond through heartfelt letters, unlocking a door to redemption, hope and love against all odds.",
     year: 2025,
     interpreter: "ROCKY",
