@@ -10891,12 +10891,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEE.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "In a society surviving without the sense of sight, a set of twins are born with the ability to see. However, Baba Voss, a warrior and the leader of a tribe, adopts them and swears to protect them.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#amkld",
-    downloadLink: "https://agasobanuye.seekplayer.me/#amkld&dl=1"
+    watchLink: "https://hgcloud.to/556p4i8mvqwi",
+    downloadLink: "https://www.mediafire.com/file/vu52hodnkqoyb3c/See_S01_Ep1_Hd.mp4/file"
   },
   {
     id: "4",
@@ -10905,12 +10905,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEE.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "In a society surviving without the sense of sight, a set of twins are born with the ability to see. However, Baba Voss, a warrior and the leader of a tribe, adopts them and swears to protect them.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#te8kx",
-    downloadLink: "https://agasobanuye.seekplayer.me/#te8kx&dl=1"
+    watchLink: "https://hgcloud.to/vn9wr9xgjql1",
+    downloadLink: "https://www.mediafire.com/file/lz20hydk18p9qh5/See_S01_Ep2_Hd.mp4/file"
   },
   {
     id: "4",
@@ -10919,12 +10919,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEE.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "In a society surviving without the sense of sight, a set of twins are born with the ability to see. However, Baba Voss, a warrior and the leader of a tribe, adopts them and swears to protect them.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#56fzz",
-    downloadLink: "https://agasobanuye.seekplayer.me/#56fzz&dl=1"
+    watchLink: "https://hgcloud.to/5rry8iyj1sii",
+    downloadLink: "https://www.mediafire.com/file/k1kbp14f5bheysx/See_S01_Ep3_Hd.mp4/file"
   },
   {
     id: "4",
@@ -10933,12 +10933,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEE.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "In a society surviving without the sense of sight, a set of twins are born with the ability to see. However, Baba Voss, a warrior and the leader of a tribe, adopts them and swears to protect them.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#56fzz",
-    downloadLink: "https://agasobanuye.seekplayer.me/#56fzz&dl=1"
+    watchLink: "https://hgcloud.to/zk602n928x1j",
+    downloadLink: "https://www.mediafire.com/file/2i06ykmn1y855vb/See_S01_Ep5_Hd.mp4/file"
   },
   {
     id: "4",
@@ -10947,12 +10947,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEE.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "In a society surviving without the sense of sight, a set of twins are born with the ability to see. However, Baba Voss, a warrior and the leader of a tribe, adopts them and swears to protect them.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#kufrt",
-    downloadLink: "https://agasobanuye.seekplayer.me/#kufrt&dl=1"
+    watchLink: "https://hgcloud.to/75mxt99xw1d4",
+    downloadLink: "https://www.mediafire.com/file/427w2p7fpezsbp0/See_S01_Ep6_Hd.mp4/file"
   },
    {
     id: "4",
@@ -10961,12 +10961,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEE.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "In a society surviving without the sense of sight, a set of twins are born with the ability to see. However, Baba Voss, a warrior and the leader of a tribe, adopts them and swears to protect them.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#6vcwr",
-    downloadLink: "https://agasobanuye.seekplayer.me/#6vcwr&dl=1"
+    watchLink: "https://hgcloud.to/7m5j8typ2zcb",
+    downloadLink: "https://www.mediafire.com/file/gax4zcz3pnxpgkw/See_S01_Ep7_Hd.mp4/file"
   },
    {
     id: "4",
@@ -10975,12 +10975,12 @@ const movies = [
     isFeatured: false,
     isPopular: true,
     poster: "/images/SEE.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "In a society surviving without the sense of sight, a set of twins are born with the ability to see. However, Baba Voss, a warrior and the leader of a tribe, adopts them and swears to protect them.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["series"],
-    watchLink: "https://agasobanuye.seekplayer.me/#hj8bj",
-    downloadLink: "https://agasobanuye.seekplayer.me/#hj8bj&dl=1"
+    watchLink: "https://hgcloud.to/xu59lj2dkc5g",
+    downloadLink: "https://www.mediafire.com/file/cjhjs82tcxae04a/See_S01_Ep8_Hd%25281%2529.mp4/file"
   },
 
    {
