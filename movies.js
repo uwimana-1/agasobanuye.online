@@ -20806,4 +20806,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/7qgriie93c2fx3q/bagheera_FEY_D.mp4/file"
   },
 
+
+  {
+    id: "11449",
+    title: "BAAGHI 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BAAGHI2.jpeg",
+    description: "When Neha's three-year-old daughter, Rhea, is kidnapped, she calls Ronny, her former boyfriend who is now an Indian army soldier. He remembers the promise he made to her and agrees to save Rhea.",
+    year: 2018,
+    interpreter: "DIDIER",
+    genre: ["INDIAN", "Action"],
+    watchLink: "https://drive.google.com/file/d/1FX4aGELUpcw60rmZUpZsl1rkwXO7UY3k/view?usp=sharing",
+    downloadLink: "https://drive.google.com/file/d/1FX4aGELUpcw60rmZUpZsl1rkwXO7UY3k/view?usp=sharing"
+  },
+
   ];
