@@ -1835,3 +1835,22 @@ body {
 .episode-actions {
     margin-left: auto;
 }
+
+/* Series tile = movie-card look; override old horizontal row styles */
+.movie-card.series-tile {
+    display: block;
+    padding: 0;
+}
+
+.series-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(0,0,0,0.75);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.2rem 0.5rem;
+    border-radius: 6px;
+    z-index: 5;
+}

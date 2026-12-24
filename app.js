@@ -190,7 +190,9 @@ function renderSeries() {
     order.forEach(key => {
         const g = groups[key];
         const tile = document.createElement('div');
-        tile.className = 'series-tile';
+        // One poster card per series - clicking reveals every episode
+        tile.className = 'movie-card series-tile';
+        tile.style.cursor = 'pointer';
 
         // Count seasons (S1, S2...) from episode titles
         const seasons = new Set();
@@ -200,11 +202,14 @@ function renderSeries() {
         });
 
         tile.innerHTML = `
-            <img src="${g.episodes[0].poster}" alt="${g.name}" class="series-tile-poster" loading="lazy">
-            <div class="series-tile-info">
-                <div class="series-tile-title">${g.name}</div>
-                <div class="series-tile-meta">${g.episodes.length} episode${g.episodes.length > 1 ? 's' : ''}${seasons.size ? ' • ' + seasons.size + ' season' + (seasons.size > 1 ? 's' : '') : ''}</div>
-                <button class="series-tile-cta"><i class="fas fa-play"></i> Watch Series</button>
+            <div style="position: relative;">
+                <img src="${g.episodes[0].poster}" alt="${g.name}" class="movie-poster" loading="lazy" decoding="async">
+                <div class="play-button"><i class="fas fa-play"></i></div>
+                <span class="series-badge">${g.episodes.length} EP</span>
+            </div>
+            <div class="movie-card-info">
+                <div class="movie-card-title">${g.name}</div>
+                <div class="movie-card-interpreter">${seasons.size ? seasons.size + ' Season' + (seasons.size > 1 ? 's' : '') : ''} • Tap for episodes</div>
             </div>
         `;
         tile.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes));
