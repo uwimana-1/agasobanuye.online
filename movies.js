@@ -12089,12 +12089,12 @@ const movies = [
     isFeatured: true,
     isPopular: false,
     poster:"images/J.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["ACTION"],
-    watchLink: "https://agasobanuye.seekplayer.me/#hpl3i",
-    downloadLink: "https://agasobanuye.seekplayer.me/#hpl3i&dl=1"
+    watchLink: "https://dhcplay.com/j5fd4q3xcs3d",
+    downloadLink: "https://www.mediafire.com/file/jpnk0emejmb80pi/JOHN+WICK+4.mp4/file"
   },
    {
     id: "3",
