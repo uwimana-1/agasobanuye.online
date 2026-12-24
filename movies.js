@@ -13259,6 +13259,20 @@ const movies = [
     downloadLink: "https://isatafilez.my/files/Newthi%2FPrisoner.Of.War.2025_C.mp4"
   },
   {
+    id: "1005",
+    title: "OUTPOST",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OUTPOST.jpeg",
+    description: "A Kinyarwanda war film.",
+    year: 2025,
+    interpreter: "GAHEZA",
+    genre: ["War", "Drama"],
+    watchLink: "https://www.mediafire.com/file/iiezozmy6wagc5h/OUTPOST.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/iiezozmy6wagc5h/OUTPOST.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
