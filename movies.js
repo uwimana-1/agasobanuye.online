@@ -13411,6 +13411,34 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/4q0pgjr2wgf5ur1/Kung_Fu_Games_C.%28mujyosi.store%29.mp4/file"
   },
   {
+    id: "1022",
+    title: "DUNE PART ONE PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DUNE.jpeg",
+    description: "Paul Atreides, a brilliant young man born into a great destiny, must travel to the most dangerous planet in the universe to ensure the future of his family and his people.",
+    year: 2021,
+    interpreter: "SANKARA",
+    genre: ["Sci-Fi", "Adventure", "Drama"],
+    watchLink: "https://www.mediafire.com/file/i0v30z29cy7b5e8/Dune_Part_One_A.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/i0v30z29cy7b5e8/Dune_Part_One_A.mp4/file"
+  },
+  {
+    id: "1023",
+    title: "DUNE PART ONE PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DUNE.jpeg",
+    description: "Paul Atreides, a brilliant young man born into a great destiny, must travel to the most dangerous planet in the universe to ensure the future of his family and his people.",
+    year: 2021,
+    interpreter: "SANKARA",
+    genre: ["Sci-Fi", "Adventure", "Drama"],
+    watchLink: "https://www.mediafire.com/file/a7gqap1w0r9ltej/Dune_Part_One_B.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/a7gqap1w0r9ltej/Dune_Part_One_B.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
