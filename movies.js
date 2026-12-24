@@ -6,12 +6,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OUTER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#5l681",
-     downloadLink: "https://agasobanuye.seekplayer.me/#5l681&dl=1"
+    watchLink: "https://hgcloud.to/z2neincsteei",
+     downloadLink: "https://www.mediafire.com/file/t1n9iw6gy0qbudf/OUTERBANK+S05E01.mp4/file"
   },
   {
     id: "5",
@@ -20,12 +20,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OUTER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#ojzbv",
-     downloadLink: "https://agasobanuye.seekplayer.me/#ojzbv&dl=1"
+    watchLink: "https://hgcloud.to/ev9emhffcmmi",
+     downloadLink: "https://www.mediafire.com/file/zu56gqrrp3t3nry/OUTER+BANKS+S05E02.mp4/file"
   },
   {
     id: "5",
@@ -34,12 +34,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OUTER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#k8ukj",
-     downloadLink: "https://agasobanuye.seekplayer.me/#k8ukj&dl=1"
+    watchLink: "https://hgcloud.to/4rkokmlbx3mq",
+     downloadLink: "https://www.mediafire.com/file/6zebat1sjougyo0/OUTER_BANKS_S05E03.mp4/file"
   },
   {
     id: "5",
@@ -48,12 +48,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OUTER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#atmsh",
-     downloadLink: "https://agasobanuye.seekplayer.me/#atmsh&dl=1"
+    watchLink: "https://hgcloud.to/sdxaiyrij14v",
+     downloadLink: "https://www.mediafire.com/file/a55p4fgjoknskfb/OUTER+BANKS+S05EP04.mp4/file"
   },
   {
     id: "5",
@@ -62,12 +62,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OUTER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#69vu1",
-     downloadLink: "https://agasobanuye.seekplayer.me/#69vu1&dl=1"
+    watchLink: "https://hgcloud.to/dgoyqwsnklck",
+     downloadLink: "https://www.mediafire.com/file/m6uq3bnwczt4oib/OUTER+BANK+S05E05.mp4/file"
   },
   {
     id: "5",
@@ -76,12 +76,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OUTER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#5l6lf",
-     downloadLink: "https://agasobanuye.seekplayer.me/#5l6lf&dl=1"
+    watchLink: "https://hgcloud.to/ywfiwgcu0g17",
+     downloadLink: "https://www.mediafire.com/file/e4a6khjchv5t6md/OUTER_BANK_S05_6.mp4/file"
   },
   {
     id: "5",
@@ -90,12 +90,54 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/OUTER.jpeg",
-    description: "A computer programmer discovers that reality as he knows it is a simulation created by machines, and joins a rebellion to free humanity.",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Series", ],
-    watchLink: "https://agasobanuye.seekplayer.me/#i5pht",
-     downloadLink: "https://agasobanuye.seekplayer.me/#i5pht&dl=1"
+    watchLink: "https://filemoon.org/de/qw1zeDv43Xyn/file",
+     downloadLink: "https://www.mediafire.com/file/wentosjl2m1k91x/OUTERBANKS_S05E07.mp4/file"
+  },
+  {
+    id: "11320",
+    title:" OUTER BANKS S5EP8",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OUTER.jpeg",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/prff5kcq942m",
+    downloadLink: "https://www.mediafire.com/file/7nwqm86n99zicj9/OUTERBANKS_S05E08.mp4/file"
+  },
+  {
+    id: "11321",
+    title:" OUTER BANKS S5EP9",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OUTER.jpeg",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://hgcloud.to/dv9qxqwkatm5",
+    downloadLink: "https://www.mediafire.com/file/ohko9obtzs277fm/OUTERBANKS_S05_EP_09.mp4/file"
+  },
+  {
+    id: "11322",
+    title:" OUTER BANKS S5EP10",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/OUTER.jpeg",
+    description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Series", ],
+    watchLink: "https://filemoon.org/en/jar3Xn4gG2dD/file",
+    downloadLink: "https://www.mediafire.com/file/4sclxzopifiiuoi/OUTERBANKS_S05_EP_10_final__.mp4/file"
   },
   {
     id: "5",
