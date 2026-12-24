@@ -15584,5 +15584,19 @@ const movies = [
     watchLink: "https://hglink.to/akatij7vg9xa",
     downloadLink: "https://www.mediafire.com/file/rkjbkbfh79cgzpv/Desperate_Lies_ep_4.mp4/file"
   },
+  {
+    id: "10905",
+    title: "ICE FALL",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/ICEFALL.jpeg",
+    description: "A young Native American game warden captures a notorious poacher only to learn that the poacher is aware of the location of a plane carrying millions of dollars that has crashed in a frozen lake.",
+    year: 2025,
+    interpreter: "SANKARA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://hglink.to/k6ey3p7i1heh",
+    downloadLink: "https://www.mediafire.com/file/p26c9xo2lfmljpm/Ice+Fall+2025.mp4/file"
+  },
 
   ];
