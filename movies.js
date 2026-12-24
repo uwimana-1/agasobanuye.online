@@ -19417,4 +19417,61 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/i2mxtxk0u1068np/Smallville_S02E23.mp4/file"
   },
 
+  {
+    id: "11350",
+    title: "GUMIHO: TALE OF THE FOX'S CHILD S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GUMIHO.jpeg",
+    description: "The legendary gumiho or nine-tailed fox, Goo San Daek, leaves her husband after his betrayal renders her unable to shape shift. She takes her nine-year-old daughter, Yeon Yi, who has yet to gain the ability to use her gumiho powers, to a village in order to protect her.",
+    year: 2010,
+    interpreter: "ROCKY",
+    genre: ["Fantasy", "Drama"],
+    watchLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/1",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/1"
+  },
+  {
+    id: "11351",
+    title: "GUMIHO: TALE OF THE FOX'S CHILD S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GUMIHO.jpeg",
+    description: "The legendary gumiho or nine-tailed fox, Goo San Daek, leaves her husband after his betrayal renders her unable to shape shift. She takes her nine-year-old daughter, Yeon Yi, who has yet to gain the ability to use her gumiho powers, to a village in order to protect her.",
+    year: 2010,
+    interpreter: "ROCKY",
+    genre: ["Fantasy", "Drama"],
+    watchLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/2",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/2"
+  },
+  {
+    id: "11352",
+    title: "GUMIHO: TALE OF THE FOX'S CHILD S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GUMIHO.jpeg",
+    description: "The legendary gumiho or nine-tailed fox, Goo San Daek, leaves her husband after his betrayal renders her unable to shape shift. She takes her nine-year-old daughter, Yeon Yi, who has yet to gain the ability to use her gumiho powers, to a village in order to protect her.",
+    year: 2010,
+    interpreter: "ROCKY",
+    genre: ["Fantasy", "Drama"],
+    watchLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/3",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/3"
+  },
+  {
+    id: "11353",
+    title: "GUMIHO: TALE OF THE FOX'S CHILD S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GUMIHO.jpeg",
+    description: "The legendary gumiho or nine-tailed fox, Goo San Daek, leaves her husband after his betrayal renders her unable to shape shift. She takes her nine-year-old daughter, Yeon Yi, who has yet to gain the ability to use her gumiho powers, to a village in order to protect her.",
+    year: 2010,
+    interpreter: "ROCKY",
+    genre: ["Fantasy", "Drama"],
+    watchLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/4",
+    downloadLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/4"
+  },
+
   ];
