@@ -288,7 +288,10 @@ function isSeriesWork(movie) {
 }
 
 function isActionMovie(movie) {
-    return String(movie.type || '').toUpperCase().includes('ACTION') && !isCartoonMovie(movie);
+    // Multi-part titles ("PART 2", "EP3"...) are grouped works, not single
+    // action cards - they belong with the other grouped posters
+    return String(movie.type || '').toUpperCase().includes('ACTION') &&
+        !isCartoonMovie(movie) && !isMultiPart(movie.title || '');
 }
 
 // Render ONE poster tile per season for a list of episodes.
@@ -342,10 +345,10 @@ function renderSeasonTiles(container, episodes) {
 // Render series section: ONE tile per series; click to see all seasons/episodes
 function renderSeries() {
     const seriesContainer = document.getElementById('series-movies');
-    // Series section: multi-part works only — action/cartoon titles stay
-    // in their own sections even if their name contains "Part 2" etc.
+    // Series/grouped section: every multi-part work gets ONE poster per
+    // season/part-group, whatever its genre (cartoons have their own section)
     const seriesEpisodes = movies.filter(movie =>
-        isSeriesWork(movie) && !isActionMovie(movie) && !isCartoonMovie(movie));
+        isSeriesWork(movie) && !isCartoonMovie(movie));
 
     if (seriesEpisodes.length === 0) {
         seriesContainer.innerHTML = '<p class="no-movies">No series available.</p>';

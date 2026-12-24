@@ -12180,6 +12180,34 @@ const movies = [
     watchLink: "https://www.mediafire.com/file/p5vfg0sgb76z64y/Dangerous_Lies.mp4/file",
     downloadLink: "https://www.mediafire.com/file/p5vfg0sgb76z64y/Dangerous_Lies.mp4/file"
   },
+  {
+    id: "868",
+    title: "PROXIES PART 1",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PROXIES.jpeg",
+    description: "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Action", "Mystery"],
+    watchLink: "https://isatafilez.my/files/series/2026/america/rocky/movi/PROXIES_A.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/america/rocky/movi/PROXIES_A.mp4"
+  },
+  {
+    id: "869",
+    title: "PROXIES PART 2",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PROXIES.jpeg",
+    description: "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Action", "Mystery"],
+    watchLink: "https://isatafilez.my/files/series/2026/america/rocky/movi/PROXIES_B.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/america/rocky/movi/PROXIES_B.mp4"
+  },
 
 
   ];
