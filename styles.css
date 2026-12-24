@@ -1750,3 +1750,84 @@ body {
 @media (max-width: 600px) {
     .series-tile { flex-direction: column; text-align: center; }
 }
+
+/* ===== Episode list (series detail view) ===== */
+.episode-total {
+    margin-left: auto;
+    color: var(--muted-text);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.episode-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.episode-row {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    background-color: var(--surface-color);
+    border: 1px solid var(--surface-border);
+    border-radius: 10px;
+    padding: 0.7rem 1rem;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.episode-row:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.episode-num {
+    flex-shrink: 0;
+    min-width: 64px;
+    text-align: center;
+    background: rgba(229, 9, 20, 0.15);
+    color: var(--primary, #e50914);
+    border: 1px solid rgba(229, 9, 20, 0.4);
+    border-radius: 8px;
+    padding: 0.35rem 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.episode-title {
+    flex: 1;
+    min-width: 0;
+    color: var(--text-color);
+    font-size: 0.95rem;
+    font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.episode-actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.episode-actions .watch-btn,
+.episode-actions .download-btn {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.82rem;
+    border-radius: 7px;
+}
+
+@media (max-width: 600px) {
+    .episode-row {
+        flex-wrap: wrap;
+    }
+    .episode-title {
+        flex-basis: calc(100% - 80px);
+        white-space: normal;
+    }
+    .episode-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}

@@ -555,64 +555,71 @@ function createSeriesCard(seriesName, allEpisodes) {
     return card;
 }
 
-// Show all seasons and episodes when series card is clicked
+// Parse season/episode numbers out of titles like "NAME S05E12" or "NAME EP7"
+function parseEpisodeCode(title) {
+    const t = title || '';
+    let m = t.match(/S(\d+)\s*E(\d+)/i);
+    if (m) return { season: parseInt(m[1], 10), ep: parseInt(m[2], 10) };
+    m = t.match(/EP(?:ISODE)?\s*(\d+)/i);
+    if (m) return { season: 1, ep: parseInt(m[1], 10) };
+    return { season: 0, ep: 0 };
+}
+
+// Show all seasons and episodes when series card is clicked.
+// Renders a clean vertical list: "#n - TITLE" + Watch/Download buttons.
 function showSeriesAllEpisodes(seriesName, allEpisodes) {
     const seriesContainer = document.getElementById('series-movies');
-    
-    // Group episodes by season
-    const seasons = {};
-    allEpisodes.forEach(ep => {
-        let seasonNum = '1';
-        const match = ep.title.match(/S(\d+)E/);
-        if (match) seasonNum = match[1];
-        
-        if (!seasons[seasonNum]) {
-            seasons[seasonNum] = [];
-        }
-        seasons[seasonNum].push(ep);
-    });
-    
-    // Create header with back button
+    if (!seriesContainer) return;
+
+    // Sort episodes by season then episode number (unparsed keep original order at the end)
+    const sorted = allEpisodes.map((ep, i) => ({ ep, i, code: parseEpisodeCode(ep.title) }))
+        .sort((a, b) => {
+            if (a.code.season !== b.code.season) return a.code.season - b.code.season;
+            if (a.code.ep !== b.code.ep) return a.code.ep - b.code.ep;
+            return a.i - b.i;
+        });
+
+    // Header with back button + episode count
     const header = document.createElement('div');
     header.className = 'episodes-header';
     header.innerHTML = `
         <button class="back-to-series-btn" onclick="renderSeries()">
             <i class="fas fa-arrow-left"></i> Back to Series
         </button>
-        <h3>${seriesName} - All Seasons & Episodes</h3>
+        <h3>${seriesName}</h3>
+        <span class="episode-total">${sorted.length} episode${sorted.length > 1 ? 's' : ''}</span>
     `;
-    
-    // Clear container and add header
+
     seriesContainer.innerHTML = '';
     seriesContainer.appendChild(header);
-    
-    // Create seasons container
-    const seasonsContainer = document.createElement('div');
-    seasonsContainer.className = 'seasons-container';
-    
-    // Add each season with its episodes
-    Object.keys(seasons).sort((a, b) => parseInt(a) - parseInt(b)).forEach(seasonNum => {
-        const seasonDiv = document.createElement('div');
-        seasonDiv.className = 'season-section';
-        
-        const seasonHeader = document.createElement('h4');
-        seasonHeader.className = 'season-header';
-        seasonHeader.textContent = `Season ${seasonNum}`;
-        seasonDiv.appendChild(seasonHeader);
-        
-        const episodesGrid = document.createElement('div');
-        episodesGrid.className = 'episodes-grid';
-        
-        seasons[seasonNum].forEach(movie => {
-            const episodeCard = createMovieCard(movie);
-            episodesGrid.appendChild(episodeCard);
-        });
-        
-        seasonDiv.appendChild(episodesGrid);
-        seasonsContainer.appendChild(seasonDiv);
+
+    const list = document.createElement('div');
+    list.className = 'episode-list';
+
+    sorted.forEach(({ ep }, idx) => {
+        const row = document.createElement('div');
+        row.className = 'episode-row';
+
+        const num = ep.title.match(/S(\d+)\s*E(\d+)/i)
+            ? `S${ep.title.match(/S(\d+)/i)[1].padStart(2,'0')}E${ep.title.match(/E(\d+)/i)[1].padStart(2,'0')}`
+            : (idx + 1);
+
+        row.innerHTML = `
+            <span class="episode-num">#${num}</span>
+            <span class="episode-title">${ep.title}</span>
+            <span class="episode-actions">
+                <button class="watch-btn" onclick="window.open('${ep.watchLink}', '_blank')">
+                    <i class="fas fa-play"></i> Watch
+                </button>
+                <button class="download-btn" onclick="downloadMovie('${ep.downloadLink}')">
+                    <i class="fas fa-download"></i> Download
+                </button>
+            </span>
+        `;
+        list.appendChild(row);
     });
-    
-    seriesContainer.appendChild(seasonsContainer);
+
+    seriesContainer.appendChild(list);
 }
 
 // Create series card that shows all episodes when clicked
