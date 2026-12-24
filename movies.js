@@ -20744,4 +20744,19 @@ const movies = [
     downloadLink: "https://agasobanuyenow.com/movies/jai-hanuman-by-kappo/watch"
   },
 
+  {
+    id: "11444",
+    title: "ALLEN 2026",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/ALLEN.jpeg",
+    description: "Petey's childhood best friend, an alien named Allen, vanished without goodbye. Two decades later, Allen returns with a secret that could change the world, forcing Petey to finally grow up and help save it.",
+    year: 2026,
+    interpreter: "MUNGELI",
+    genre: ["Comedy", "Science Fiction"],
+    watchLink: "https://agasobanuyenow.com/movies/allen-by-mungeli/watch",
+    downloadLink: "https://agasobanuyenow.com/movies/allen-by-mungeli/watch"
+  },
+
   ];
