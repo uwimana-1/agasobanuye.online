@@ -13481,6 +13481,20 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/ngwu2ylwmi5j4se/BAD+DAY.mp4/file"
   },
   {
+    id: "1027",
+    title: "CHOCOLATE",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CHOCOLATE.jpeg",
+    description: "A 2008 Thai martial arts action drama. Zen, a young autistic woman with a gift for mimicking fight moves, takes on rival gangs to collect old debts and pay for her mother's cancer treatment.",
+    year: 2008,
+    interpreter: "SANKARA",
+    genre: ["Action", "Martial Arts", "Drama"],
+    watchLink: "https://vsembed.com/xlsmk",
+    downloadLink: "https://www.mediafire.com/file/kd2f6za3f9c2lz1/Chocolate_Hd_sankra.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
