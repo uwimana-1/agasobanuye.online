@@ -15090,5 +15090,33 @@ const movies = [
     watchLink: "https://hglink.to/h3pibmhwiy9f",
     downloadLink: "https://www.mediafire.com/file/gw72rjdwckkd014/The_Bough_Breaks_2020.mp4/file"
   },
+  {
+    id: "10519",
+    title: "FAST AND FURIOUS 8 PART 1",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FF8.jpeg",
+    description: "Dominic's idyllic life with Letty is interrupted when he is coerced by Cipher, a mysterious cyberterrorist, into betraying his team. The crew must now find Dom and Cipher before she unleashes chaos.",
+    year: 2017,
+    interpreter: "SANKARA",
+    genre: ["Action", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/olfdewydz7vs",
+    downloadLink: "https://www.mediafire.com/file/inoffqt8zdgs9op/The+Fate+Of+The+Furious+8+A+Hd.mp4/file"
+  },
+  {
+    id: "10520",
+    title: "FAST AND FURIOUS 8 PART 2",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FF8.jpeg",
+    description: "Dominic's idyllic life with Letty is interrupted when he is coerced by Cipher, a mysterious cyberterrorist, into betraying his team. The crew must now find Dom and Cipher before she unleashes chaos.",
+    year: 2017,
+    interpreter: "SANKARA",
+    genre: ["Action", "Crime", "Thriller"],
+    watchLink: "https://hgcloud.to/c8gpclalu012",
+    downloadLink: "https://www.mediafire.com/file/qzy35cwvc2qe6z3/The+Fate+Of+The+Furious+8+B+Hd.mp4/file"
+  },
 
   ];
