@@ -12166,6 +12166,20 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep4.mp4",
     downloadLink: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep4.mp4"
   },
+  {
+    id: "867",
+    title: "DANGEROUS LIES 2026",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/DANGEROUS.jpeg",
+    description: "A thriller mystery film.",
+    year: 2026,
+    interpreter: "ROCKY",
+    genre: ["Thriller", "Mystery"],
+    watchLink: "https://www.mediafire.com/file/p5vfg0sgb76z64y/Dangerous_Lies.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/p5vfg0sgb76z64y/Dangerous_Lies.mp4/file"
+  },
 
 
   ];
