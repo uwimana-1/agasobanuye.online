@@ -15499,5 +15499,19 @@ const movies = [
     watchLink: "https://hgcloud.to/wjyov7oz8yid",
     downloadLink: "https://www.mediafire.com/file/mhw95tu3g3x02bo/Jigsaw_2020.mp4/file"
   },
+  {
+    id: "10808",
+    title: "ANT MAN",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/ANTMAN.jpeg",
+    description: "Scott, a master thief, gains the ability to shrink in scale with the help of a futuristic suit. Now he must rise to the occasion of his superhero status and protect his secret from unsavoury elements.",
+    year: 2015,
+    interpreter: "SANKARA",
+    genre: ["Action", "Sci-Fi", "Adventure"],
+    watchLink: "https://hgcloud.to/4kdaapkm8b4j",
+    downloadLink: "https://www.mediafire.com/file/l7rd98em38s9xjz/Anti_Man_1_Hd_Mp4.mp4/file"
+  },
 
   ];
