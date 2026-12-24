@@ -15174,5 +15174,19 @@ const movies = [
     watchLink: "https://hgcloud.to/j35szpe4922y",
     downloadLink: "https://www.mediafire.com/file/501yy66m4pezfyd/Kung+Fu+Jungle+D+Hd.Mp4.mp4/file"
   },
+  {
+    id: "10525",
+    title: "HOW HIGH",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HOWHIGH.jpeg",
+    description: "Silas and Jamal smoke some magical weed that helps them get into Harvard College, but once the supply runs out they struggle to stay in the Ivy League institution.",
+    year: 2001,
+    interpreter: "SANKARA",
+    genre: ["Comedy", "Drama"],
+    watchLink: "https://hgcloud.to/r7nr9lvuego3",
+    downloadLink: "https://www.mediafire.com/file/ep7h2xmkvm81o01/How+High+1+Hd.mp4/file"
+  },
 
   ];
