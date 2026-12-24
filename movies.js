@@ -13273,6 +13273,34 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/iiezozmy6wagc5h/OUTPOST.mp4/file"
   },
   {
+    id: "1012",
+    title: "MOSUL PART 1",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MOSUL.jpeg",
+    description: "When ISIS took their homes, families and city, one group of men fought to take it all back. Based on true events, this is the story of the Nineveh SWAT team, a renegade police unit who waged a guerrilla operation against ISIS in a desperate struggle to save their home city of Mosul.",
+    year: 2019,
+    interpreter: "JUNIOR",
+    genre: ["Action", "War", "Drama"],
+    watchLink: "https://www.mediafire.com/file/pf3i5295rusn7qr/MOSUL_WAR_2021A.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/pf3i5295rusn7qr/MOSUL_WAR_2021A.mp4/file"
+  },
+  {
+    id: "1013",
+    title: "MOSUL PART 2",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MOSUL.jpeg",
+    description: "When ISIS took their homes, families and city, one group of men fought to take it all back. Based on true events, this is the story of the Nineveh SWAT team, a renegade police unit who waged a guerrilla operation against ISIS in a desperate struggle to save their home city of Mosul.",
+    year: 2019,
+    interpreter: "JUNIOR",
+    genre: ["Action", "War", "Drama"],
+    watchLink: "https://www.mediafire.com/file/q1mduwqffttj1f0/MOSUL_WAR_2021B.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/q1mduwqffttj1f0/MOSUL_WAR_2021B.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
