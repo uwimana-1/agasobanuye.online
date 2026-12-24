@@ -12047,12 +12047,12 @@ const movies = [
     isFeatured: true,
     isPopular: false,
     poster: "/images/J.jpeg",
-    description: "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+    description: "An ex-hitman comes out of retirement to track down the gangsters that took everything from him.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["ACTION"],
-    watchLink: "https://agasobanuye.seekplayer.me/#6ntap",
-    downloadLink: "https://agasobanuye.seekplayer.me/#6ntap&dl=1"
+    watchLink: "https://dhcplay.com/nt9sw02pc021",
+    downloadLink: "https://www.mediafire.com/file/51y302k2u3v0vki/John+wick+1.mp4/file"
   },
   {
     id: "3",
