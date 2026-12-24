@@ -15513,5 +15513,19 @@ const movies = [
     watchLink: "https://hgcloud.to/4kdaapkm8b4j",
     downloadLink: "https://www.mediafire.com/file/l7rd98em38s9xjz/Anti_Man_1_Hd_Mp4.mp4/file"
   },
+  {
+    id: "10809",
+    title: "CRUEL WAR",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CRUELWAR.jpeg",
+    description: "A security captain leads his team against a local drug lord to protect a scientist's super rubber seed, developed to help plants survive natural disasters.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://hglink.to/jj10186r8oup",
+    downloadLink: "https://www.mediafire.com/file/i73td307nfcbtkh/CRUEL+WAR.mp4/file"
+  },
 
   ];
