@@ -5632,7 +5632,7 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: true,
-    poster: "images/KUNGFU2.jpeg",
+    poster: "images/KUNGFU3.jpeg",
     description: "A 2026 Taiwanese Mandarin action-fantasy comedy. Two bullied high school outcasts get pulled into a centuries-old martial arts feud under an eccentric master.",
     year: 2026,
     interpreter: "PERFECT",
