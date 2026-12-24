@@ -13370,5 +13370,47 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series/2026/sikov/mi/NOCTURNE__Ep9.mp4",
     downloadLink: "https://isatafilez.my/files/series/2026/sikov/mi/NOCTURNE__Ep9.mp4"
   },
+  {
+    id: "990",
+    title: "GRISELDA EP1",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GRISELDA.jpeg",
+    description: "A fictional dramatization inspired by real events. It follows Griselda Blanco's journey from Medellin to becoming the Godmother of Miami's drug empire.",
+    year: 2024,
+    interpreter: "SIKOV",
+    genre: ["Series", "Drama", "Crime"],
+    watchLink: "https://isatafilez.my/files/series/2026/america/siko/new/Griselda_EP1.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/america/siko/new/Griselda_EP1.mp4"
+  },
+  {
+    id: "991",
+    title: "GRISELDA EP2",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GRISELDA.jpeg",
+    description: "A fictional dramatization inspired by real events. It follows Griselda Blanco's journey from Medellin to becoming the Godmother of Miami's drug empire.",
+    year: 2024,
+    interpreter: "SIKOV",
+    genre: ["Series", "Drama", "Crime"],
+    watchLink: "https://isatafilez.my/files/series/2026/america/siko/new/Griselda_EP2.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/america/siko/new/Griselda_EP2.mp4"
+  },
+  {
+    id: "992",
+    title: "GRISELDA EP3",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GRISELDA.jpeg",
+    description: "A fictional dramatization inspired by real events. It follows Griselda Blanco's journey from Medellin to becoming the Godmother of Miami's drug empire.",
+    year: 2024,
+    interpreter: "SIKOV",
+    genre: ["Series", "Drama", "Crime"],
+    watchLink: "https://isatafilez.my/files/series/2026/america/siko/new/Griselda_EP3.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/america/siko/new/Griselda_EP3.mp4"
+  },
 
   ];
