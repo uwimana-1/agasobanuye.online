@@ -13048,5 +13048,19 @@ const movies = [
     watchLink: "https://isatafilez.my/files/Serie%2FRocky%2FFAMILY_PLAN_B.mp4",
     downloadLink: "https://isatafilez.my/files/Serie%2FRocky%2FFAMILY_PLAN_B.mp4"
   },
+  {
+    id: "951",
+    title: "CARTER",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CARTER.jpeg",
+    description: "Carter awakens two months into a deadly pandemic originating from the DMZ that has devastated the United States and North Korea. With no memory of his past, he discovers a mysterious device in his head and a lethal bomb in his mouth. Guided by a voice in his ears, he is thrown into a dangerous operation while the CIA and a North Korean coup pursue him.",
+    year: 2022,
+    interpreter: "GITI",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fsanka%2Fnew%2FCarter.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fsanka%2Fnew%2FCarter.mp4"
+  },
 
   ];
