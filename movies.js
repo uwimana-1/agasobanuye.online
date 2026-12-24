@@ -12754,5 +12754,19 @@ const movies = [
     watchLink: "https://isatafilez.my/files/series/2026/america/gahe/movie/READY_OR_NOT_2_HERE_I_COME_B.mp4",
     downloadLink: "https://isatafilez.my/files/series/2026/america/gahe/movie/READY_OR_NOT_2_HERE_I_COME_B.mp4"
   },
+  {
+    id: "930",
+    title: "THE TEXAS CHAIN SAW MASSACRE",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TEXAS.jpeg",
+    description: "A group of friends traveling through rural Texas encounter a family of killers and must fight to survive.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Horror"],
+    watchLink: "https://isatafilez.my/files/SANKAR%2FTEXAS_CHAINSAW_MASSACR.MP4",
+    downloadLink: "https://isatafilez.my/files/SANKAR%2FTEXAS_CHAINSAW_MASSACR.MP4"
+  },
 
   ];
