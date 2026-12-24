@@ -13217,6 +13217,48 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/jn9jhhn4a338sbi/KATE+cinevaa.store.mp4/file"
   },
   {
+    id: "1002",
+    title: "PRISONER OF WAR PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/POW.jpeg",
+    description: "A war film.",
+    year: 2025,
+    interpreter: "HAKIM",
+    genre: ["War", "Drama"],
+    watchLink: "https://isatafilez.my/files/Newthi%2FPrisoner.Of.War.2025_A.mp4",
+    downloadLink: "https://isatafilez.my/files/Newthi%2FPrisoner.Of.War.2025_A.mp4"
+  },
+  {
+    id: "1003",
+    title: "PRISONER OF WAR PART 2",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/POW.jpeg",
+    description: "A war film.",
+    year: 2025,
+    interpreter: "HAKIM",
+    genre: ["War", "Drama"],
+    watchLink: "https://isatafilez.my/files/Newthi%2FPrisoner.Of.War.2025_B.mp4",
+    downloadLink: "https://isatafilez.my/files/Newthi%2FPrisoner.Of.War.2025_B.mp4"
+  },
+  {
+    id: "1004",
+    title: "PRISONER OF WAR PART 3",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/POW.jpeg",
+    description: "A war film.",
+    year: 2025,
+    interpreter: "HAKIM",
+    genre: ["War", "Drama"],
+    watchLink: "https://isatafilez.my/files/Newthi%2FPrisoner.Of.War.2025_C.mp4",
+    downloadLink: "https://isatafilez.my/files/Newthi%2FPrisoner.Of.War.2025_C.mp4"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
