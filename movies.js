@@ -22669,4 +22669,335 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/whsja7i6dztjov9/Smallville_S01_Ep18_Hd_Mp4.mp4/file"
   },
 
+
+  {
+    id: "11574",
+    title: "THE VAMPIRE DIARIES S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/g8tsb67m08hi",
+    downloadLink: "https://www.mediafire.com/file/zk1v497hy8rn2fl/Vampire+dieries+S1+Ep1.mp4/file"
+  },
+
+  {
+    id: "11575",
+    title: "THE VAMPIRE DIARIES S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/y3yjyg24gwj7",
+    downloadLink: "https://www.mediafire.com/file/7tst43wf21b9x3l/Vampire+dieries+S1+Ep2.mp4/file"
+  },
+
+  {
+    id: "11576",
+    title: "THE VAMPIRE DIARIES S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/3rpdfkkft1x6",
+    downloadLink: "https://www.mediafire.com/file/wax2gn3o9042xxc/Vampire+dierlies+S1+Ep3.mp4/file"
+  },
+
+  {
+    id: "11577",
+    title: "THE VAMPIRE DIARIES S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/6fw0u5h0ua2i",
+    downloadLink: "https://www.mediafire.com/file/vmvp68t6awihn5o/Vampire_dierlies_S1_Ep4.mp4/file"
+  },
+
+  {
+    id: "11578",
+    title: "THE VAMPIRE DIARIES S1EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/ckwrpifks1fg",
+    downloadLink: "https://www.mediafire.com/file/62pcqxljo7ei43s/Vampire_dierlies_S1_Ep5.mp4/file"
+  },
+
+  {
+    id: "11579",
+    title: "THE VAMPIRE DIARIES S1EP6",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/0v4qbh41lagi",
+    downloadLink: "https://www.mediafire.com/file/1ox30iu2elyi4ry/Vampire_dierlies_S1_Ep6.mp4/file"
+  },
+
+  {
+    id: "11580",
+    title: "THE VAMPIRE DIARIES S1EP7",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/02jqkxscsf5i",
+    downloadLink: "https://www.mediafire.com/file/1t9gg4pqggfplq0/Vampire_dierlies_S1_Ep7.mp4/file"
+  },
+
+  {
+    id: "11581",
+    title: "THE VAMPIRE DIARIES S1EP8",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/5xju8bi25gkn",
+    downloadLink: "https://www.mediafire.com/file/3jwr33uqxgaa2gp/Vampire_dierlies_S1_Ep8.mp4/file"
+  },
+
+  {
+    id: "11582",
+    title: "THE VAMPIRE DIARIES S1EP9",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/xa66m2bkxm0i",
+    downloadLink: "https://www.mediafire.com/file/hdqhtg5r3nyrdk7/Vampire_dierlies_S1_Ep9.mp4/file"
+  },
+
+  {
+    id: "11583",
+    title: "THE VAMPIRE DIARIES S1EP10",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/92tpv2t0fjiw",
+    downloadLink: "https://www.mediafire.com/file/bcjb3i3w59h08y5/Vampire_dierlies_S1_Ep10.mp4/file"
+  },
+
+  {
+    id: "11584",
+    title: "THE VAMPIRE DIARIES S1EP11",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/vb9esyrzeu9c",
+    downloadLink: "https://www.mediafire.com/file/e1t4o4ydptzmgyg/Vampire_dierlies_S1_Ep11.mp4/file"
+  },
+
+  {
+    id: "11585",
+    title: "THE VAMPIRE DIARIES S1EP12",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/yi6mn7ehzk5y",
+    downloadLink: "https://www.mediafire.com/file/bghts17mw5a2i46/Vampire_dierlies_S1_Ep12.mp4/file"
+  },
+
+  {
+    id: "11586",
+    title: "THE VAMPIRE DIARIES S1EP13",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/dhpbseqk6bhf",
+    downloadLink: "https://www.mediafire.com/file/s2lxesnilo1y0d4/Vampire_dierlies_S1_Ep13.mp4/file"
+  },
+
+  {
+    id: "11587",
+    title: "THE VAMPIRE DIARIES S1EP14",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/1tve01fw02ow",
+    downloadLink: "https://www.mediafire.com/file/vg05q32690f6tbl/Vampire_dierlies_S1_Ep14.mp4/file"
+  },
+
+  {
+    id: "11588",
+    title: "THE VAMPIRE DIARIES S1EP15",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/quw94z494cqn",
+    downloadLink: "https://www.mediafire.com/file/1y24b487m70wr0h/Vampire_dierlies_S1_Ep15.mp4/file"
+  },
+
+  {
+    id: "11589",
+    title: "THE VAMPIRE DIARIES S1EP16",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/x3021uyhumtv",
+    downloadLink: "https://www.mediafire.com/file/0pczq7rjdgs4fu4/Vampire_dierlies_S1_Ep16.mp4/file"
+  },
+
+  {
+    id: "11590",
+    title: "THE VAMPIRE DIARIES S1EP17",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/l6nmcvhh6uev",
+    downloadLink: "https://www.mediafire.com/file/p3q0iodc9yj5ht4/Vampire_dierlies_S1_Ep17.mp4/file"
+  },
+
+  {
+    id: "11591",
+    title: "THE VAMPIRE DIARIES S1EP18",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/fwqr1g9h14tf",
+    downloadLink: "https://www.mediafire.com/file/andiqgvuo6mqfor/Vampire_dierlies_S1_Ep18.mp4/file"
+  },
+
+  {
+    id: "11592",
+    title: "THE VAMPIRE DIARIES S1EP19",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/bvqco48iabod",
+    downloadLink: "https://www.mediafire.com/file/fsvfdl7n79xb8ay/Vampire+deirlies+S1+Ep19.mp4/file"
+  },
+
+  {
+    id: "11593",
+    title: "THE VAMPIRE DIARIES S1EP20",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/6ggjj57e75cj",
+    downloadLink: "https://www.mediafire.com/file/oir4s4euxhhhxoh/Vampire_deirlies_S1_Ep20.mp4/file"
+  },
+
+  {
+    id: "11594",
+    title: "THE VAMPIRE DIARIES S1EP21",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/po4u47z97fl7",
+    downloadLink: "https://www.mediafire.com/file/mtph91nhkc7ezx0/Vampire_Dierlies_S1_Ep21.mp4/file"
+  },
+
+  {
+    id: "11595",
+    title: "THE VAMPIRE DIARIES S1EP22",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TVD.jpeg",
+    description: "On her first day at high school, Elena meets Stefan and immediately feels a connection with him. However, what she does not know is that Stefan and his brother, Damon, are in fact vampires.",
+    year: 2009,
+    interpreter: "SANKARA",
+    genre: ["Drama", "Fantasy", "Horror"],
+    watchLink: "https://hgcloud.to/ikxmqz40hgvd",
+    downloadLink: "https://www.mediafire.com/file/53y00v2cqbgpzxi/Vampire_dieries_S1_Ep22.mp4/file"
+  },
+
   ];
