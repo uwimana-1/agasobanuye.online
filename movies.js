@@ -14180,5 +14180,19 @@ const movies = [
     watchLink: "https://vsembed.com/7k818",
     downloadLink: "https://www.mediafire.com/file/7nmmtic4nklvz2k/Hercules+Hd.mp4/file"
   },
+  {
+    id: "1033",
+    title: "THE SYSTEM",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SYSTEM.jpeg",
+    description: "After a drug bust, a former marine is recruited by authorities to go undercover in a notoriously dangerous prison. After discovering an underground fight ring, he must fight to stay alive and take down the corrupt system.",
+    year: 2025,
+    interpreter: "ROCKY",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://hglink.to/mdr5od1s5t1s",
+    downloadLink: "https://www.mediafire.com/file/dfrbt1bori6xaxa/THE_SYSTEM.mp4/file"
+  },
 
   ];
