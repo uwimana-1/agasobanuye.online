@@ -5396,7 +5396,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/OUTPOST.jpeg",
+    poster: "images/OUTPOST2.jpeg",
     description: "A Kinyarwanda war film.",
     year: 2025,
     interpreter: "GAHEZA",
