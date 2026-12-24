@@ -13453,6 +13453,34 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/qyfs6khoq33kl0t/RED_ONE_ROCKY.mp4/file"
   },
   {
+    id: "1025",
+    title: "BORN TO FIGHT",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BORNTOFIGHT.jpeg",
+    description: "A 2004 Thai martial arts action film. A cop teams up with national athletes to rescue a border village from a drug lord's militia.",
+    year: 2004,
+    interpreter: "YANGA",
+    genre: ["Action", "Martial Arts"],
+    watchLink: "https://hgcloud.to/dq2byif1j872",
+    downloadLink: "https://www.mediafire.com/file/u584bwxcn3xxdag/Born+to+fight+Hd.mp4/file"
+  },
+  {
+    id: "1026",
+    title: "BAD DAY",
+    type: "ACTION",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BADDAY.jpeg",
+    description: "A 2026 American action-comedy starring Cameron Diaz. A single mom tries to keep a promise to her daughter as everything spirals out of control on the worst day of her life.",
+    year: 2026,
+    interpreter: "SIKOV",
+    genre: ["Action", "Comedy"],
+    watchLink: "https://vsembed.com/4dqjo",
+    downloadLink: "https://www.mediafire.com/file/ngwu2ylwmi5j4se/BAD+DAY.mp4/file"
+  },
+  {
     id: "970",
     title: "CRIMINAL JUSTICE EP1",
     type: "Series",
