@@ -2220,3 +2220,89 @@ a.watch-btn, a.download-btn, a.trailer-btn {
     cursor: not-allowed;
     pointer-events: none;
 }
+
+/* Instant movie details panel */
+.quick-detail {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2500;
+    background: rgba(0, 0, 0, 0.85);
+    overflow-y: auto;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 2rem 1rem;
+}
+
+.quick-detail-box {
+    position: relative;
+    width: 100%;
+    max-width: 720px;
+    background: var(--surface-color);
+    border: 1px solid var(--surface-border);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.quick-detail-close {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    color: var(--muted-text);
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.quick-detail-top {
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+}
+
+.quick-detail-poster {
+    width: 140px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.quick-detail-title {
+    font-size: 1.4rem;
+    margin: 0 2rem 0.5rem 0;
+    color: var(--text-color);
+}
+
+.quick-detail-meta {
+    color: var(--muted-text);
+    margin-bottom: 0.5rem;
+}
+
+.quick-detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.quick-detail-actions .disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.quick-detail-desc {
+    color: var(--muted-text);
+    margin-top: 1rem;
+    line-height: 1.5;
+}
+
+.quick-detail-episodes {
+    margin-top: 1rem;
+}
+
+@media (max-width: 600px) {
+    .quick-detail { padding: 0.75rem; }
+    .quick-detail-poster { width: 100px; }
+    .quick-detail-title { font-size: 1.1rem; }
+}

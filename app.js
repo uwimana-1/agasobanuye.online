@@ -396,7 +396,7 @@ function doSearch() {
     results.forEach(movie => {
         const idx = movies.indexOf(movie);
         html += `
-            <div class="movie-card" onclick="window.location.href='movie.html?i=${idx}'" style="cursor:pointer">
+            <div class="movie-card" onclick="openMovieDetail(${idx})" style="cursor:pointer">
                 <div style="position: relative;">
                     <img src="${movie.poster}" alt="${movie.title}" class="movie-poster" loading="lazy" decoding="async">
                     <div class="play-button"><i class="fas fa-play"></i></div>
@@ -607,7 +607,7 @@ function clearSearch() {
 function createMovieCard(movie) {
     const idx = movies.indexOf(movie);
     return `
-        <div class="movie-card" onclick="window.location.href='movie.html?i=${idx}'">
+        <div class="movie-card" onclick="openMovieDetail(${idx})">
             <div class="movie-poster-wrap">
                 <img src="${movie.poster}" alt="${movie.title}" class="movie-poster" loading="lazy" decoding="async">
                 <div class="play-button">
@@ -902,7 +902,7 @@ function createMovieScrollCard(movie) {
     card.className = 'movie-card';
     card.style.cursor = 'pointer';
     const idx = movies.indexOf(movie);
-    card.onclick = () => { window.location.href = 'movie.html?i=' + idx; };
+    card.onclick = () => openMovieDetail(idx);
 
     card.innerHTML = `
         <div style="position: relative;">
@@ -1092,6 +1092,85 @@ function showNotification(message) {
     }, 3000);
 }
 
+// Other parts/episodes of the same series (same season when detectable)
+function seriesSiblings(movie) {
+    const isSeries = String(movie.type || '').toLowerCase() === 'series' || isMultiPart(movie.title);
+    if (!isSeries) return [];
+    const base = seriesBaseName(movie.title).toUpperCase();
+    const movieSeason = parseEpisodeCode(movie.title).season;
+    return movies.filter(m => {
+        const sameWork = (String(m.type || '').toLowerCase() === 'series' || isMultiPart(m.title)) &&
+            seriesBaseName(m.title).toUpperCase() === base;
+        if (movieSeason > 0) {
+            const s = parseEpisodeCode(m.title).season;
+            return sameWork && (s === movieSeason || s === 0);
+        }
+        return sameWork;
+    });
+}
+
+// Instant details panel: opens over the current page using the movie data
+// already in memory, so the Watch/Download buttons show immediately.
+function openMovieDetail(idx) {
+    const movie = movies[idx];
+    if (!movie) return;
+    recordView(idx);
+
+    let overlay = document.getElementById('quick-detail');
+    if (!overlay) {
+        overlay = document.createElement('div');
+        overlay.id = 'quick-detail';
+        overlay.className = 'quick-detail';
+        overlay.addEventListener('click', e => { if (e.target === overlay) closeMovieDetail(); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMovieDetail(); });
+        document.body.appendChild(overlay);
+    }
+
+    const esc = v => String(v == null ? '' : v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const wUrl = watchUrl(movie);
+    const meta = [movie.interpreter, movie.year].filter(Boolean).map(esc).join(' • ');
+    const genres = (Array.isArray(movie.genre) ? movie.genre : (movie.genre ? [movie.genre] : []))
+        .map(g => `<span class="genre-tag">${esc(g)}</span>`).join('');
+
+    overlay.innerHTML = `
+        <div class="quick-detail-box" role="dialog" aria-modal="true">
+            <button class="quick-detail-close" onclick="closeMovieDetail()" aria-label="Close">&times;</button>
+            <div class="quick-detail-top">
+                ${movie.poster ? `<img src="${esc(movie.poster)}" alt="" class="quick-detail-poster">` : ''}
+                <div class="quick-detail-info">
+                    <h2 class="quick-detail-title">${esc(movie.title)}</h2>
+                    ${meta ? `<div class="quick-detail-meta">${meta}</div>` : ''}
+                    ${genres ? `<div class="movie-genre">${genres}</div>` : ''}
+                    <div class="quick-detail-actions">
+                        ${wUrl ? `<a class="btn btn-primary" href="${esc(wUrl)}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch</a>`
+                               : `<span class="btn btn-primary disabled"><i class="fas fa-play"></i> Watch</span>`}
+                        ${movie.downloadLink ? `<a class="btn btn-secondary" href="${esc(movie.downloadLink)}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>`
+                               : `<span class="btn btn-secondary disabled"><i class="fas fa-download"></i> Download</span>`}
+                    </div>
+                </div>
+            </div>
+            ${movie.description ? `<p class="quick-detail-desc">${esc(movie.description)}</p>` : ''}
+            <div class="quick-detail-episodes"></div>
+        </div>
+    `;
+
+    const siblings = seriesSiblings(movie);
+    if (siblings.length > 1) {
+        overlay.querySelector('.quick-detail-episodes').appendChild(
+            buildEpisodeList(seriesBaseName(movie.title), siblings, 'closeMovieDetail()'));
+    }
+
+    overlay.style.display = 'flex';
+    overlay.scrollTop = 0;
+    document.body.style.overflow = 'hidden';
+}
+
+function closeMovieDetail() {
+    const overlay = document.getElementById('quick-detail');
+    if (overlay) overlay.style.display = 'none';
+    document.body.style.overflow = '';
+}
+
 // Display movie details on the detail page
 function displayMovieDetails(movie) {
     // Hide loading and show content
@@ -1145,20 +1224,8 @@ function displayMovieDetails(movie) {
     // with its own Watch/Download buttons
     const epContainer = document.getElementById('episode-list-container');
     if (epContainer) {
-        const isSeries = String(movie.type || '').toLowerCase() === 'series' || isMultiPart(movie.title);
-        const base = seriesBaseName(movie.title).toUpperCase();
-        const movieSeason = parseEpisodeCode(movie.title).season;
-        const siblings = movies.filter(m => {
-            const sameWork = (String(m.type || '').toLowerCase() === 'series' || isMultiPart(m.title)) &&
-                seriesBaseName(m.title).toUpperCase() === base;
-            // When the season is detectable, only list that season's episodes
-            if (movieSeason > 0) {
-                const s = parseEpisodeCode(m.title).season;
-                return sameWork && (s === movieSeason || s === 0);
-            }
-            return sameWork;
-        });
-        if (isSeries && siblings.length > 1) {
+        const siblings = seriesSiblings(movie);
+        if (siblings.length > 1) {
             epContainer.innerHTML = '';
             epContainer.appendChild(
                 buildEpisodeList(seriesBaseName(movie.title), siblings, 'history.back()', movie.poster));
@@ -1168,8 +1235,8 @@ function displayMovieDetails(movie) {
         }
     }
 
-    // Load popular movies in detail page
-    loadPopularMoviesInDetail();
+    // Popular list is heavy: render it after the buttons are on screen
+    setTimeout(loadPopularMoviesInDetail, 0);
 }
 
 // Load popular movies in detail page
@@ -1179,6 +1246,7 @@ function loadPopularMoviesInDetail() {
         .map((movie, idx) => ({ movie, idx }))
         .filter(({ movie }) => movie.isPopular)
         .sort((a, b) => getViewCount(b.idx) - getViewCount(a.idx))
+        .slice(0, 40)
         .map(({ movie }) => movie);
     
     if (popularMovies.length === 0) {
