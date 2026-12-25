@@ -1,10 +1,7 @@
 const movies = [
   {
     id: "5",
-<<<<<<< HEAD
-    title: "THE POLYGAMIST S1EP1",
-=======
-    title:" OUTER BANKS S5EP1",
+    title: "OUTER BANKS S5EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -12,13 +9,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/z2neincsteei",
-     downloadLink: "https://www.mediafire.com/file/t1n9iw6gy0qbudf/OUTERBANK+S05E01.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/t1n9iw6gy0qbudf/OUTERBANK+S05E01.mp4/file"
   },
   {
     id: "5",
-    title:" OUTER BANKS S5EP2",
+    title: "OUTER BANKS S5EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -26,13 +23,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/ev9emhffcmmi",
-     downloadLink: "https://www.mediafire.com/file/zu56gqrrp3t3nry/OUTER+BANKS+S05E02.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/zu56gqrrp3t3nry/OUTER+BANKS+S05E02.mp4/file"
   },
   {
     id: "5",
-    title:" OUTER BANKS S5EP3",
+    title: "OUTER BANKS S5EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -40,13 +37,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/4rkokmlbx3mq",
-     downloadLink: "https://www.mediafire.com/file/6zebat1sjougyo0/OUTER_BANKS_S05E03.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/6zebat1sjougyo0/OUTER_BANKS_S05E03.mp4/file"
   },
   {
     id: "5",
-    title:" OUTER BANKS S5EP4",
+    title: "OUTER BANKS S5EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -54,13 +51,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/sdxaiyrij14v",
-     downloadLink: "https://www.mediafire.com/file/a55p4fgjoknskfb/OUTER+BANKS+S05EP04.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/a55p4fgjoknskfb/OUTER+BANKS+S05EP04.mp4/file"
   },
   {
     id: "5",
-    title:" OUTER BANKS S5EP5",
+    title: "OUTER BANKS S5EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -68,13 +65,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/dgoyqwsnklck",
-     downloadLink: "https://www.mediafire.com/file/m6uq3bnwczt4oib/OUTER+BANK+S05E05.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/m6uq3bnwczt4oib/OUTER+BANK+S05E05.mp4/file"
   },
   {
     id: "5",
-    title:" OUTER BANKS S5EP6",
+    title: "OUTER BANKS S5EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -82,13 +79,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/ywfiwgcu0g17",
-     downloadLink: "https://www.mediafire.com/file/e4a6khjchv5t6md/OUTER_BANK_S05_6.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/e4a6khjchv5t6md/OUTER_BANK_S05_6.mp4/file"
   },
   {
     id: "5",
-    title:" OUTER BANKS S5EP7",
+    title: "OUTER BANKS S5EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -96,13 +93,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://filemoon.org/de/qw1zeDv43Xyn/file",
-     downloadLink: "https://www.mediafire.com/file/wentosjl2m1k91x/OUTERBANKS_S05E07.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/wentosjl2m1k91x/OUTERBANKS_S05E07.mp4/file"
   },
   {
     id: "11320",
-    title:" OUTER BANKS S5EP8",
+    title: "OUTER BANKS S5EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -110,13 +107,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/prff5kcq942m",
     downloadLink: "https://www.mediafire.com/file/7nwqm86n99zicj9/OUTERBANKS_S05E08.mp4/file"
   },
   {
     id: "11321",
-    title:" OUTER BANKS S5EP9",
+    title: "OUTER BANKS S5EP9",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -124,13 +121,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/dv9qxqwkatm5",
     downloadLink: "https://www.mediafire.com/file/ohko9obtzs277fm/OUTERBANKS_S05_EP_09.mp4/file"
   },
   {
     id: "11322",
-    title:" OUTER BANKS S5EP10",
+    title: "OUTER BANKS S5EP10",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -138,15 +135,13 @@ const movies = [
     description: "A teenager enlists his three best friends to hunt for a legendary treasure linked to his father's disappearance.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://filemoon.org/en/jar3Xn4gG2dD/file",
     downloadLink: "https://www.mediafire.com/file/4sclxzopifiiuoi/OUTERBANKS_S05_EP_10_final__.mp4/file"
   },
-
   {
-
     id: "5",
-    title:" THE OVAL S2EP1",
+    title: "THE OVAL S2EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -154,14 +149,13 @@ const movies = [
     description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/6ogqt7w5ow3a",
-     downloadLink: "https://www.mediafire.com/file/sf5pkzcc3vedr6o/THE+OVAL+S02+E01.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/sf5pkzcc3vedr6o/THE+OVAL+S02+E01.mp4/file"
   },
-   
   {
     id: "5",
-    title:" THE OVAL S2EP2",
+    title: "THE OVAL S2EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -169,13 +163,13 @@ const movies = [
     description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/jmexssbmin5i",
-     downloadLink: "https://www.mediafire.com/file/1poatkuyr6tiqgh/THE+OVAL+S02+E02.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/1poatkuyr6tiqgh/THE+OVAL+S02+E02.mp4/file"
   },
   {
     id: "5",
-    title:" THE OVAL S2EP3",
+    title: "THE OVAL S2EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -183,13 +177,13 @@ const movies = [
     description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/rq0yndqwwv2e",
-     downloadLink: "https://www.mediafire.com/file/o3unuzph9kb7kqi/THE+OVAL+S02+E03.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/o3unuzph9kb7kqi/THE+OVAL+S02+E03.mp4/file"
   },
   {
     id: "5",
-    title:" THE OVAL S2EP4",
+    title: "THE OVAL S2EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -197,13 +191,13 @@ const movies = [
     description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/l6dywwidcsmt",
-     downloadLink: "https://www.mediafire.com/file/6iuwiqo4ft7hozz/THE+OVAL+S02+E04.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/6iuwiqo4ft7hozz/THE+OVAL+S02+E04.mp4/file"
   },
   {
     id: "5",
-    title:" THE OVAL S2EP5",
+    title: "THE OVAL S2EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -211,13 +205,13 @@ const movies = [
     description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/serr8q9fjmud",
-     downloadLink: "https://www.mediafire.com/file/0fzkkt68jc6kevr/THE+OVAL+S02+E05.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/0fzkkt68jc6kevr/THE+OVAL+S02+E05.mp4/file"
   },
   {
     id: "5",
-    title:" THE OVAL S2EP6",
+    title: "THE OVAL S2EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -225,13 +219,13 @@ const movies = [
     description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/2xnuz442h7gf",
-     downloadLink: "https://www.mediafire.com/file/gyvi0vd17v2h7zm/THE+OVAL+S02+E06.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/gyvi0vd17v2h7zm/THE+OVAL+S02+E06.mp4/file"
   },
   {
     id: "5",
-    title:" THE OVAL S2EP7",
+    title: "THE OVAL S2EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -239,16 +233,13 @@ const movies = [
     description: "Written, directed and executive produced by Tyler Perry, 'The Oval' is a political drama series. It tells the story of U.S. President Hunter Franklin and first lady Victoria Franklin, a power-hungry interracial couple who present a perfect facade to the world while indulging in wildly scandalous behavior behind closed doors.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/pymmjltbblr9",
-     downloadLink: "https://www.mediafire.com/file/gjntzlpmem4jd90/THE+OVAL+S02+E07.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/gjntzlpmem4jd90/THE+OVAL+S02+E07.mp4/file"
   },
-
-  
-
- {
+  {
     id: "5",
-    title:" HARPER'S ISLAND S1EP1",
+    title: "HARPER'S ISLAND S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -256,13 +247,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/oo1gqo9lv2s3",
-     downloadLink: "https://www.mediafire.com/file/7bihkv62706kntp/Harper%252CS_Island_S01_Ep1_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/7bihkv62706kntp/Harper%252CS_Island_S01_Ep1_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP2",
+    title: "HARPER'S ISLAND S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -270,13 +261,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/fse4lz79cu7pkx0/Harper%252CS_Island_S01_Ep2_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/fse4lz79cu7pkx0/Harper%252CS_Island_S01_Ep2_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP3",
+    title: "HARPER'S ISLAND S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -284,13 +275,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/i2ortw4duno5hdw/Harper%252CS_Island_S01_Ep3_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/i2ortw4duno5hdw/Harper%252CS_Island_S01_Ep3_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP4",
+    title: "HARPER'S ISLAND S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -298,13 +289,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/e2fkz8iyizjte7n/Harper%252CS_Island_S01_Ep4_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/e2fkz8iyizjte7n/Harper%252CS_Island_S01_Ep4_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP5",
+    title: "HARPER'S ISLAND S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -312,13 +303,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/w0dkgmsu27w1hd8/Harper%252CS_Island_S01_Ep5_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/w0dkgmsu27w1hd8/Harper%252CS_Island_S01_Ep5_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP6",
+    title: "HARPER'S ISLAND S1EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -326,13 +317,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/zr40aasw7bn4pja/Harper%252CS_Island_S01_Ep6_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/zr40aasw7bn4pja/Harper%252CS_Island_S01_Ep6_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP7",
+    title: "HARPER'S ISLAND S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -340,13 +331,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/iip9copr2xdkq00/Harper%252CS_Island_S01_Ep7_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/iip9copr2xdkq00/Harper%252CS_Island_S01_Ep7_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP8",
+    title: "HARPER'S ISLAND S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -354,13 +345,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/bg4qa9hnhsbmano/Harper%252CS_Island_S01_Ep8_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/bg4qa9hnhsbmano/Harper%252CS_Island_S01_Ep8_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP9",
+    title: "HARPER'S ISLAND S1EP9",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -368,13 +359,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/dbk5xp3z251oet5/Harper%252CS_Island_S01_Ep9_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/dbk5xp3z251oet5/Harper%252CS_Island_S01_Ep9_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP10",
+    title: "HARPER'S ISLAND S1EP10",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -382,13 +373,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/yzgbsgfnp9wf8un/Harper%252CS_Island_S01_Ep10_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/yzgbsgfnp9wf8un/Harper%252CS_Island_S01_Ep10_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" HARPER'S ISLAND S1EP11",
+    title: "HARPER'S ISLAND S1EP11",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -396,20 +387,13 @@ const movies = [
     description: "In this show, Abby Mills returns to Harper's Island to a best friend's wedding where her mother and five others were murdered, but the week long celebration turns into a struggle for survival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/p29jttgcco8p1ye/Harper%252CS_Island_S01_Ep11_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/p29jttgcco8p1ye/Harper%252CS_Island_S01_Ep11_Hd_Mp4.mp4/file"
   },
-
-   
-
-   
-
- 
-
- {
+  {
     id: "5",
-    title:" AGENT KIM S1EP1",
+    title: "AGENT KIM S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -417,13 +401,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/yw9fa38tep2v",
-     downloadLink: "https://www.mediafire.com/file/idl206gsm8cx4bj/AGENT_KIM_EP_01__.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/idl206gsm8cx4bj/AGENT_KIM_EP_01__.mp4/file"
   },
- {
+  {
     id: "5",
-    title:" AGENT KIM S1EP2",
+    title: "AGENT KIM S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -431,13 +415,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/oojzggi5tfor",
-     downloadLink: "https://www.mediafire.com/file/ykc93q8p4okz9ax/AGENT_KIM_EP_02__+(1).mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ykc93q8p4okz9ax/AGENT_KIM_EP_02__+(1).mp4/file"
   },
   {
     id: "5",
-    title:" AGENT KIM S1EP3",
+    title: "AGENT KIM S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -445,13 +429,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/i9s66r2pklq5",
-     downloadLink: "https://www.mediafire.com/file/3826wf7yfonkbxx/AGENT_KIM_EP_03__.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/3826wf7yfonkbxx/AGENT_KIM_EP_03__.mp4/file"
   },
   {
     id: "5",
-    title:" AGENT KIM S1EP4",
+    title: "AGENT KIM S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -459,13 +443,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/tw5jc81kbspb",
-     downloadLink: "https://www.mediafire.com/file/xxnp6l8gducwjqm/AGENT_KIM_EP_4_FINAL.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/xxnp6l8gducwjqm/AGENT_KIM_EP_4_FINAL.mp4/file"
   },
   {
     id: "5",
-    title:" AGENT KIM S1EP5",
+    title: "AGENT KIM S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -473,13 +457,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/4fzl5gbmctp6",
-     downloadLink: "https://www.mediafire.com/file/2pjnlgosripcxbe/AGENT_KIM_EP_05.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/2pjnlgosripcxbe/AGENT_KIM_EP_05.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" AGENT KIM S1EP6",
+    title: "AGENT KIM S1EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -487,13 +471,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/y4q38q9ro3g7",
-     downloadLink: "https://www.mediafire.com/file/l964tk0mssnf9n6/AGENT_KIM_EP_6+rocky.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/l964tk0mssnf9n6/AGENT_KIM_EP_6+rocky.mp4/file"
   },
   {
     id: "5",
-    title:" AGENT KIM S1EP7",
+    title: "AGENT KIM S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -501,13 +485,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/flvcmpo415fx",
-     downloadLink: "https://www.mediafire.com/file/67whjovvwko440p/AGENT+KIM+EP7.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/67whjovvwko440p/AGENT+KIM+EP7.mp4/file"
   },
   {
     id: "5",
-    title:" AGENT KIM S1EP8",
+    title: "AGENT KIM S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -515,13 +499,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/06nqlh7k9iby",
-     downloadLink: "https://www.mediafire.com/file/t2fmux9sxyurvff/AGENT+KIM+E08.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/t2fmux9sxyurvff/AGENT+KIM+E08.mp4/file"
   },
- {
+  {
     id: "5",
-    title:" AGENT KIM S1EP9",
+    title: "AGENT KIM S1EP9",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -529,13 +513,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/v6j8g7p13ywr",
-     downloadLink: "https://www.mediafire.com/file/p2ygbt5rjwv9q3s/AGENT+KIM+EP9.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/p2ygbt5rjwv9q3s/AGENT+KIM+EP9.mp4/file"
   },
   {
     id: "5",
-    title:" AGENT KIM S1EP10",
+    title: "AGENT KIM S1EP10",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -543,13 +527,13 @@ const movies = [
     description: "A man living as an ordinary office worker while hiding a secret past embarks on a dangerous journey to find his missing daughter.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/qykvd7bmqgtz",
-     downloadLink: "https://www.mediafire.com/file/9zo3rbkdb6ubbgl/AGENT+KIM+E10.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/9zo3rbkdb6ubbgl/AGENT+KIM+E10.mp4/file"
   },
- {
+  {
     id: "5",
-    title:" BLADE MAN S1EP1",
+    title: "BLADE MAN S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -557,13 +541,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/l9c7h1pbxy98",
-     downloadLink: "https://www.mediafire.com/file/1rk282mss9r2e19/Blade_Man_Ep1_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/1rk282mss9r2e19/Blade_Man_Ep1_Hd.mp4/file"
   },
- {
+  {
     id: "5",
-    title:" BLADE MAN S1EP2",
+    title: "BLADE MAN S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -571,13 +555,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/8fy9ilke9nez",
-     downloadLink: "https://www.mediafire.com/file/4ts0xvd84ye5hvx/Blade+Man+Ep2+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/4ts0xvd84ye5hvx/Blade+Man+Ep2+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" BLADE MAN S1EP3",
+    title: "BLADE MAN S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -585,13 +569,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/rnvg2a5gbfu7",
-     downloadLink: "https://www.mediafire.com/file/njfcy3363z33qir/Blade+Man+Ep3+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/njfcy3363z33qir/Blade+Man+Ep3+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" BLADE MAN S1EP4",
+    title: "BLADE MAN S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -599,13 +583,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/5bqlwwbe0x09",
-     downloadLink: "https://www.mediafire.com/file/2lkrsqxofb04ylh/Blade+Man+Ep4+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/2lkrsqxofb04ylh/Blade+Man+Ep4+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" BLADE MAN S1EP5",
+    title: "BLADE MAN S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -613,13 +597,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/rsw6xc0r4t2d",
-     downloadLink: "https://www.mediafire.com/file/pawvhzn2inmutyl/Blade+Man+S1+Ep5.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/pawvhzn2inmutyl/Blade+Man+S1+Ep5.mp4/file"
   },
- {
+  {
     id: "5",
-    title:" BLADE MAN S1EP6",
+    title: "BLADE MAN S1EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -627,13 +611,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/bvvo6l2ar0fz",
-     downloadLink: "https://www.mediafire.com/file/i0sbfy273x68dg8/Blade+Man+Ep6+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/i0sbfy273x68dg8/Blade+Man+Ep6+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" BLADE MAN S1EP7",
+    title: "BLADE MAN S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -641,13 +625,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/m3k3upg82m5z",
-     downloadLink: "https://www.mediafire.com/file/lzecqogedxkw5dy/Blade+Man+Ep7+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/lzecqogedxkw5dy/Blade+Man+Ep7+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" BLADE MAN S1EP8",
+    title: "BLADE MAN S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -655,13 +639,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/qnsphxm1avu0",
-     downloadLink: "https://www.mediafire.com/file/kd6pb983qjvpdha/Blade+Man+Ep8+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/kd6pb983qjvpdha/Blade+Man+Ep8+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" BLADE MAN S1EP9",
+    title: "BLADE MAN S1EP9",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -669,13 +653,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/lwwc5duubnum",
-     downloadLink: "https://www.mediafire.com/file/v2wt3ze1cc4lob4/Blade+Man+Ep9+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/v2wt3ze1cc4lob4/Blade+Man+Ep9+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" BLADE MAN S1EP10",
+    title: "BLADE MAN S1EP10",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -683,13 +667,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/sit4fwnbxtko",
-     downloadLink: "https://www.mediafire.com/file/s7qn8jmfclihar9/Blade+Man+Ep10+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/s7qn8jmfclihar9/Blade+Man+Ep10+Hd.mp4/file"
   },
   {
     id: "11548",
-    title:" BLADE MAN S1EP11",
+    title: "BLADE MAN S1EP11",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -697,13 +681,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/rfuruqqwna1m",
-     downloadLink: "https://www.mediafire.com/file/ou7utjrycfe34xy/Bladesman_Ep_11_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ou7utjrycfe34xy/Bladesman_Ep_11_Hd_Mp4.mp4/file"
   },
   {
     id: "11549",
-    title:" BLADE MAN S1EP12",
+    title: "BLADE MAN S1EP12",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -711,13 +695,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/z6yh0nwcydro",
-     downloadLink: "https://www.mediafire.com/file/68ao21daoxmctl0/Bladesman_Ep12_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/68ao21daoxmctl0/Bladesman_Ep12_Hd_Mp4.mp4/file"
   },
   {
     id: "11550",
-    title:" BLADE MAN S1EP13",
+    title: "BLADE MAN S1EP13",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -725,13 +709,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/tpcdaqy34ts6",
-     downloadLink: "https://www.mediafire.com/file/nx8zhd1ga4hx1wh/Bladesman_Ep13_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/nx8zhd1ga4hx1wh/Bladesman_Ep13_Hd_Mp4.mp4/file"
   },
   {
     id: "11551",
-    title:" BLADE MAN S1EP14",
+    title: "BLADE MAN S1EP14",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -739,13 +723,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/cffmxif9bcir",
-     downloadLink: "https://www.mediafire.com/file/yz8f6y7koaqat3o/Bladesman_Ep14_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/yz8f6y7koaqat3o/Bladesman_Ep14_Hd_Mp4.mp4/file"
   },
   {
     id: "11552",
-    title:" BLADE MAN S1EP15",
+    title: "BLADE MAN S1EP15",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -753,13 +737,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/tlptyq0cxans",
-     downloadLink: "https://www.mediafire.com/file/niccol4jh80mag4/Bladesman_Ep15_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/niccol4jh80mag4/Bladesman_Ep15_Hd_Mp4.mp4/file"
   },
   {
     id: "11553",
-    title:" BLADE MAN S1EP16",
+    title: "BLADE MAN S1EP16",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -767,13 +751,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/gg6x5omycd5d",
-     downloadLink: "https://www.mediafire.com/file/sz6kxd8dl4nqjmw/Bladesman_Ep16_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/sz6kxd8dl4nqjmw/Bladesman_Ep16_Hd_Mp4.mp4/file"
   },
   {
     id: "11554",
-    title:" BLADE MAN S1EP17",
+    title: "BLADE MAN S1EP17",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -781,13 +765,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/ci1vl35efwmp",
-     downloadLink: "https://www.mediafire.com/file/madj9hdoofez29d/Bladesman_Ep17_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/madj9hdoofez29d/Bladesman_Ep17_Hd_Mp4.mp4/file"
   },
   {
     id: "11555",
-    title:" BLADE MAN S1EP18",
+    title: "BLADE MAN S1EP18",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -795,13 +779,13 @@ const movies = [
     description: "A billionaire develops the ability to manifest his anger in the form of knives which erupt from his body. He meets and falls in love with a girl who tries to understand him.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/rrg1ek8sewmc",
-     downloadLink: "https://www.mediafire.com/file/b9lmgrkz5aa2hsc/Bladesman_Ep18_Final_Hd_Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/b9lmgrkz5aa2hsc/Bladesman_Ep18_Final_Hd_Mp4.mp4/file"
   },
   {
     id: "5",
-    title:" I WILL FIND YOU S1EP1",
+    title: "I WILL FIND YOU S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -809,13 +793,13 @@ const movies = [
     description: "A father imprisoned for his son's murder receives evidence suggesting his child may be alive, compelling him to escape and uncover the truth.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/bj0jib4ntcc1",
-     downloadLink: "https://www.mediafire.com/file/onxzymdt7qxsuew/I_WILL_FIND_YOU_EP_1.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/onxzymdt7qxsuew/I_WILL_FIND_YOU_EP_1.mp4/file"
   },
   {
     id: "5",
-    title:" I WILL FIND YOU S1EP2",
+    title: "I WILL FIND YOU S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -823,13 +807,13 @@ const movies = [
     description: "A father imprisoned for his son's murder receives evidence suggesting his child may be alive, compelling him to escape and uncover the truth.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/zrmw885b6ya1",
-     downloadLink: "https://www.mediafire.com/file/d46k2wb3anm9m3x/I_WILL_FIND_YOU_EP_2.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/d46k2wb3anm9m3x/I_WILL_FIND_YOU_EP_2.mp4/file"
   },
- {
+  {
     id: "5",
-    title:" I WILL FIND YOU S1EP3",
+    title: "I WILL FIND YOU S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -837,13 +821,13 @@ const movies = [
     description: "A father imprisoned for his son's murder receives evidence suggesting his child may be alive, compelling him to escape and uncover the truth.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/xo1e053hyjyj",
-     downloadLink: "https://www.mediafire.com/file/9xgag4l3xjggcrl/I+WILL+FIND+YOU+E03.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/9xgag4l3xjggcrl/I+WILL+FIND+YOU+E03.mp4/file"
   },
   {
     id: "5",
-    title:" I WILL FIND YOU S1EP4",
+    title: "I WILL FIND YOU S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -851,13 +835,13 @@ const movies = [
     description: "A father imprisoned for his son's murder receives evidence suggesting his child may be alive, compelling him to escape and uncover the truth.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/y93hkwstvwyo",
-     downloadLink: "https://www.mediafire.com/file/4wc51amu4nav41t/I_WILL_FIND_YOU_EP_04.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/4wc51amu4nav41t/I_WILL_FIND_YOU_EP_04.mp4/file"
   },
   {
     id: "5",
-    title:" I WILL FIND YOU S1EP5",
+    title: "I WILL FIND YOU S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -865,13 +849,13 @@ const movies = [
     description: "A father imprisoned for his son's murder receives evidence suggesting his child may be alive, compelling him to escape and uncover the truth.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/dxjig9a659ve",
-     downloadLink: "https://www.mediafire.com/file/mk56mo57yyheip5/I_WILL_FIND_YOU_EP_05.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/mk56mo57yyheip5/I_WILL_FIND_YOU_EP_05.mp4/file"
   },
   {
     id: "5",
-    title:" I WILL FIND YOU S1EP6",
+    title: "I WILL FIND YOU S1EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -879,13 +863,13 @@ const movies = [
     description: "A father imprisoned for his son's murder receives evidence suggesting his child may be alive, compelling him to escape and uncover the truth.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/fxhco3gamsa5",
-     downloadLink: "https://www.mediafire.com/file/g911qzpkxm0m6av/I_WILL_FIND_YOU_EP_6.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/g911qzpkxm0m6av/I_WILL_FIND_YOU_EP_6.mp4/file"
   },
   {
     id: "5",
-    title:" I WILL FIND YOU S1EP7",
+    title: "I WILL FIND YOU S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -893,13 +877,13 @@ const movies = [
     description: "A father imprisoned for his son's murder receives evidence suggesting his child may be alive, compelling him to escape and uncover the truth.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/b8xdtfrz4q51",
-     downloadLink: "https://www.mediafire.com/file/4vvtr04p7j87tp6/I_WILL_FIND_YOU_EP_7.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/4vvtr04p7j87tp6/I_WILL_FIND_YOU_EP_7.mp4/file"
   },
   {
     id: "5",
-    title:" I WILL FIND YOU S1EP8",
+    title: "I WILL FIND YOU S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -907,14 +891,13 @@ const movies = [
     description: "A father imprisoned for his son's murder receives evidence suggesting his child may be alive, compelling him to escape and uncover the truth.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/jszckgimv3lo",
-     downloadLink: "https://www.mediafire.com/file/j0wuz4jew7fbh2i/I_WILL_FIND_YOU_EP_8_FINAL.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/j0wuz4jew7fbh2i/I_WILL_FIND_YOU_EP_8_FINAL.mp4/file"
   },
- {
+  {
     id: "5",
-    title:"THE POLYGAMIST S1EP1",
->>>>>>> 53f579b39bcb1ae89d6a73239ade56163d44e701
+    title: "THE POLYGAMIST S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1221,10 +1204,8 @@ const movies = [
     downloadLink: "https://www.mediafire.com/file/bbw7t1zdhspns1m/POLYGAMIST_Ep22.mp4/file"
   },
   {
-<<<<<<< HEAD
-=======
     id: "5",
-    title:"M.I.A S1EP1",
+    title: "M.I.A S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1232,13 +1213,13 @@ const movies = [
     description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/t861ncjuym18",
-     downloadLink: "https://www.mediafire.com/file/st5bscj1l3f1nlt/M.i.a_1_.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/st5bscj1l3f1nlt/M.i.a_1_.mp4/file"
   },
   {
     id: "5",
-    title:"M.I.A S1EP2",
+    title: "M.I.A S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1246,13 +1227,13 @@ const movies = [
     description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/7yr84p7zsozc",
-     downloadLink: "https://www.mediafire.com/file/eg5ka0q25450rpl/M.i.a_2.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/eg5ka0q25450rpl/M.i.a_2.mp4/file"
   },
   {
     id: "5",
-    title:"M.I.A S1EP3",
+    title: "M.I.A S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1260,13 +1241,13 @@ const movies = [
     description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/qxutmavyb0hm",
-     downloadLink: "https://www.mediafire.com/file/476d44zlxt0tnu6/M.i.a_3.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/476d44zlxt0tnu6/M.i.a_3.mp4/file"
   },
   {
     id: "5",
-    title:"M.I.A S1EP4",
+    title: "M.I.A S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1274,13 +1255,13 @@ const movies = [
     description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/mmbp2d3runz4",
-     downloadLink: "https://www.mediafire.com/file/lmkdu4mxnnupvot/M.i.a_4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/lmkdu4mxnnupvot/M.i.a_4.mp4/file"
   },
   {
     id: "5",
-    title:"M.I.A S1EP5",
+    title: "M.I.A S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1288,13 +1269,13 @@ const movies = [
     description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/dxxz82k0zqrm",
-     downloadLink: "https://www.mediafire.com/file/dlsuczaxsahzgvq/M.i.a_5.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/dlsuczaxsahzgvq/M.i.a_5.mp4/file"
   },
   {
     id: "5",
-    title:"M.I.A S1EP6",
+    title: "M.I.A S1EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1302,13 +1283,13 @@ const movies = [
     description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/ep170s5bwj5g",
-     downloadLink: "https://www.mediafire.com/file/432tvbu4jrobm7v/M.i.a_6.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/432tvbu4jrobm7v/M.i.a_6.mp4/file"
   },
   {
     id: "5",
-    title:"M.I.A S1EP7",
+    title: "M.I.A S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1316,13 +1297,13 @@ const movies = [
     description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/hqog6u05jvel",
-     downloadLink: "https://www.mediafire.com/file/vt3gsth0jb35axz/M.i.a_7.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/vt3gsth0jb35axz/M.i.a_7.mp4/file"
   },
   {
     id: "5",
-    title:"M.I.A S1EP8",
+    title: "M.I.A S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1330,13 +1311,13 @@ const movies = [
     description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/ye2egd67uttl",
-     downloadLink: "https://www.mediafire.com/file/x8r8nw90ayno55m/M.i.a_8.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/x8r8nw90ayno55m/M.i.a_8.mp4/file"
   },
   {
     id: "5",
-    title:"M.I.A S1EP9 FINAL",
+    title: "M.I.A S1EP9 FINAL",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1344,13 +1325,13 @@ const movies = [
     description: "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, subtropical kingdom. But when her family's drug-running business shatters in tragedy, she embarks on a dangerous journey through the city's neon-lit underbelly. With the help of her new friends Lovely and Stanley, Etta sets out to take down one of the city's most powerful cartels.",
     year: 2026,
     interpreter: "SIKOVU",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/xace41b8xqrh",
-     downloadLink: "https://www.mediafire.com/file/1ut9kc6jxq4hqk9/M.i.a_9_Final.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/1ut9kc6jxq4hqk9/M.i.a_9_Final.mp4/file"
   },
   {
     id: "5",
-    title:"BERLIN S2EP1 ",
+    title: "BERLIN S2EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1358,13 +1339,13 @@ const movies = [
     description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/nhseilafyghs",
-     downloadLink: "https://www.mediafire.com/file/fh5b6ju5ijr9oc5/BERLIN_S02E1.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/fh5b6ju5ijr9oc5/BERLIN_S02E1.mp4/file"
   },
   {
     id: "5",
-    title:"BERLIN S2EP2 ",
+    title: "BERLIN S2EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1372,13 +1353,13 @@ const movies = [
     description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/boixaav1b1b8",
-     downloadLink: "https://www.mediafire.com/file/714r38to3q18v5j/BERLIN_S02E2.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/714r38to3q18v5j/BERLIN_S02E2.mp4/file"
   },
   {
     id: "5",
-    title:"BERLIN S2EP2B ",
+    title: "BERLIN S2EP2B",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1386,13 +1367,13 @@ const movies = [
     description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/8ojpwzi4t78d",
-     downloadLink: "https://www.mediafire.com/file/ccp1efotrxouzfm/BERLIN_S02E2B.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ccp1efotrxouzfm/BERLIN_S02E2B.mp4/file"
   },
   {
     id: "5",
-    title:"BERLIN S2EP3 ",
+    title: "BERLIN S2EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1400,13 +1381,13 @@ const movies = [
     description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/vmhp92imog6r",
-     downloadLink: "https://www.mediafire.com/file/q1ld03jr8fo6awn/BERLIN_S02E03.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/q1ld03jr8fo6awn/BERLIN_S02E03.mp4/file"
   },
   {
     id: "5",
-    title:"BERLIN S2EP4 ",
+    title: "BERLIN S2EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1414,13 +1395,13 @@ const movies = [
     description: "The eccentric and out-of-touch Berlin brings together a gang of master thieves in Paris to plan one of his most ambitious robberies ever.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/sy9sq3fxobxm",
-     downloadLink: "https://www.mediafire.com/file/fbgvztb3cquyy6b/BERLIN_S02E04.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/fbgvztb3cquyy6b/BERLIN_S02E04.mp4/file"
   },
   {
     id: "5",
-    title:"Memorist S1EP1 ",
+    title: "Memorist S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1428,13 +1409,13 @@ const movies = [
     description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/c5394fg4y09c",
-     downloadLink: "https://www.mediafire.com/file/ulo3e8m0xe0kpob/Memorist_Ep_01_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ulo3e8m0xe0kpob/Memorist_Ep_01_Hd.mp4/file"
   },
   {
     id: "5",
-    title:"Memorist S1EP2 ",
+    title: "Memorist S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1442,13 +1423,13 @@ const movies = [
     description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/0fla05m2s7w0",
-     downloadLink: "https://www.mediafire.com/file/so53e7gkx1ii7ue/Memorist_Ep_02_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/so53e7gkx1ii7ue/Memorist_Ep_02_Hd.mp4/file"
   },
   {
     id: "5",
-    title:"Memorist S1EP3 ",
+    title: "Memorist S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1456,13 +1437,13 @@ const movies = [
     description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/eopr0bv3huth",
-     downloadLink: "https://www.mediafire.com/file/jeuz5qpk0xraz58/Memorist_Ep_03_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/jeuz5qpk0xraz58/Memorist_Ep_03_Hd.mp4/file"
   },
   {
     id: "5",
-    title:"Memorist S1EP4 ",
+    title: "Memorist S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1470,13 +1451,13 @@ const movies = [
     description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/cidldzly1x7u",
-     downloadLink: "https://www.mediafire.com/file/rjlfyayr5bl2gad/Memorist_Ep_04_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/rjlfyayr5bl2gad/Memorist_Ep_04_Hd.mp4/file"
   },
   {
     id: "5",
-    title:"Memorist S1EP5 ",
+    title: "Memorist S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1484,13 +1465,13 @@ const movies = [
     description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/4pspq7s70dfx",
-     downloadLink: "https://www.mediafire.com/file/ccv3eixvjbgxqqj/Memorist_Ep_05_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ccv3eixvjbgxqqj/Memorist_Ep_05_Hd.mp4/file"
   },
   {
     id: "5",
-    title:"Memorist S1EP6 final",
+    title: "Memorist S1EP6 final",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1498,13 +1479,13 @@ const movies = [
     description: "A high school student suddenly gains supernatural powers that allow him to read people's memories with just one touch. When he reveals his gift, he becomes a detective that solves crime.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/pmecd09ghjqi",
-     downloadLink: "https://www.mediafire.com/file/camo6e5dtpmnbdj/Memorist_Ep_06_Final_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/camo6e5dtpmnbdj/Memorist_Ep_06_Final_Hd.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP1",
+    title: "50 STATES OF FRIGHT S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1512,13 +1493,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/wa88fn01tcni",
-     downloadLink: "https://www.mediafire.com/file/ybmjgzucj8mbuim/50_STATES_OF_FRIGHT_HD_EP1.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ybmjgzucj8mbuim/50_STATES_OF_FRIGHT_HD_EP1.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP2",
+    title: "50 STATES OF FRIGHT S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1526,13 +1507,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/qmj6b07keuxe",
-     downloadLink: "https://www.mediafire.com/file/njg5eljid3k2kdk/50_STATES_OF_FRIGHT_HD_EP2.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/njg5eljid3k2kdk/50_STATES_OF_FRIGHT_HD_EP2.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP3",
+    title: "50 STATES OF FRIGHT S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1540,13 +1521,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/95alepupaziw",
-     downloadLink: "https://www.mediafire.com/file/jwei3ci8y2joorx/50_STATES_OF_FRIGHT_HD_EP3.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/jwei3ci8y2joorx/50_STATES_OF_FRIGHT_HD_EP3.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP4",
+    title: "50 STATES OF FRIGHT S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1554,13 +1535,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/vwev2mdunpl0",
-     downloadLink: "https://www.mediafire.com/file/gl5us1owf27fc4z/50_STATES_OF_FRIGHT_HD_EP4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/gl5us1owf27fc4z/50_STATES_OF_FRIGHT_HD_EP4.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP5",
+    title: "50 STATES OF FRIGHT S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1568,13 +1549,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/njrohv9qz0io",
-     downloadLink: "https://www.mediafire.com/file/9xc4nubgebd6i5f/50_STATES_OF_FRIGHT_HD_EP5.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/9xc4nubgebd6i5f/50_STATES_OF_FRIGHT_HD_EP5.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP6A",
+    title: "50 STATES OF FRIGHT S1EP6A",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1582,13 +1563,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/gcho4ilmqodv",
-     downloadLink: "https://www.mediafire.com/file/wj7t71ipqk8r5hj/50_STATES_OF_FRIGHT_HD_EP6_A.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/wj7t71ipqk8r5hj/50_STATES_OF_FRIGHT_HD_EP6_A.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP6B",
+    title: "50 STATES OF FRIGHT S1EP6B",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1596,13 +1577,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/17kqqu607k3r",
-     downloadLink: "https://www.mediafire.com/file/j92m1684yty8e11/50_STATES_OF_FRIGHT_HD_EP6_B.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/j92m1684yty8e11/50_STATES_OF_FRIGHT_HD_EP6_B.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP7",
+    title: "50 STATES OF FRIGHT S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1610,13 +1591,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/bmr1m063zafc",
-     downloadLink: "https://www.mediafire.com/file/vwhsgz0txf3rrpu/50_STATES_OF_FRIGHT_HD_EP7.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/vwhsgz0txf3rrpu/50_STATES_OF_FRIGHT_HD_EP7.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP8",
+    title: "50 STATES OF FRIGHT S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1624,13 +1605,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/dviiv545la68",
-     downloadLink: "https://www.mediafire.com/file/1l8iwxr9rhd6zvw/50_STATES_OF_FRIGHT_HD_EP8.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/1l8iwxr9rhd6zvw/50_STATES_OF_FRIGHT_HD_EP8.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP9",
+    title: "50 STATES OF FRIGHT S1EP9",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1638,13 +1619,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/xt5oshtf12vc",
-     downloadLink: "https://www.mediafire.com/file/q5og9864dj7cck9/50_STATES_OF_FRIGHT_HD_EP9.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/q5og9864dj7cck9/50_STATES_OF_FRIGHT_HD_EP9.mp4/file"
   },
   {
     id: "5",
-    title:"50 STATES OF FRIGHT S1EP10",
+    title: "50 STATES OF FRIGHT S1EP10",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1652,43 +1633,13 @@ const movies = [
     description: "A horror anthology featuring the scariest stories from every state in the country; executive producer Sam Raimi brings each terrifying tale to life.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/9gq0bgc7j6xi",
-     downloadLink: "https://www.mediafire.com/file/mpxl4kx9f2jk6ua/50_STATES_OF_FRIGHT_HD_EP10.mp4/file"
-  },
-
-  {
-    id: "5",
-    title:"BRIDAL MASK S1EP1",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "/images/MASK.jpeg",
-    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
-    year: 2026,
-    interpreter: "SANKARA",
-    genre: ["Series", ],
-    watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/bmxrry8bdig5c22/Bridal+Mask+Ep1.mp4/file"
-  },
-
-{
-    id: "5",
-    title:"BRIDAL MASK S1EP2",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "/images/MASK.jpeg",
-    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
-    year: 2026,
-    interpreter: "SANKARA",
-    genre: ["Series", ],
-    watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/5athb9x1z7l67w9/Bridal+Mask+Ep2.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/mpxl4kx9f2jk6ua/50_STATES_OF_FRIGHT_HD_EP10.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP3",
+    title: "BRIDAL MASK S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1696,13 +1647,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/zmihh1otkc7zlxf/Bridal+Mask+Ep3.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/bmxrry8bdig5c22/Bridal+Mask+Ep1.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP4",
+    title: "BRIDAL MASK S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1710,13 +1661,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/7ebw0n1rm5mj7g0/Bridal+Mask+Ep4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/5athb9x1z7l67w9/Bridal+Mask+Ep2.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP5",
+    title: "BRIDAL MASK S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1724,27 +1675,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/0f0h366l8ayvek8/Bridal+Mask+Ep5.mp4/file"
-  },
-{
-    id: "5",
-    title:"BRIDAL MASK S1EP6",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "/images/MASK.jpeg",
-    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
-    year: 2026,
-    interpreter: "SANKARA",
-    genre: ["Series", ],
-    watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/lhf1qjgg47wmayn/Bridal+Mask+Ep6.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/zmihh1otkc7zlxf/Bridal+Mask+Ep3.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP7",
+    title: "BRIDAL MASK S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1752,13 +1689,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/xvym4amp4p1g9dn/Bridal+Mask+Ep7.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/7ebw0n1rm5mj7g0/Bridal+Mask+Ep4.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP8",
+    title: "BRIDAL MASK S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1766,13 +1703,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/8hayfx5sflcnw3i/Bridal+Mask+Ep8.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/0f0h366l8ayvek8/Bridal+Mask+Ep5.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP9",
+    title: "BRIDAL MASK S1EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1780,13 +1717,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/jc59ppy6cx94xr0/Bridal+Mask+Ep9.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/lhf1qjgg47wmayn/Bridal+Mask+Ep6.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP10",
+    title: "BRIDAL MASK S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1794,13 +1731,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/3c0autoav2vx70d/Bridal+Mask+Ep10+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/xvym4amp4p1g9dn/Bridal+Mask+Ep7.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP11",
+    title: "BRIDAL MASK S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1808,13 +1745,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/cs65q5vd525rcp2/Bridal_Mask_11.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/8hayfx5sflcnw3i/Bridal+Mask+Ep8.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP12",
+    title: "BRIDAL MASK S1EP9",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1822,13 +1759,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/lqyjls353ta0pnq/Bridal_Mask_Ep12.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/jc59ppy6cx94xr0/Bridal+Mask+Ep9.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP13",
+    title: "BRIDAL MASK S1EP10",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1836,13 +1773,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/3st4bzjw73mo8ut/Bridal_Mask_13.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/3c0autoav2vx70d/Bridal+Mask+Ep10+Hd.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP14",
+    title: "BRIDAL MASK S1EP11",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1850,13 +1787,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/1zcvggrlaft2tk0/Bridal_Mask_Ep14.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/cs65q5vd525rcp2/Bridal_Mask_11.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP15",
+    title: "BRIDAL MASK S1EP12",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1864,13 +1801,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/31ufkq9a23nswo5/Bridal_Mask_Ep15.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/lqyjls353ta0pnq/Bridal_Mask_Ep12.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP16",
+    title: "BRIDAL MASK S1EP13",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1878,13 +1815,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/h2jdiabr4s1mlyr/Bridal_Mask_16.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/3st4bzjw73mo8ut/Bridal_Mask_13.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP17",
+    title: "BRIDAL MASK S1EP14",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1892,13 +1829,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/35aq22k1lfsv349/Bridal_Mask_17.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/1zcvggrlaft2tk0/Bridal_Mask_Ep14.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP18",
+    title: "BRIDAL MASK S1EP15",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1906,13 +1843,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/c80ve02q2cpbq65/Bridal_Mask_Ep18.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/31ufkq9a23nswo5/Bridal_Mask_Ep15.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP19",
+    title: "BRIDAL MASK S1EP16",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1920,13 +1857,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/o5at10z6xuijgi2/Bridal_Mask_19.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/h2jdiabr4s1mlyr/Bridal_Mask_16.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP20",
+    title: "BRIDAL MASK S1EP17",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1934,13 +1871,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/ecicl91mxyg240t/Bridal_Mask_20.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/35aq22k1lfsv349/Bridal_Mask_17.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP21",
+    title: "BRIDAL MASK S1EP18",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1948,13 +1885,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/lt00ep1nwbiswdb/Bridal_Mask_21.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/c80ve02q2cpbq65/Bridal_Mask_Ep18.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP22",
+    title: "BRIDAL MASK S1EP19",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1962,13 +1899,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/86h1xktrqjr45nv/Bridal_Mask_22.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/o5at10z6xuijgi2/Bridal_Mask_19.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP23",
+    title: "BRIDAL MASK S1EP20",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1976,13 +1913,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/kmvdqzh52xhn76f/Bridal_Mask_23.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ecicl91mxyg240t/Bridal_Mask_20.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP24",
+    title: "BRIDAL MASK S1EP21",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -1990,13 +1927,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/sktij06ky68qpfp/Bridal_Mask_24.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/lt00ep1nwbiswdb/Bridal_Mask_21.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP25",
+    title: "BRIDAL MASK S1EP22",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2004,27 +1941,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/6hjfuaoro91irsx/Bridal_Mask_25.mp4/file"
-  },
-{
-    id: "5",
-    title:"BRIDAL MASK S1EP26",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "/images/MASK.jpeg",
-    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
-    year: 2026,
-    interpreter: "SANKARA",
-    genre: ["Series", ],
-    watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/d7g7pykytoa4ry8/Bridal_Mask_26.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/86h1xktrqjr45nv/Bridal_Mask_22.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP27",
+    title: "BRIDAL MASK S1EP23",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2032,13 +1955,13 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/e64i5edmnxfxjc4/Bridal_Mask_27.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/kmvdqzh52xhn76f/Bridal_Mask_23.mp4/file"
   },
   {
     id: "5",
-    title:"BRIDAL MASK S1EP28 FINAL",
+    title: "BRIDAL MASK S1EP24",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2046,13 +1969,139 @@ const movies = [
     description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
     year: 2026,
     interpreter: "SANKARA",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "",
-     downloadLink: "https://www.mediafire.com/file/z21qvh4phw7r7hl/Bridal_Mask_Final.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/sktij06ky68qpfp/Bridal_Mask_24.mp4/file"
   },
   {
     id: "5",
-    title:"PRISONER S1EP1",
+    title: "BRIDAL MASK S1EP25",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "/images/MASK.jpeg",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Series"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/6hjfuaoro91irsx/Bridal_Mask_25.mp4/file"
+  },
+  {
+    id: "5",
+    title: "BRIDAL MASK S1EP26",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "/images/MASK.jpeg",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Series"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/d7g7pykytoa4ry8/Bridal_Mask_26.mp4/file"
+  },
+  {
+    id: "5",
+    title: "BRIDAL MASK S1EP27",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "/images/MASK.jpeg",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Series"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/e64i5edmnxfxjc4/Bridal_Mask_27.mp4/file"
+  },
+  {
+    id: "5",
+    title: "BRIDAL MASK S1EP28 FINAL",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "/images/MASK.jpeg",
+    description: "In 1930 Korea, a Korean police detective is recruited by the Japanese to help them quash Korean rebels. A man donning a traditional Korean bridal mask becomes the detective's main adversary.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Series"],
+    watchLink: "",
+    downloadLink: "https://www.mediafire.com/file/z21qvh4phw7r7hl/Bridal_Mask_Final.mp4/file"
+  },
+  {
+    id: "10801",
+    title: "PRISONER S1EP1",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PRISONER.jpeg",
+    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://hgcloud.to/99do0k0mu3np",
+    downloadLink: "https://www.mediafire.com/file/rx7531rhcuvza9q/THE_PRISOBER_EP1.mp4/file"
+  },
+  {
+    id: "10802",
+    title: "PRISONER S1EP2",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PRISONER.jpeg",
+    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://hgcloud.to/f4vs8jxn0c0y",
+    downloadLink: "https://www.mediafire.com/file/3qy2wljk8j3xwm5/Watch_Prisoner_Ep2_%25282026%2529.mp4/file"
+  },
+  {
+    id: "10803",
+    title: "PRISONER S1EP3",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PRISONER.jpeg",
+    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://hgcloud.to/rg6fbwhbv7zz",
+    downloadLink: "https://www.mediafire.com/file/sw6d8g34zt7zp5t/Watch_Prisoner_Ep3_%25282026%2529.mp4/file"
+  },
+  {
+    id: "10804",
+    title: "PRISONER S1EP4",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PRISONER.jpeg",
+    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://hgcloud.to/mswwybnh6x3q",
+    downloadLink: "https://www.mediafire.com/file/jyqyfvynpeusl1h/Watch_Prisoner_Ep4_%25282026%2529.mp4/file"
+  },
+  {
+    id: "10805",
+    title: "PRISONER S1EP5",
+    type: "SERIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PRISONER.jpeg",
+    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://hgcloud.to/urm03ly8z0wn",
+    downloadLink: "https://www.mediafire.com/file/iibkadkhz0b3flk/Watch_Prisoner_Ep5_%25282026%2529.mp4/file"
+  },
+  {
+    id: "5",
+    title: "PRISONER S1EP6 FINAL",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2060,85 +2109,13 @@ const movies = [
     description: "Follows a young prison officer transporting a high-value prisoner to testify against his crime syndicate, with their relationship evolving throughout the dangerous journey.",
     year: 2026,
     interpreter: "SIKOV",
-    genre: ["Series", ],
-    watchLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/1",
-     downloadLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/1"
-  },
-  {
-    id: "5",
-    title:"PRISONER S1EP2",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PR.jpeg",
-    description: "Follows a young prison officer transporting a high-value prisoner to testify against his crime syndicate, with their relationship evolving throughout the dangerous journey.",
-    year: 2026,
-    interpreter: "SIKOV",
-    genre: ["Series", ],
-    watchLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/2",
-     downloadLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/2"
-  },
-  {
-    id: "5",
-    title:"PRISONER S1EP3",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PR.jpeg",
-    description: "Follows a young prison officer transporting a high-value prisoner to testify against his crime syndicate, with their relationship evolving throughout the dangerous journey.",
-    year: 2026,
-    interpreter: "SIKOV",
-    genre: ["Series", ],
-    watchLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/3",
-     downloadLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/3"
-  },
-  {
-    id: "5",
-    title:"PRISONER S1EP4",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PR.jpeg",
-    description: "Follows a young prison officer transporting a high-value prisoner to testify against his crime syndicate, with their relationship evolving throughout the dangerous journey.",
-    year: 2026,
-    interpreter: "SIKOV",
-    genre: ["Series", ],
-    watchLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/4",
-     downloadLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/4"
-  },
-  {
-    id: "5",
-    title:"PRISONER S1EP5",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PR.jpeg",
-    description: "Follows a young prison officer transporting a high-value prisoner to testify against his crime syndicate, with their relationship evolving throughout the dangerous journey.",
-    year: 2026,
-    interpreter: "SIKOV",
-    genre: ["Series", ],
-    watchLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/5",
-     downloadLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/5"
-  },
-  {
-    id: "5",
-    title:"PRISONER S1EP6 FINAL",
-    type: "Series",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PR.jpeg",
-    description: "Follows a young prison officer transporting a high-value prisoner to testify against his crime syndicate, with their relationship evolving throughout the dangerous journey.",
-    year: 2026,
-    interpreter: "SIKOV",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/6",
-     downloadLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/6"
+    downloadLink: "https://agasobanuyenow.com/watch/tv/prisoner-by-sikov/1/6"
   },
-
- 
-   {
+  {
     id: "5",
-    title:"ALL AMERICAN S1EP1 ",
+    title: "ALL AMERICAN S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2146,13 +2123,13 @@ const movies = [
     description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/dfnsim6bxggn",
-     downloadLink: "https://www.mediafire.com/file/poxnbv6h5izfjco/All+American+S01+E01+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/poxnbv6h5izfjco/All+American+S01+E01+Hd.mp4/file"
   },
   {
     id: "5",
-    title:"ALL AMERICAN S1EP2 ",
+    title: "ALL AMERICAN S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2160,13 +2137,13 @@ const movies = [
     description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/xm75b4lla3xy",
-     downloadLink: "https://www.mediafire.com/file/7xogfh62xcttddv/All_American_S01_E02_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/7xogfh62xcttddv/All_American_S01_E02_Hd.mp4/file"
   },
   {
     id: "5",
-    title:"ALL AMERICAN S1EP3 ",
+    title: "ALL AMERICAN S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2174,13 +2151,13 @@ const movies = [
     description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/0wynoasn73wb",
-     downloadLink: "https://www.mediafire.com/file/o02zgh3csn3elp5/All_American_S01_E03_Hd.Mp4.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/o02zgh3csn3elp5/All_American_S01_E03_Hd.Mp4.mp4/file"
   },
   {
     id: "5",
-    title:"ALL AMERICAN S1EP4 ",
+    title: "ALL AMERICAN S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2188,13 +2165,13 @@ const movies = [
     description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/njdazxc1ao0s",
-     downloadLink: "https://www.mediafire.com/file/8nb8ugu3d7w66wm/All+American+S01+E04+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/8nb8ugu3d7w66wm/All+American+S01+E04+Hd.mp4/file"
   },
   {
     id: "5",
-    title:"ALL AMERICAN S1EP5 ",
+    title: "ALL AMERICAN S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2202,13 +2179,13 @@ const movies = [
     description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/rdtyjy7xpvog",
-     downloadLink: "https://www.mediafire.com/file/jnawvqe1e02rb68/All+American+S01+E05+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/jnawvqe1e02rb68/All+American+S01+E05+Hd.mp4/file"
   },
   {
     id: "5",
-    title:"ALL AMERICAN S1EP6 ",
+    title: "ALL AMERICAN S1EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2216,13 +2193,13 @@ const movies = [
     description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/sda6l0elfcdc",
-     downloadLink: "https://www.mediafire.com/file/p7cdq97pu6fu6w5/All+American+S01+E06+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/p7cdq97pu6fu6w5/All+American+S01+E06+Hd.mp4/file"
   },
   {
     id: "5",
-    title:"ALL AMERICAN S1EP7 ",
+    title: "ALL AMERICAN S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2230,13 +2207,13 @@ const movies = [
     description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/ptvazzpaqodc",
-     downloadLink: "https://www.mediafire.com/file/dlv63qzocjg505l/All+American+S01+E07+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/dlv63qzocjg505l/All+American+S01+E07+Hd.mp4/file"
   },
   {
     id: "5",
-    title:"ALL AMERICAN S1EP8 ",
+    title: "ALL AMERICAN S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2244,29 +2221,13 @@ const movies = [
     description: "Spencer James is a rising football player who makes the shift to an affluent Beverly Hills school on his coach's advice. He struggles to find his footing as the new team is threatened by his arrival.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/cb3kodjrbcit",
-     downloadLink: "https://www.mediafire.com/file/wb1cllblgdck63y/All_American_S01_E08_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/wb1cllblgdck63y/All_American_S01_E08_Hd.mp4/file"
   },
-
-  
-
-  
-
-  
-
- 
-
-   
-
-  
-
-  
-
-  
   {
     id: "5",
-    title:" STRONG WOMAN S1EP1" ,
+    title: "STRONG WOMAN S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2274,13 +2235,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/lr274jcalc0b",
-     downloadLink: "https://www.mediafire.com/file/i1qbbettp87rh87/Strong+Women+Ep1+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/i1qbbettp87rh87/Strong+Women+Ep1+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP2" ,
+    title: "STRONG WOMAN S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2288,13 +2249,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/658kgmw9f70s",
-     downloadLink: "https://www.mediafire.com/file/mazydo3m5qpruze/STRONG_WOMAN_E02.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/mazydo3m5qpruze/STRONG_WOMAN_E02.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP3" ,
+    title: "STRONG WOMAN S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2302,13 +2263,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/hxm5pu0oc2bz",
-     downloadLink: "https://www.mediafire.com/file/rq4qfuyjh5g9ufm/Strong_Woman_Ep3_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/rq4qfuyjh5g9ufm/Strong_Woman_Ep3_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP4" ,
+    title: "STRONG WOMAN S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2316,13 +2277,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/ee3ejybnmv0i",
-     downloadLink: "https://www.mediafire.com/file/o4ltld05nvyt149/Strong_Woman_Ep4_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/o4ltld05nvyt149/Strong_Woman_Ep4_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP5" ,
+    title: "STRONG WOMAN S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2330,13 +2291,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/2i8g5ani1py0",
-     downloadLink: "https://www.mediafire.com/file/834052o51uky1uc/Strong_Woman_Ep5_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/834052o51uky1uc/Strong_Woman_Ep5_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP6" ,
+    title: "STRONG WOMAN S1EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2344,13 +2305,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/9by0itwss76h",
-     downloadLink: "https://www.mediafire.com/file/o5ceqkp2s809893/STRONG+WOMAN+E06.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/o5ceqkp2s809893/STRONG+WOMAN+E06.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP7" ,
+    title: "STRONG WOMAN S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2358,13 +2319,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/w9ahb6ul44n7",
-     downloadLink: "https://www.mediafire.com/file/e2hpixhjd1993vs/Strong_Woman_Ep7_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/e2hpixhjd1993vs/Strong_Woman_Ep7_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP8" ,
+    title: "STRONG WOMAN S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2372,13 +2333,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/i51ibv7dkpi7",
-     downloadLink: "https://www.mediafire.com/file/xlej6t1lbh63mxc/Strong_Woman_Ep8_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/xlej6t1lbh63mxc/Strong_Woman_Ep8_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP9" ,
+    title: "STRONG WOMAN S1EP9",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2386,13 +2347,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/dnf69y1n024u",
-     downloadLink: "https://www.mediafire.com/file/k07uxb991j4xqi0/Strong_Woman_Ep9_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/k07uxb991j4xqi0/Strong_Woman_Ep9_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP10" ,
+    title: "STRONG WOMAN S1EP10",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2400,13 +2361,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/jd0d7fz55peo",
-     downloadLink: "https://www.mediafire.com/file/ke1qc5aytot0jjm/Strong_Woman_Ep10_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ke1qc5aytot0jjm/Strong_Woman_Ep10_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP11" ,
+    title: "STRONG WOMAN S1EP11",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2414,13 +2375,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/hhe91hhv5q11",
-     downloadLink: "https://www.mediafire.com/file/iamldde63mx5ren/Strong_Woman_Ep11_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/iamldde63mx5ren/Strong_Woman_Ep11_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP12" ,
+    title: "STRONG WOMAN S1EP12",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2428,13 +2389,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/yljdg2r88vq9",
-     downloadLink: "https://www.mediafire.com/file/b5j1s13o3z5t5c6/Strong_Woman_Ep12_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/b5j1s13o3z5t5c6/Strong_Woman_Ep12_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP13" ,
+    title: "STRONG WOMAN S1EP13",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2442,13 +2403,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/up0pjzp9rlyc",
-     downloadLink: "https://www.mediafire.com/file/jfyoei78gi4am3o/Strong_Woman_Ep13.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/jfyoei78gi4am3o/Strong_Woman_Ep13.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP14" ,
+    title: "STRONG WOMAN S1EP14",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2456,13 +2417,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/18lnp1k4s27f",
-     downloadLink: "https://www.mediafire.com/file/v5cg97b547ae35m/Strong_Woman_Ep14_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/v5cg97b547ae35m/Strong_Woman_Ep14_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP15" ,
+    title: "STRONG WOMAN S1EP15",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2470,13 +2431,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/ub6n04wnerz4",
-     downloadLink: "https://www.mediafire.com/file/cpz52ms310xcw4r/Strong_Woman_Ep15_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/cpz52ms310xcw4r/Strong_Woman_Ep15_Hd.mp4/file"
   },
   {
     id: "5",
-    title:" STRONG WOMAN S1EP16 final" ,
+    title: "STRONG WOMAN S1EP16 final",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2484,13 +2445,13 @@ const movies = [
     description: "Bong-soon gets hired as a bodyguard to Min-hyuk, a video game company's CEO. When she finds herself falling in love with her employer, she gets torn between him and her childhood crush, Guk-doo.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/z7w29a63d21s",
-     downloadLink: "https://www.mediafire.com/file/n85swnj1m4vjcn6/Strong__Woman_Ep16_Final_Hd%25281%2529.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/n85swnj1m4vjcn6/Strong__Woman_Ep16_Final_Hd%25281%2529.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP1" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP1",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2498,13 +2459,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/a0qb4ety3yea",
-     downloadLink: "https://www.mediafire.com/file/ukj328musq5brsx/Queen_For_Seven_Days_Ep1_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ukj328musq5brsx/Queen_For_Seven_Days_Ep1_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP2" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP2",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2512,13 +2473,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/yzetfyd6tt49",
-     downloadLink: "https://www.mediafire.com/file/h9ym0vkgcducscr/Queen_For_Seven_Days_Ep2_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/h9ym0vkgcducscr/Queen_For_Seven_Days_Ep2_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP3" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP3",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2526,13 +2487,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/goxxjjtwnv4a",
-     downloadLink: "https://www.mediafire.com/file/tc375i59reowbji/Queen_For_Seven_Days_Ep3_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/tc375i59reowbji/Queen_For_Seven_Days_Ep3_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP4" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP4",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2540,13 +2501,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/gdgv32kip4nb",
-     downloadLink: "https://www.mediafire.com/file/c82hh8n4gmzf4kt/Queen_For_Seven_Days_Ep4_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/c82hh8n4gmzf4kt/Queen_For_Seven_Days_Ep4_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP5" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP5",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2554,13 +2515,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/kl7ztgmfn0g4",
-     downloadLink: "https://www.mediafire.com/file/w1ruq39886xslb8/Queen_for_Seven_Days_Ep5_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/w1ruq39886xslb8/Queen_for_Seven_Days_Ep5_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP6" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP6",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2568,13 +2529,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/y2corpwob7q0",
-     downloadLink: "https://www.mediafire.com/file/hhssr1dvjxjoylv/Queen_For_Seven_Days_Ep6_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/hhssr1dvjxjoylv/Queen_For_Seven_Days_Ep6_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP7" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP7",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2582,13 +2543,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/y6cffdfbnziu",
-     downloadLink: "https://www.mediafire.com/file/9nh9jawtg6dl8bf/Queen_For_Seven_Days_Ep7_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/9nh9jawtg6dl8bf/Queen_For_Seven_Days_Ep7_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP8" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP8",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2596,13 +2557,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/d0xj808px70o",
-     downloadLink: "https://www.mediafire.com/file/qt9yttehlvztz6d/Queen_For_Seven_Days_Ep8_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/qt9yttehlvztz6d/Queen_For_Seven_Days_Ep8_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP9" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP9",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2610,13 +2571,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/tecr9dwfnvp6",
-     downloadLink: "https://www.mediafire.com/file/oh2oip9rdg1820e/Queen_For_Seven_Days_Ep9_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/oh2oip9rdg1820e/Queen_For_Seven_Days_Ep9_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP10" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP10",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2624,13 +2585,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/f9sa9wmp5wn4",
-     downloadLink: "https://www.mediafire.com/file/qt2nuvtbheak26g/Queen_For_Seven_Days_Ep10_Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/qt2nuvtbheak26g/Queen_For_Seven_Days_Ep10_Hd.mp4/file"
   },
-   {
+  {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP11" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP11",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2638,13 +2599,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/br94er8nmyjj",
-     downloadLink: "https://www.mediafire.com/file/2bor4aw4qkl5bqc/Queen+For+Seven+Days+Ep11+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/2bor4aw4qkl5bqc/Queen+For+Seven+Days+Ep11+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP12" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP12",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2652,13 +2613,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/jyt9qyswi6mp",
-     downloadLink: "https://www.mediafire.com/file/d7902foumxvrdin/Queen+For+Seven+Days+Ep12+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/d7902foumxvrdin/Queen+For+Seven+Days+Ep12+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP13" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP13",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2666,13 +2627,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/gey7fuu5acsy",
-     downloadLink: "https://www.mediafire.com/file/wf7b8brb8nsrcy5/Queen+For+Seven+Days+Ep13+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/wf7b8brb8nsrcy5/Queen+For+Seven+Days+Ep13+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP14" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP14",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2680,13 +2641,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/p0cwl4dkoyqy",
-     downloadLink: "https://www.mediafire.com/file/t75zo82z5dx3l65/Queen+For+Seven+Days+Ep14+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/t75zo82z5dx3l65/Queen+For+Seven+Days+Ep14+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP15" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP15",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2694,13 +2655,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/7m25d1oisplv",
-     downloadLink: "https://www.mediafire.com/file/gq38i8rnz8t8top/Queen+For+Seven+Days+Ep15+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/gq38i8rnz8t8top/Queen+For+Seven+Days+Ep15+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP16" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP16",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2708,13 +2669,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/xrnt4ncsgyv6",
-     downloadLink: "https://www.mediafire.com/file/9ud4nf4687xfhww/Queen+For+Seven+Days+Ep16+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/9ud4nf4687xfhww/Queen+For+Seven+Days+Ep16+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP17" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP17",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2722,13 +2683,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/hkvyv791sxsj",
-     downloadLink: "https://www.mediafire.com/file/vz2mq0n5ejvtqmi/Queen+For+Seven+Days+Ep17+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/vz2mq0n5ejvtqmi/Queen+For+Seven+Days+Ep17+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP18" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP18",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2736,13 +2697,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/yn86hwlmr5c0",
-     downloadLink: "https://www.mediafire.com/file/ej4dmiiaj4nt88k/Queen+For+Seven+Days+Ep18+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/ej4dmiiaj4nt88k/Queen+For+Seven+Days+Ep18+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP19" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP19",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2750,13 +2711,13 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/33ijes4nh99n",
-     downloadLink: "https://www.mediafire.com/file/0h1lqfqd4ap6q26/Queen+For+Seven+Days+Ep19+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/0h1lqfqd4ap6q26/Queen+For+Seven+Days+Ep19+Hd.mp4/file"
   },
   {
     id: "5",
-    title:" QUEEN FOR SEVEN DAYS S1EP20 final" ,
+    title: "QUEEN FOR SEVEN DAYS S1EP20 final",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -2764,13 +2725,10 @@ const movies = [
     description: "Chae-kyung, a noblewoman, marries the crown prince, who eventually becomes the king. After being a queen for only seven days, she turns into a victim of a conspiracy and gets expelled from the palace.",
     year: 2026,
     interpreter: "ROCKY",
-    genre: ["Series", ],
+    genre: ["Series"],
     watchLink: "https://hgcloud.to/rnmzppfy22am",
-     downloadLink: "https://www.mediafire.com/file/mhgnuwp9lzzrar6/Queen+For+Seven+Days+Ep20+Final+Hd.mp4/file"
+    downloadLink: "https://www.mediafire.com/file/mhgnuwp9lzzrar6/Queen+For+Seven+Days+Ep20+Final+Hd.mp4/file"
   },
-
-   
-
   {
     id: "4",
     title: "PRISON BREAK S5EP1",
@@ -2897,9 +2855,7 @@ const movies = [
     watchLink: "https://hgcloud.to/nybxlmde8qf8",
     downloadLink: "https://www.mediafire.com/file/zjxsxpqhiaxumtg/Prison+Break+S05+Ep9+Final+Mp4.mp4/file"
   },
-  
   {
->>>>>>> 53f579b39bcb1ae89d6a73239ade56163d44e701
     id: "2",
     title: "WU ASSASSINS S1E1",
     type: "series",
@@ -2913,12 +2869,6 @@ const movies = [
     watchLink: "https://www.mediafire.com/file/rihwokl1ds836r0/S01_-_EP01_-_Wu_Assassins.mp4.mp4/file",
     downloadLink: "https://www.mediafire.com/file/rihwokl1ds836r0/S01_-_EP01_-_Wu_Assassins.mp4.mp4/file"
   },
-<<<<<<< HEAD
-=======
-
-  
-
->>>>>>> 53f579b39bcb1ae89d6a73239ade56163d44e701
   {
     id: "6",
     title: "BEAUTY IN BLACK S3E1",
@@ -2928,10 +2878,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "VJ KING",
+    interpreter: "ROCKY KIMOMO",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/su07zz1zx87z",
-    downloadLink: "https://www.mediafire.com/file/spd09olx6eaj1ci/BEAUTY+IN+BLACK+S03+E01.mp4/file"
+    watchLink: "https://filemoon.org/de/0rpmvZNJmRgZ/file",
+    downloadLink: "https://www.mediafire.com/file/9qxlplnnsp9p79z/BEAUTY+IN+BLACK+S03+E01___.mp4/file"
   },
   {
     id: "7",
@@ -2942,10 +2892,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "VJ KING",
+    interpreter: "ROCKY KIMOMO",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/rtcp7blq1okz",
-    downloadLink: "https://www.mediafire.com/file/8da8e2jz07oamqn/BEAUTY+IN+BLACK+S03+E02.mp4/file"
+    watchLink: "https://hgcloud.to/wnjyu2ytkcie",
+    downloadLink: "https://www.mediafire.com/file/jrae1lbbhdhrl87/BEAUTY+IN+BLACK+S03+E02+(1).mp4/file"
   },
   {
     id: "3",
@@ -2956,10 +2906,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "VJ KING",
+    interpreter: "ROCKY KIMOMO",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/qhb8v3toi7mp",
-    downloadLink: "https://www.mediafire.com/file/qgq2r3v7y9zhuk1/BEAUTY_IN_BLACK_S03_E03.mp4/file"
+    watchLink: "https://hgcloud.to/fl7gff2yb54e",
+    downloadLink: "https://www.mediafire.com/file/lsqtxtw2d6e9x7k/BEAUTY_IN_BLACK_S03_E03_%25281%2529.mp4/file"
   },
   {
     id: "3",
@@ -2970,10 +2920,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "VJ KING",
+    interpreter: "ROCKY KIMOMO",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/a9fyinuybv4z",
-    downloadLink: "https://www.mediafire.com/file/mm2tqbj2mvnejvb/Beauty+In+Black+S03+E04.mp4/file"
+    watchLink: "https://hgcloud.to/0pm715owyj7p",
+    downloadLink: "https://www.mediafire.com/file/qmgeueamdnfo36b/BEAUTY+IN+BLACK+S03+E04+(1).mp4/file"
   },
   {
     id: "3",
@@ -2984,10 +2934,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "VJ KING",
+    interpreter: "ROCKY KIMOMO",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/wlzd9co25i4b",
-    downloadLink: "https://www.mediafire.com/file/kpt3sezkkrz6kz7/BEAUTY_IN_BLACK_S03_E05.mp4/file"
+    watchLink: "https://hgcloud.to/9vopqjymmfp9",
+    downloadLink: "https://www.mediafire.com/file/xp8p9z1op25si6b/BEAUTY+IN+BLACK+S03+E05+(1).mp4/file"
   },
   {
     id: "3",
@@ -2998,10 +2948,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "VJ KING",
+    interpreter: "ROCKY KIMOMO",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/xzq8vutremgx",
-    downloadLink: "https://www.mediafire.com/file/rhw6w2b7uvq9sne/BEAUTY_IN_BLACK_S03_E06.mp4/file"
+    watchLink: "https://hgcloud.to/lgve2s04uz8v",
+    downloadLink: "https://www.mediafire.com/file/bux5yeh17pcz2yj/BEAUTY+IN+BLACK+S03+E06.mp4/file"
   },
   {
     id: "3",
@@ -3012,20 +2962,11 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "VJ KING",
+    interpreter: "ROCKY KIMOMO",
     genre: ["Drama", "Thriller"],
-<<<<<<< HEAD
     watchLink: "https://hgcloud.to/qxnt8bj91pc5",
     downloadLink: "https://www.mediafire.com/file/gnndv3p3mlp6yph/BEAUTY+IN+BLACK+S03E07.mp4/file"
   },
-  {
-=======
-    watchLink: "https://hgcloud.to/g4r7io1n2op3",
-    downloadLink: "https://www.mediafire.com/file/m5nf2hw64bncwzo/Beauty_In_Black_S03_E07_KING_FILMS_STUDIO.mp4/file"
-  },
-
-  
-
   {
     id: "4",
     title: "THE_LEGEND_OF_BLUE_SEA_S1EP1",
@@ -3306,9 +3247,6 @@ const movies = [
     watchLink: "https://hgcloud.to/cam5dzf32j1l",
     downloadLink: "https://www.mediafire.com/file/74blher9sqbhewy/Legend_Of_T_He_Blue_Sea_Ep20_Final_Hd_Mp4.mp4/file"
   },
-
-  
-
   {
     id: "3",
     title: "BILLIONAIRES BUNKER S1E1",
@@ -3323,7 +3261,7 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/76axb8zlwwqzusr/billionaires+bunker+EP1.mp4/file"
   },
-   {
+  {
     id: "3",
     title: "BILLIONAIRES BUNKER S1E2",
     type: "series",
@@ -3337,7 +3275,7 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/5b8c9i50duldk0c/BILLIONAIRES%27+BUNKER+EP+2.mp4/file"
   },
-   {
+  {
     id: "3",
     title: "BILLIONAIRES BUNKER S1E3",
     type: "series",
@@ -3351,7 +3289,7 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/ob7llmfiz3riqnz/BILLIONAIRE+BANKER+EP+03.mp4/file"
   },
-   {
+  {
     id: "3",
     title: "BILLIONAIRES BUNKER S1E4",
     type: "series",
@@ -3365,7 +3303,7 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/oku125xa4l9oy0p/BILLIONAIRE+BANKER+EP+04.mp4/file"
   },
-   {
+  {
     id: "3",
     title: "BILLIONAIRES BUNKER S1E5",
     type: "series",
@@ -3393,7 +3331,7 @@ const movies = [
     watchLink: "https://hgcloud.to/323m2ebi8ycw",
     downloadLink: "https://www.mediafire.com/file/y47rnkcud444dy3/BILLIONAIRE_BANKER_EP06.mp4/file"
   },
-   {
+  {
     id: "3",
     title: "BILLIONAIRES BUNKER S1E7",
     type: "series",
@@ -3407,7 +3345,7 @@ const movies = [
     watchLink: "https://hgcloud.to/kiiflf78vczd",
     downloadLink: "https://www.mediafire.com/file/3ja3cpt0cyh4wrp/BILLIONAIRE+BANKER+EP+07.mp4/file"
   },
-   {
+  {
     id: "3",
     title: "BILLIONAIRES BUNKER S1E8 FINAL",
     type: "series",
@@ -3421,7 +3359,6 @@ const movies = [
     watchLink: "https://hgcloud.to/hhbsgt0s0wvk",
     downloadLink: "https://www.mediafire.com/file/ydiyjlbmtq1ru7r/BILLIONAIRE+BANKER+EP+08.mp4/file"
   },
-
   {
     id: "3",
     title: "ONE PIECE S2EP1",
@@ -3534,11 +3471,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ij0frd0c9rx7",
     downloadLink: "https://www.mediafire.com/file/b2d8draimah6ken/One+Piece+S2+Ep8+Final+.mp4/file"
   },
-
-   
-
- 
-
   {
     id: "4",
     title: "SEE S1EP1",
@@ -3609,7 +3541,7 @@ const movies = [
     watchLink: "https://hgcloud.to/75mxt99xw1d4",
     downloadLink: "https://www.mediafire.com/file/427w2p7fpezsbp0/See_S01_Ep6_Hd.mp4/file"
   },
-   {
+  {
     id: "4",
     title: "SEE S1EP7",
     type: "series",
@@ -3623,7 +3555,7 @@ const movies = [
     watchLink: "https://hgcloud.to/7m5j8typ2zcb",
     downloadLink: "https://www.mediafire.com/file/gax4zcz3pnxpgkw/See_S01_Ep7_Hd.mp4/file"
   },
-   {
+  {
     id: "4",
     title: "SEE S1EP8 FINAL",
     type: "series",
@@ -3637,8 +3569,7 @@ const movies = [
     watchLink: "https://hgcloud.to/xu59lj2dkc5g",
     downloadLink: "https://www.mediafire.com/file/cjhjs82tcxae04a/See_S01_Ep8_Hd%25281%2529.mp4/file"
   },
-
-   {
+  {
     id: "26",
     title: "THE LAST SAMURAI STANDING EP1",
     type: "Series",
@@ -3652,7 +3583,7 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/1",
     downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/1"
   },
-   {
+  {
     id: "26",
     title: "THE LAST SAMURAI STANDING EP 2",
     type: "Series",
@@ -3666,7 +3597,7 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/2",
     downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/2"
   },
-   {
+  {
     id: "26",
     title: "THE LAST SAMURAI STANDING EP 3",
     type: "Series",
@@ -3680,7 +3611,7 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/3",
     downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/3"
   },
-   {
+  {
     id: "26",
     title: "THE LAST SAMURAI STANDING EP 4",
     type: "Series",
@@ -3694,7 +3625,7 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/4",
     downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/4"
   },
-   {
+  {
     id: "26",
     title: "THE LAST SAMURAI STANDING EP 5",
     type: "Series",
@@ -3708,9 +3639,9 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/5",
     downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/5"
   },
-   {
+  {
     id: "26",
-    title: "THE LAST SAMURAI STANDING EP 6 final ",
+    title: "THE LAST SAMURAI STANDING EP 6 final",
     type: "Series",
     isFeatured: true,
     isPopular: true,
@@ -3722,11 +3653,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/6",
     downloadLink: "https://agasobanuyenow.com/watch/tv/last-samurai-standing-by-sankara/1/6"
   },
-
- 
-
-  
-
   {
     id: "3",
     title: "LAWLESS LAWYER EP1",
@@ -3937,11 +3863,7 @@ const movies = [
     watchLink: "https://hgcloud.to/1ynh7vz3itrx",
     downloadLink: "https://www.mediafire.com/file/dsw8nm1af58v1d5/Lawless+Lawyer+Ep15+Final+Hd+Mp4.mp4/file"
   },
-
-  
-
-   {
->>>>>>> 53f579b39bcb1ae89d6a73239ade56163d44e701
+  {
     id: "14",
     title: "FLIGHT 666",
     type: "HORROR",
@@ -3954,17 +3876,7 @@ const movies = [
     genre: ["Horror", "Thriller"],
     watchLink: "https://hglink.to/iyqoqpok0rxs",
     downloadLink: "https://www.mediafire.com/file/h8e0cg6h490yx93/Flight+666+2020.mp4/file"
-<<<<<<< HEAD
-=======
-  }, 
- 
-
-   
-
- 
-
-  
-
+  },
   {
     id: "3",
     title: "JOHN WICK 1",
@@ -4013,16 +3925,14 @@ const movies = [
     type: "ACTION",
     isFeatured: true,
     isPopular: false,
-    poster:"images/J.jpeg",
+    poster: "images/J.jpeg",
     description: "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe.",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["ACTION"],
     watchLink: "https://dhcplay.com/j5fd4q3xcs3d",
     downloadLink: "https://www.mediafire.com/file/jpnk0emejmb80pi/JOHN+WICK+4.mp4/file"
->>>>>>> 53f579b39bcb1ae89d6a73239ade56163d44e701
   },
-
   {
     id: "862",
     title: "THE MANIPULATED EP9",
@@ -4043,7 +3953,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "/images/HOTEL.webp",
+    poster: "images/HOTEL.jpeg",
     description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family's legacy.",
     year: 2014,
     interpreter: "ROCKY",
@@ -4057,7 +3967,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "/images/HOTEL.webp",
+    poster: "images/HOTEL.jpeg",
     description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family's legacy.",
     year: 2014,
     interpreter: "ROCKY",
@@ -4071,7 +3981,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "/images/HOTEL.webp",
+    poster: "images/HOTEL.jpeg",
     description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family's legacy.",
     year: 2014,
     interpreter: "ROCKY",
@@ -4085,7 +3995,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "/images/HOTEL.webp",
+    poster: "images/HOTEL.jpeg",
     description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family's legacy.",
     year: 2014,
     interpreter: "ROCKY",
@@ -4099,7 +4009,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/agasobanuye/dan.webp",
+    poster: "images/dan.webp",
     description: "A thriller mystery film.",
     year: 2026,
     interpreter: "ROCKY",
@@ -4925,7 +4835,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/agasobanuye/chain.jpeg",
+    poster: "images/chain.jpeg",
     description: "A group of friends traveling through rural Texas encounter a family of killers and must fight to survive.",
     year: 2026,
     interpreter: "SANKARA",
@@ -4940,12 +4850,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/DRISHYAM2B.jpeg",
-    description: "Seven years after facing traumatic events, the Salgaonkars have moved on with life. However, unforeseen circumstances threaten to bring dark truths to light.",
+    description: "",
     year: 2021,
-    interpreter: "ROCKY",
+    interpreter: "",
     genre: ["Thriller", "Mystery"],
-    watchLink: "https://vsembed.com/o25zd",
-    downloadLink: "https://www.mediafire.com/file/f05c1hg2hxmxyco/Grishyam_2AHd.mp4/file"
+    watchLink: "https://www.mediafire.com/file/1y8v3d59s43h3ue/DRISHYAM_2.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/1y8v3d59s43h3ue/DRISHYAM_2.mp4/file"
   },
   {
     id: "932",
@@ -4954,12 +4864,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/DRISHYAM2B.jpeg",
-    description: "Seven years after facing traumatic events, the Salgaonkars have moved on with life. However, unforeseen circumstances threaten to bring dark truths to light.",
+    description: "",
     year: 2021,
-    interpreter: "ROCKY",
+    interpreter: "",
     genre: ["Thriller", "Mystery"],
-    watchLink: "https://hgcloud.to/gfw10uzm8qa3",
-    downloadLink: "https://www.mediafire.com/file/phjixizk2imhzl5/DRISHYAM+2+C.mp4/file"
+    watchLink: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file"
   },
   {
     id: "933",
@@ -4968,12 +4878,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/DRISHYAM2B.jpeg",
-    description: "In the final chapter of the Drishyam trilogy, Vijay Salgaonkar faces one last threat as the police close in on the secret he has protected for years.",
+    description: "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Thriller", "Mystery", "Indian"],
-    watchLink: "https://hgcloud.to/ubhuy24psxi5",
-    downloadLink: "https://www.mediafire.com/file/bfyredtazsm95hi/Drishyam+3A+.mp4/file"
+    watchLink: "https://drive.google.com/file/d/1PviSGYgWXg3UliiRrCbBH-JPNAmubWjg/view",
+    downloadLink: "https://drive.google.com/uc?export=download&id=1PviSGYgWXg3UliiRrCbBH-JPNAmubWjg"
   },
   {
     id: "934",
@@ -4982,12 +4892,12 @@ const movies = [
     isFeatured: true,
     isPopular: true,
     poster: "images/DRISHYAM2B.jpeg",
-    description: "In the final chapter of the Drishyam trilogy, Vijay Salgaonkar faces one last threat as the police close in on the secret he has protected for years.",
+    description: "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
     year: 2026,
     interpreter: "ROCKY",
     genre: ["Thriller", "Mystery", "Indian"],
-    watchLink: "https://hgcloud.to/96hkh9g7ias2",
-    downloadLink: "https://www.mediafire.com/file/yk7i20ba9itq140/Drishyam+3B+.mp4/file"
+    watchLink: "https://drive.google.com/file/d/1odCZdHDS0AKktmhIRinonsKomNzdgHEv/view",
+    downloadLink: "https://drive.google.com/uc?export=download&id=1odCZdHDS0AKktmhIRinonsKomNzdgHEv"
   },
   {
     id: "935",
@@ -4995,7 +4905,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/CHATTERJEE.jpeg",
+    poster: "images/mrs.jpeg",
     description: "An Indian mother fights the Norwegian child welfare system to win custody of her children after they are taken abroad.",
     year: 2024,
     interpreter: "ROCKY",
@@ -5009,12 +4919,25 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/ramaya.jpeg",
+    poster: "images/RAMAYANA.jpeg",
     description: "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
     year: 2026,
     interpreter: "PERFECT",
     genre: ["Action", "Adventure", "Drama"],
-<<<<<<< HEAD
+    watchLink: "https://agasobanuyenow.com/movies/ramayana:-rise-of-a-legend-by-perfect/watch",
+    downloadLink: "https://agasobanuyenow.com/movies/ramayana:-rise-of-a-legend-by-perfect/watch"
+  },
+  {
+    id: "936",
+    title: "RAMAYANA PART 1",
+    type: "MOVIES",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/ramaya.jpeg",
+    description: "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+    year: 2026,
+    interpreter: "PERFECT",
+    genre: ["Action", "Adventure", "Drama"],
     watchLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_A_2026.mp4",
     downloadLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_A_2026.mp4"
   },
@@ -5024,17 +4947,13 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/ramaya.jpeg",
+    poster: "images/ramaya.jpeg",
     description: "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
     year: 2026,
     interpreter: "PERFECT",
     genre: ["Action", "Adventure", "Drama"],
     watchLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_B_2026.mp4",
     downloadLink: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_B_2026.mp4"
-=======
-    watchLink: "https://agasobanuyenow.com/movies/ramayana:-rise-of-a-legend-by-perfect/watch",
-    downloadLink: "https://agasobanuyenow.com/movies/ramayana:-rise-of-a-legend-by-perfect/watch"
->>>>>>> 53f579b39bcb1ae89d6a73239ade56163d44e701
   },
   {
     id: "938",
@@ -5056,7 +4975,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/agasobanuye/sam.jpeg",
+    poster: "images/sam.jpeg",
     description: "Samson, a Hebrew with extraordinary strength, must use his God-given gift to rally his people to freedom from the evil Philistines.",
     year: 2026,
     interpreter: "ROCKY",
@@ -6832,7 +6751,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/ADDD.jpeg",
+    poster: "images/ADDICTED.jpeg",
     description: "Zoe is a businesswoman living an ideal life with her husband and children. But when she begins an affair with a talented artist, she starts to lose control over her life.",
     year: 2025,
     interpreter: "SANKARA",
@@ -6846,7 +6765,7 @@ const movies = [
     type: "MOVIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/SIS.jpeg",
+    poster: "images/BADSISTER.jpeg",
     description: "Zoe suspects that her teacher at her Catholic school, Sister Sophia, gives her brother Jason the eye and is not a dutiful nun. But the bond between Sophia and Jason deepens, coming close to seduction.",
     year: 2025,
     interpreter: "SANKARA",
@@ -7126,7 +7045,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "images/WAT.jpeg",
+    poster: "images/WATCHINGYOU.jpeg",
     description: "After a passionate one-night stand, Lina discovers that hidden cameras have captured the affair; amid mounting paranoia and threats, she sets out to unmask the voyeur.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7140,7 +7059,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "images/WAT.jpeg",
+    poster: "images/WATCHINGYOU.jpeg",
     description: "After a passionate one-night stand, Lina discovers that hidden cameras have captured the affair; amid mounting paranoia and threats, she sets out to unmask the voyeur.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7154,7 +7073,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "images/WAT.jpeg",
+    poster: "images/WATCHINGYOU.jpeg",
     description: "After a passionate one-night stand, Lina discovers that hidden cameras have captured the affair; amid mounting paranoia and threats, she sets out to unmask the voyeur.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7168,7 +7087,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "images/WAT.jpeg",
+    poster: "images/WATCHINGYOU.jpeg",
     description: "After a passionate one-night stand, Lina discovers that hidden cameras have captured the affair; amid mounting paranoia and threats, she sets out to unmask the voyeur.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7182,7 +7101,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "images/WAT.jpeg",
+    poster: "images/WATCHINGYOU.jpeg",
     description: "After a passionate one-night stand, Lina discovers that hidden cameras have captured the affair; amid mounting paranoia and threats, she sets out to unmask the voyeur.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7196,7 +7115,7 @@ const movies = [
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "images/WAT.jpeg",
+    poster: "images/WATCHINGYOU.jpeg",
     description: "After a passionate one-night stand, Lina discovers that hidden cameras have captured the affair; amid mounting paranoia and threats, she sets out to unmask the voyeur.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7378,7 +7297,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/DEATH.jpeg",
+    poster: "images/DEATHGAME.jpeg",
     description: "Faced with a series of failures, a man contemplates suicide. However, he must experience death several times in other lives to have another chance to survive.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7392,7 +7311,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/DEATH.jpeg",
+    poster: "images/DEATHGAME.jpeg",
     description: "Faced with a series of failures, a man contemplates suicide. However, he must experience death several times in other lives to have another chance to survive.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7406,7 +7325,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/DEATH.jpeg",
+    poster: "images/DEATHGAME.jpeg",
     description: "Faced with a series of failures, a man contemplates suicide. However, he must experience death several times in other lives to have another chance to survive.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7420,7 +7339,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/DEATH.jpeg",
+    poster: "images/DEATHGAME.jpeg",
     description: "Faced with a series of failures, a man contemplates suicide. However, he must experience death several times in other lives to have another chance to survive.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7434,7 +7353,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/DEATH.jpeg",
+    poster: "images/DEATHGAME.jpeg",
     description: "Faced with a series of failures, a man contemplates suicide. However, he must experience death several times in other lives to have another chance to survive.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7448,7 +7367,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/DEATH.jpeg",
+    poster: "images/DEATHGAME.jpeg",
     description: "Faced with a series of failures, a man contemplates suicide. However, he must experience death several times in other lives to have another chance to survive.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7462,7 +7381,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/DEATH.jpeg",
+    poster: "images/DEATHGAME.jpeg",
     description: "Faced with a series of failures, a man contemplates suicide. However, he must experience death several times in other lives to have another chance to survive.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7476,7 +7395,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/DEATH.jpeg",
+    poster: "images/DEATHGAME.jpeg",
     description: "Faced with a series of failures, a man contemplates suicide. However, he must experience death several times in other lives to have another chance to survive.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7490,7 +7409,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/FRIEND.jpeg",
+    poster: "images/THEGIRLFRIEND.jpeg",
     description: "A romantic drama series about love, jealousy and relationships.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7504,7 +7423,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/FRIEND.jpeg",
+    poster: "images/THEGIRLFRIEND.jpeg",
     description: "A romantic drama series about love, jealousy and relationships.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7518,7 +7437,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/FRIEND.jpeg",
+    poster: "images/THEGIRLFRIEND.jpeg",
     description: "A romantic drama series about love, jealousy and relationships.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7532,7 +7451,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/FRIEND.jpeg",
+    poster: "images/THEGIRLFRIEND.jpeg",
     description: "A romantic drama series about love, jealousy and relationships.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7546,7 +7465,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/FRIEND.jpeg",
+    poster: "images/THEGIRLFRIEND.jpeg",
     description: "A romantic drama series about love, jealousy and relationships.",
     year: 2026,
     interpreter: "SANKARA",
@@ -7560,83 +7479,13 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "images/FRIEND.jpeg",
+    poster: "images/THEGIRLFRIEND.jpeg",
     description: "A romantic drama series about love, jealousy and relationships.",
     year: 2026,
     interpreter: "SANKARA",
     genre: ["Romance", "Drama"],
     watchLink: "https://hgcloud.to/r1d7ck0rjtvm",
     downloadLink: "https://www.mediafire.com/file/xute14jfmbj1clc/The+Girlfriend+Ep6.mp4/file"
-  },
-  {
-    id: "10801",
-    title: "PRISONER S1EP1",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PRISONER.jpeg",
-    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
-    year: 2026,
-    interpreter: "SANKARA",
-    genre: ["Action", "Thriller"],
-    watchLink: "https://hgcloud.to/99do0k0mu3np",
-    downloadLink: "https://www.mediafire.com/file/rx7531rhcuvza9q/THE_PRISOBER_EP1.mp4/file"
-  },
-  {
-    id: "10802",
-    title: "PRISONER S1EP2",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PRISONER.jpeg",
-    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
-    year: 2026,
-    interpreter: "SANKARA",
-    genre: ["Action", "Thriller"],
-    watchLink: "https://hgcloud.to/f4vs8jxn0c0y",
-    downloadLink: "https://www.mediafire.com/file/3qy2wljk8j3xwm5/Watch_Prisoner_Ep2_%25282026%2529.mp4/file"
-  },
-  {
-    id: "10803",
-    title: "PRISONER S1EP3",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PRISONER.jpeg",
-    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
-    year: 2026,
-    interpreter: "SANKARA",
-    genre: ["Action", "Thriller"],
-    watchLink: "https://hgcloud.to/rg6fbwhbv7zz",
-    downloadLink: "https://www.mediafire.com/file/sw6d8g34zt7zp5t/Watch_Prisoner_Ep3_%25282026%2529.mp4/file"
-  },
-  {
-    id: "10804",
-    title: "PRISONER S1EP4",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PRISONER.jpeg",
-    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
-    year: 2026,
-    interpreter: "SANKARA",
-    genre: ["Action", "Thriller"],
-    watchLink: "https://hgcloud.to/mswwybnh6x3q",
-    downloadLink: "https://www.mediafire.com/file/jyqyfvynpeusl1h/Watch_Prisoner_Ep4_%25282026%2529.mp4/file"
-  },
-  {
-    id: "10805",
-    title: "PRISONER S1EP5",
-    type: "SERIES",
-    isFeatured: true,
-    isPopular: true,
-    poster: "images/PRISONER.jpeg",
-    description: "Prison transport officer Amber is tasked with escorting a trained killer and high-value inmate to court to testify against his elite crime syndicate. When the convoy is ambushed, she shackles herself to him, and they are forced to go on the run.",
-    year: 2026,
-    interpreter: "SANKARA",
-    genre: ["Action", "Thriller"],
-    watchLink: "https://hgcloud.to/urm03ly8z0wn",
-    downloadLink: "https://www.mediafire.com/file/iibkadkhz0b3flk/Watch_Prisoner_Ep5_%25282026%2529.mp4/file"
   },
   {
     id: "10806",
@@ -10433,10 +10282,10 @@ const movies = [
     poster: "images/BEAUTYINBLACKSEASON3.jpeg",
     description: "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
     year: 2025,
-    interpreter: "VJ KING",
+    interpreter: "ROCKY KIMOMO",
     genre: ["Drama", "Thriller"],
-    watchLink: "https://hgcloud.to/aw1338h1bjpa",
-    downloadLink: "https://www.mediafire.com/file/c9p1v116ymjhtbz/Beauty_In_Black_S03_E08_FINAL_KING_FILMS_STUDIO.mp4/file"
+    watchLink: "https://hgcloud.to/1chty97xk8fb",
+    downloadLink: "https://www.mediafire.com/file/rca8h2n1shwdl4t/BEAUTY+IN+BLACK+S03E08.mp4/file"
   },
   {
     id: "11261",
@@ -10486,7 +10335,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2019,
     interpreter: "ROCKY KIMOMO",
@@ -10500,7 +10349,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2019,
     interpreter: "ROCKY KIMOMO",
@@ -10514,7 +10363,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2019,
     interpreter: "ROCKY KIMOMO",
@@ -10528,7 +10377,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2019,
     interpreter: "ROCKY KIMOMO",
@@ -10542,7 +10391,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2019,
     interpreter: "ROCKY KIMOMO",
@@ -10556,7 +10405,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2019,
     interpreter: "ROCKY KIMOMO",
@@ -10570,7 +10419,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2019,
     interpreter: "ROCKY KIMOMO",
@@ -10584,7 +10433,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2019,
     interpreter: "ROCKY KIMOMO",
@@ -10598,7 +10447,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2018,
     interpreter: "ROCKY KIMOMO",
@@ -10612,7 +10461,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2018,
     interpreter: "ROCKY KIMOMO",
@@ -10626,7 +10475,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2018,
     interpreter: "ROCKY KIMOMO",
@@ -10640,7 +10489,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2018,
     interpreter: "ROCKY KIMOMO",
@@ -10654,7 +10503,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2018,
     interpreter: "ROCKY KIMOMO",
@@ -10668,7 +10517,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2018,
     interpreter: "ROCKY KIMOMO",
@@ -10682,7 +10531,7 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2018,
     interpreter: "ROCKY KIMOMO",
@@ -10696,19 +10545,14 @@ const movies = [
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
-    poster: "agasobanuye/vis.jpeg",
+    poster: "images/vis.jpeg",
     description: "Macarena's life goes for a toss when she is convicted to go to prison. She is fragile and innocent and struggles to survive and co-exist with the inmates who are both unwelcoming and revengeful.",
     year: 2018,
     interpreter: "ROCKY KIMOMO",
     genre: ["Drama", "Thriller"],
     watchLink: "https://hgcloud.to/8yw9deazjljr",
     downloadLink: "https://www.mediafire.com/file/49raht2lnioh5wo/Vis+A+Vis+S03+E08+Final+Hd.mp4/file"
-<<<<<<< HEAD
-  }
-];
-=======
   },
-
   {
     id: "11289",
     title: "VIS A VIS SEASON 2 S2EP1",
@@ -10919,7 +10763,6 @@ const movies = [
     watchLink: "https://hgcloud.to/g1g66k0vvdhr",
     downloadLink: "https://www.mediafire.com/file/k7h9tpeoty2wn8f/Vis_A_Vis_S02_E13_Hd.mp4/file"
   },
-
   {
     id: "11304",
     title: "VIS A VIS SEASON 1 S1EP1",
@@ -11144,7 +10987,6 @@ const movies = [
     watchLink: "https://hgcloud.to/5fc3fr6oudfo",
     downloadLink: "https://www.mediafire.com/file/jfnhyatyonvvaa1/Vis_A_Vis_E16_Final_Hd.mp4/file"
   },
-
   {
     id: "11323",
     title: "TEACH YOU A LESSON S1EP1",
@@ -11201,7 +11043,6 @@ const movies = [
     watchLink: "https://avcaption.com/watch/e97e9a3a09b7a653e7adc245b477c4fe",
     downloadLink: "https://www.mediafire.com/file/v82r7a1eu8lrwma/TEACH+A+LESSON+EP+04__+.mp4/file"
   },
-
   {
     id: "11327",
     title: "SMALLVILLE SEASON 2 S2EP1",
@@ -11524,7 +11365,6 @@ const movies = [
     watchLink: "https://hgcloud.to/biz960c7nt7d",
     downloadLink: "https://www.mediafire.com/file/i2mxtxk0u1068np/Smallville_S02E23.mp4/file"
   },
-
   {
     id: "11350",
     title: "GUMIHO: TALE OF THE FOX'S CHILD S1EP1",
@@ -11581,7 +11421,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/4",
     downloadLink: "https://agasobanuyenow.com/watch/tv/gumiho:-tale-of-the-fox%27s-child-by-rocky/1/4"
   },
-
   {
     id: "11354",
     title: "TAKE CHARGE OF MY HEART S1EP1",
@@ -11666,7 +11505,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/take-charge-of-my-heart-by-yusufu/1/6",
     downloadLink: "https://agasobanuyenow.com/watch/tv/take-charge-of-my-heart-by-yusufu/1/6"
   },
-
   {
     id: "11360",
     title: "THE BLUE ROAD S1EP1",
@@ -11765,7 +11603,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/the-blue-road-by-yusufu/1/8",
     downloadLink: "https://agasobanuyenow.com/watch/tv/the-blue-road-by-yusufu/1/8"
   },
-
   {
     id: "11367",
     title: "THE BODY S1EP1",
@@ -11878,7 +11715,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/the-body-by-di/1/8",
     downloadLink: "https://agasobanuyenow.com/watch/tv/the-body-by-di/1/8"
   },
-
   {
     id: "11375",
     title: "SANDOKAN S1EP1",
@@ -11977,7 +11813,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/sandokan-by-jonathan/1/8",
     downloadLink: "https://agasobanuyenow.com/watch/tv/sandokan-by-jonathan/1/8"
   },
-
   {
     id: "11382",
     title: "BLOOD AND WATER S1EP1",
@@ -12160,7 +11995,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/blood-and-water-by-nyabami/2/7",
     downloadLink: "https://agasobanuyenow.com/watch/tv/blood-and-water-by-nyabami/2/7"
   },
-
   {
     id: "11412",
     title: "DESIGNATED SURVIVOR S1EP1",
@@ -12455,7 +12289,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/designated-survivor-by-rocky/1/21",
     downloadLink: "https://agasobanuyenow.com/watch/tv/designated-survivor-by-rocky/1/21"
   },
-
   {
     id: "11433",
     title: "CARRIE S1EP1",
@@ -12568,7 +12401,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/watch/tv/carrie-by-perfect/1/8",
     downloadLink: "https://agasobanuyenow.com/watch/tv/carrie-by-perfect/1/8"
   },
-
   {
     id: "11441",
     title: "KENA: BRIDGE OF SPIRITS 2026",
@@ -12583,7 +12415,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/movies/kena:-bridge-of-spirits-by-mr.nice/watch",
     downloadLink: "https://agasobanuyenow.com/movies/kena:-bridge-of-spirits-by-mr.nice/watch"
   },
-
   {
     id: "11442",
     title: "THE ELDER SCROLLS 2026",
@@ -12598,7 +12429,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/movies/the-elder-scrolls-by-fred/watch",
     downloadLink: "https://agasobanuyenow.com/movies/the-elder-scrolls-by-fred/watch"
   },
-
   {
     id: "11443",
     title: "JAI HANUMAN 2026",
@@ -12613,7 +12443,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/movies/jai-hanuman-by-kappo/watch",
     downloadLink: "https://agasobanuyenow.com/movies/jai-hanuman-by-kappo/watch"
   },
-
   {
     id: "11444",
     title: "ALLEN 2026",
@@ -12628,7 +12457,6 @@ const movies = [
     watchLink: "https://agasobanuyenow.com/movies/allen-by-mungeli/watch",
     downloadLink: "https://agasobanuyenow.com/movies/allen-by-mungeli/watch"
   },
-
   {
     id: "11446",
     title: "BAGHEERA PART A",
@@ -12643,7 +12471,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/988l16k43c9b1qq/bagheera_FEY_A.mp4/file"
   },
-
   {
     id: "11447",
     title: "BAGHEERA PART B",
@@ -12658,7 +12485,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/upagakhjhiun9w6/bagheera_FEY_B.mp4/file"
   },
-
   {
     id: "11448",
     title: "BAGHEERA PART C",
@@ -12673,7 +12499,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/ykaszt170geeh2q/bagheera_FEY_C.mp4/file"
   },
-
   {
     id: "11445",
     title: "BAGHEERA PART D",
@@ -12688,7 +12513,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/7qgriie93c2fx3q/bagheera_FEY_D.mp4/file"
   },
-
   {
     id: "11449",
     title: "BAAGHI 2",
@@ -12703,10 +12527,9 @@ const movies = [
     watchLink: "https://drive.google.com/file/d/1FX4aGELUpcw60rmZUpZsl1rkwXO7UY3k/view?usp=sharing",
     downloadLink: "https://drive.google.com/file/d/1FX4aGELUpcw60rmZUpZsl1rkwXO7UY3k/view?usp=sharing"
   },
-
   {
     id: "11450",
-    title: " THE OVAL S1EP1",
+    title: "THE OVAL S1EP1",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12718,10 +12541,9 @@ const movies = [
     watchLink: "https://hgcloud.to/36otlagmfaw3",
     downloadLink: "https://www.mediafire.com/file/zjnmcbcz3ev8nub/The_Oval_Ep1.mp4/file"
   },
-
   {
     id: "11451",
-    title: " THE OVAL S1EP2",
+    title: "THE OVAL S1EP2",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12733,10 +12555,9 @@ const movies = [
     watchLink: "https://hgcloud.to/35vgpi3x2c35",
     downloadLink: "https://www.mediafire.com/file/gnxemy4gguxiysh/The_Oval_S1_Ep2.mp4/file"
   },
-
   {
     id: "11452",
-    title: " THE OVAL S1EP3",
+    title: "THE OVAL S1EP3",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12748,10 +12569,9 @@ const movies = [
     watchLink: "https://hgcloud.to/yqlf5q1ec39w",
     downloadLink: "https://www.mediafire.com/file/6yed2d1qewh9s4p/The_Oval_S1_Ep3.mp4/file"
   },
-
   {
     id: "11453",
-    title: " THE OVAL S1EP4",
+    title: "THE OVAL S1EP4",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12763,10 +12583,9 @@ const movies = [
     watchLink: "https://hgcloud.to/0v5q0go14n51",
     downloadLink: "https://www.mediafire.com/file/yzb1v0del3b5kkr/The_Oval_S1_Ep4.mp4/file"
   },
-
   {
     id: "11454",
-    title: " THE OVAL S1EP5",
+    title: "THE OVAL S1EP5",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12778,10 +12597,9 @@ const movies = [
     watchLink: "https://hgcloud.to/ms1ggxuehuun",
     downloadLink: "https://www.mediafire.com/file/putxgga00px8hsq/The_Oval_S1_Ep5.mp4/file"
   },
-
   {
     id: "11455",
-    title: " THE OVAL S1EP6",
+    title: "THE OVAL S1EP6",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12793,10 +12611,9 @@ const movies = [
     watchLink: "https://hgcloud.to/e0gcz6oqypw3",
     downloadLink: "https://www.mediafire.com/file/vbxzfcza2t37606/The.Oval.S01.Ep6.Mp4.mp4/file"
   },
-
   {
     id: "11456",
-    title: " THE OVAL S1EP7",
+    title: "THE OVAL S1EP7",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12808,10 +12625,9 @@ const movies = [
     watchLink: "https://hgcloud.to/socpbg0pd3op",
     downloadLink: "https://www.mediafire.com/file/d69su7gt5g5pa56/The.Oval.S01.Ep7.Mp4.mp4/file"
   },
-
   {
     id: "11457",
-    title: " THE OVAL S1EP8",
+    title: "THE OVAL S1EP8",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12823,10 +12639,9 @@ const movies = [
     watchLink: "https://hgcloud.to/9yoezjma1q7d",
     downloadLink: "https://www.mediafire.com/file/ed7v27jads80sg3/The.Oval.S01.Ep8.Mp4.mp4/file"
   },
-
   {
     id: "11458",
-    title: " THE OVAL S1EP9",
+    title: "THE OVAL S1EP9",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12838,10 +12653,9 @@ const movies = [
     watchLink: "https://hgcloud.to/1rejeddlx9e6",
     downloadLink: "https://www.mediafire.com/file/yor7sq4lvmr8bw5/The.Oval.S01.Ep9.Mp4.mp4/file"
   },
-
   {
     id: "11459",
-    title: " THE OVAL S1EP10",
+    title: "THE OVAL S1EP10",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12853,10 +12667,9 @@ const movies = [
     watchLink: "https://hgcloud.to/p62mo6g7wyry",
     downloadLink: "https://www.mediafire.com/file/hjmoih800j96ywp/The.Oval.S01.Ep10.Mp4.mp4/file"
   },
-
   {
     id: "11460",
-    title: " THE OVAL S1EP11",
+    title: "THE OVAL S1EP11",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12868,10 +12681,9 @@ const movies = [
     watchLink: "https://hgcloud.to/8e8mbwmzapzu",
     downloadLink: "https://www.mediafire.com/file/pofzlecmlnbkphe/The.Oval.S01.Ep11.Mp4.mp4/file"
   },
-
   {
     id: "11461",
-    title: " THE OVAL S1EP12",
+    title: "THE OVAL S1EP12",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12883,10 +12695,9 @@ const movies = [
     watchLink: "https://hgcloud.to/0tgmo64vwvgv",
     downloadLink: "https://www.mediafire.com/file/xu3yyze4xetxgj8/The.Oval.S01.Ep12.Mp4.mp4/file"
   },
-
   {
     id: "11462",
-    title: " THE OVAL S1EP13",
+    title: "THE OVAL S1EP13",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12898,10 +12709,9 @@ const movies = [
     watchLink: "https://hgcloud.to/zwkionzi2eew",
     downloadLink: "https://www.mediafire.com/file/s6c0z9483ifk0gz/The.Oval.S01.Ep13.Mp4.mp4/file"
   },
-
   {
     id: "11463",
-    title: " THE OVAL S1EP14",
+    title: "THE OVAL S1EP14",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12913,10 +12723,9 @@ const movies = [
     watchLink: "https://hgcloud.to/zwgpgkxknn43",
     downloadLink: "https://www.mediafire.com/file/kup2bk4vxz6boee/The.Oval.S01.Ep14mp4.mp4/file"
   },
-
   {
     id: "11464",
-    title: " THE OVAL S1EP15",
+    title: "THE OVAL S1EP15",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12928,10 +12737,9 @@ const movies = [
     watchLink: "https://hgcloud.to/4bwf3hrrfa6i",
     downloadLink: "https://www.mediafire.com/file/eckh7k6kw50sc79/The.Oval.S01.Ep15.Mp4.mp4/file"
   },
-
   {
     id: "11465",
-    title: " THE OVAL S1EP16",
+    title: "THE OVAL S1EP16",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12943,10 +12751,9 @@ const movies = [
     watchLink: "https://hgcloud.to/3v0j3uepcgnk",
     downloadLink: "https://www.mediafire.com/file/g28zo416tl9rud4/The.Oval.S01.Ep16.Mp4.mp4/file"
   },
-
   {
     id: "11466",
-    title: " THE OVAL S1EP17",
+    title: "THE OVAL S1EP17",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12958,10 +12765,9 @@ const movies = [
     watchLink: "https://hgcloud.to/iv4xyf2a99zv",
     downloadLink: "https://www.mediafire.com/file/ru8tay6ek4dsxjj/The.Oval.S01.Ep17.Mp4.mp4/file"
   },
-
   {
     id: "11467",
-    title: " THE OVAL S1EP18",
+    title: "THE OVAL S1EP18",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12973,10 +12779,9 @@ const movies = [
     watchLink: "https://hgcloud.to/o9tp7zpgnrui",
     downloadLink: "https://www.mediafire.com/file/vrxy83hq0dxvci8/The_Oval_S1_Ep18.mp4/file"
   },
-
   {
     id: "11468",
-    title: " THE OVAL S1EP19",
+    title: "THE OVAL S1EP19",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -12988,10 +12793,9 @@ const movies = [
     watchLink: "https://hgcloud.to/p6ixmk8xwggm",
     downloadLink: "https://www.mediafire.com/file/va09vsam86cb3id/The_Oval_S01_Ep19_Mp4.mp4/file"
   },
-
   {
     id: "11469",
-    title: " THE OVAL S1EP20",
+    title: "THE OVAL S1EP20",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -13003,10 +12807,9 @@ const movies = [
     watchLink: "https://hgcloud.to/x8n2gonb1gvo",
     downloadLink: "https://www.mediafire.com/file/9yadkcok93o8yvf/The_Oval_S01_Ep_20_Mp4.mp4/file"
   },
-
   {
     id: "11470",
-    title: " THE OVAL S1EP21",
+    title: "THE OVAL S1EP21",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -13018,10 +12821,9 @@ const movies = [
     watchLink: "https://hgcloud.to/lfqjw9tykc8r",
     downloadLink: "https://www.mediafire.com/file/jpzap8eo947u62p/The_Oval_21.mp4/file"
   },
-
   {
     id: "11471",
-    title: " THE OVAL S1EP22",
+    title: "THE OVAL S1EP22",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -13033,10 +12835,9 @@ const movies = [
     watchLink: "https://hgcloud.to/g8128npqvlzm",
     downloadLink: "https://www.mediafire.com/file/8dy0jh0vvwtbl7w/the_oval_22.mp4/file"
   },
-
   {
     id: "11472",
-    title: " THE OVAL S1EP23",
+    title: "THE OVAL S1EP23",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -13048,10 +12849,9 @@ const movies = [
     watchLink: "https://hgcloud.to/l74pbzrz18rx",
     downloadLink: "https://www.mediafire.com/file/3dcyfzj5nhvsaoo/THE_OVAL_EP_23.mp4/file"
   },
-
   {
     id: "11473",
-    title: " THE OVAL S1EP24",
+    title: "THE OVAL S1EP24",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -13063,10 +12863,9 @@ const movies = [
     watchLink: "https://hgcloud.to/lx200evqev8n",
     downloadLink: "https://www.mediafire.com/file/rdv2di8uiza6669/The_oval_24.mp4/file"
   },
-
   {
     id: "11474",
-    title: " THE OVAL S1EP25",
+    title: "THE OVAL S1EP25",
     type: "SERIES",
     isFeatured: true,
     isPopular: true,
@@ -13078,7 +12877,6 @@ const movies = [
     watchLink: "https://hgcloud.to/abeqqisbuphg",
     downloadLink: "https://www.mediafire.com/file/cefm2w6qvkfx0i7/The_Oval_25_final.mp4/file"
   },
-
   {
     id: "11475",
     title: "LET'S FIGHT GHOST S1EP1",
@@ -13093,7 +12891,6 @@ const movies = [
     watchLink: "https://hgcloud.to/vpmn354lz0gq",
     downloadLink: "https://www.mediafire.com/file/prpr93q91f4gnw0/Let,S+Fight+Ghost+Ep1+Hd.mp4/file"
   },
-
   {
     id: "11476",
     title: "LET'S FIGHT GHOST S1EP2",
@@ -13108,7 +12905,6 @@ const movies = [
     watchLink: "https://hgcloud.to/mkrwrbsow7rt",
     downloadLink: "https://www.mediafire.com/file/k0r7wkhfllotuk1/Let,S+Fight+Ghost+Ep2+Hd.mp4/file"
   },
-
   {
     id: "11477",
     title: "LET'S FIGHT GHOST S1EP3",
@@ -13123,7 +12919,6 @@ const movies = [
     watchLink: "https://hgcloud.to/9vebiqxhlm8l",
     downloadLink: "https://www.mediafire.com/file/l2lujdlo9373soy/Let,S+Fight+Ghost+Ep3+Hd.mp4/file"
   },
-
   {
     id: "11478",
     title: "LET'S FIGHT GHOST S1EP4",
@@ -13138,7 +12933,6 @@ const movies = [
     watchLink: "https://hgcloud.to/n9ojqss8rz2w",
     downloadLink: "https://www.mediafire.com/file/8ehxmjm149r6w5d/Let,S+Fight+Ghost+Ep4+Hd.mp4/file"
   },
-
   {
     id: "11479",
     title: "LET'S FIGHT GHOST S1EP5",
@@ -13153,7 +12947,6 @@ const movies = [
     watchLink: "https://hgcloud.to/hbngl4d2c9ea",
     downloadLink: "https://www.mediafire.com/file/7fguo14okeutqnb/Let,S+Fight+Ghost+Ep5+Hd.mp4/file"
   },
-
   {
     id: "11480",
     title: "LET'S FIGHT GHOST S1EP6",
@@ -13168,7 +12961,6 @@ const movies = [
     watchLink: "https://hgcloud.to/5h4t2ebl0mbr",
     downloadLink: "https://www.mediafire.com/file/2romdc3q29fskc1/Let,S+Fight+Ghost+Ep6+Hd.mp4/file"
   },
-
   {
     id: "11481",
     title: "LET'S FIGHT GHOST S1EP7",
@@ -13183,7 +12975,6 @@ const movies = [
     watchLink: "https://hgcloud.to/boutkpk1muyv",
     downloadLink: "https://www.mediafire.com/file/re9yidx3ojomsr8/Let,S+Fight+Ghost+Ep7+Hd+1.mp4/file"
   },
-
   {
     id: "11482",
     title: "LET'S FIGHT GHOST S1EP8",
@@ -13198,7 +12989,6 @@ const movies = [
     watchLink: "https://hgcloud.to/z3okzq4hbudn",
     downloadLink: "https://www.mediafire.com/file/rqt2xt9yfrxjwmi/Let,S+Fight+Ghost+Ep8+Hd.mp4/file"
   },
-
   {
     id: "11483",
     title: "LET'S FIGHT GHOST S1EP9",
@@ -13213,7 +13003,6 @@ const movies = [
     watchLink: "https://hgcloud.to/2ua3486p0qa8",
     downloadLink: "https://www.mediafire.com/file/2mzhi4xrx79h5i4/Let,S+Fight+Ghost+Ep9+Hd.mp4/file"
   },
-
   {
     id: "11484",
     title: "LET'S FIGHT GHOST S1EP10",
@@ -13228,7 +13017,6 @@ const movies = [
     watchLink: "https://hgcloud.to/09pz1f0dm5bn",
     downloadLink: "https://www.mediafire.com/file/jetfcrz1yoi8yfp/Ler%252CS_Fight_Ghost_Ep10_Hd.mp4/file"
   },
-
   {
     id: "11485",
     title: "LET'S FIGHT GHOST S1EP11",
@@ -13243,7 +13031,6 @@ const movies = [
     watchLink: "https://hgcloud.to/htmuj0w6f197",
     downloadLink: "https://www.mediafire.com/file/xputlh1i1pds5d0/Let%252CS_Fight_Ghost_Ep11_Hd.mp4/file"
   },
-
   {
     id: "11486",
     title: "LET'S FIGHT GHOST S1EP12",
@@ -13258,7 +13045,6 @@ const movies = [
     watchLink: "https://hgcloud.to/te5fh1mxn4tn",
     downloadLink: "https://www.mediafire.com/file/y038avgmiamxugj/Let,S+Fight+Ghost+Ep12+Hd.mp4/file"
   },
-
   {
     id: "11487",
     title: "LET'S FIGHT GHOST S1EP13",
@@ -13273,7 +13059,6 @@ const movies = [
     watchLink: "https://hgcloud.to/aoquq4q7j6tj",
     downloadLink: "https://www.mediafire.com/file/2vk0ysfjf8pgzqt/Let,Sfight+Ghost+Ep13+Hd.mp4/file"
   },
-
   {
     id: "11488",
     title: "LET'S FIGHT GHOST S1EP14",
@@ -13288,7 +13073,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ot18wf1op5uy",
     downloadLink: "https://www.mediafire.com/file/8ovba2ansharb4r/Let%252CS_Fight_Ghost_Ep14_Hd.mp4/file"
   },
-
   {
     id: "11489",
     title: "LET'S FIGHT GHOST S1EP15",
@@ -13303,7 +13087,6 @@ const movies = [
     watchLink: "https://hgcloud.to/0uib1qfamtxh",
     downloadLink: "https://www.mediafire.com/file/liyg1gmfmvwtq3z/Let,S+Fight+Ghost+Ep15+Hd.mp4/file"
   },
-
   {
     id: "11490",
     title: "LET'S FIGHT GHOST S1EP16",
@@ -13318,7 +13101,6 @@ const movies = [
     watchLink: "https://hgcloud.to/8u7ljnn3qiiu",
     downloadLink: "https://www.mediafire.com/file/zsu79t7mhvrb3lj/Let,S+Fight+Gost+Ep16+Final+Hd.mp4/file"
   },
-
   {
     id: "11491",
     title: "PINOCCHIO S1EP1",
@@ -13333,7 +13115,6 @@ const movies = [
     watchLink: "https://hgcloud.to/dru9rlnwmd65",
     downloadLink: "https://www.mediafire.com/file/bvjqfdpgw3s7sjk/Pinnochio_Ep_1_Hd.mp4/file"
   },
-
   {
     id: "11492",
     title: "PINOCCHIO S1EP2",
@@ -13348,7 +13129,6 @@ const movies = [
     watchLink: "https://hgcloud.to/jcu9kdiq4pd6",
     downloadLink: "https://www.mediafire.com/file/xpg7c5fvcd45fq6/Pinnochio_Ep2_Hd.mp4/file"
   },
-
   {
     id: "11493",
     title: "PINOCCHIO S1EP3",
@@ -13363,7 +13143,6 @@ const movies = [
     watchLink: "https://hgcloud.to/d4sfqmrucrp7",
     downloadLink: "https://www.mediafire.com/file/t5hq7o5uv6c28in/Pinnochio_Ep3_Hd.mp4/file"
   },
-
   {
     id: "11494",
     title: "PINOCCHIO S1EP4",
@@ -13378,7 +13157,6 @@ const movies = [
     watchLink: "https://hgcloud.to/xkue2rdmqcgp",
     downloadLink: "https://www.mediafire.com/file/drpyv9nwfcsctnu/Pinnochio_Ep4_Hd.mp4/file"
   },
-
   {
     id: "11495",
     title: "PINOCCHIO S1EP5",
@@ -13393,7 +13171,6 @@ const movies = [
     watchLink: "https://hgcloud.to/03dkkedttpxh",
     downloadLink: "https://www.mediafire.com/file/4m8q8k9pw2q72h9/Pinnochio_Ep5_Hd.mp4/file"
   },
-
   {
     id: "11496",
     title: "PINOCCHIO S1EP6",
@@ -13408,7 +13185,6 @@ const movies = [
     watchLink: "https://hgcloud.to/xtmwp75b5zw6",
     downloadLink: "https://www.mediafire.com/file/jdpe0dcifhofy16/Pinnochio_Ep6_Hd.mp4/file"
   },
-
   {
     id: "11497",
     title: "PINOCCHIO S1EP7",
@@ -13423,7 +13199,6 @@ const movies = [
     watchLink: "https://hgcloud.to/l9ocr2fb4x6b",
     downloadLink: "https://www.mediafire.com/file/oa7m24102opata8/Pinnochio_Ep7_Hd.mp4/file"
   },
-
   {
     id: "11498",
     title: "PINOCCHIO S1EP8",
@@ -13438,7 +13213,6 @@ const movies = [
     watchLink: "https://hgcloud.to/yltscikpxs87",
     downloadLink: "https://www.mediafire.com/file/n2lq3oxqlyskv1y/Pinnochio_Ep8_Hd.mp4/file"
   },
-
   {
     id: "11499",
     title: "PINOCCHIO S1EP9",
@@ -13453,7 +13227,6 @@ const movies = [
     watchLink: "https://hgcloud.to/lgiex7uy3myt",
     downloadLink: "https://www.mediafire.com/file/otqkb9x14saicyc/Pinnochio_Ep9_Hd.mp4/file"
   },
-
   {
     id: "11500",
     title: "PINOCCHIO S1EP10",
@@ -13468,7 +13241,6 @@ const movies = [
     watchLink: "https://hgcloud.to/jj3a2kdfh7i3",
     downloadLink: "https://www.mediafire.com/file/tyknrxenvgfvtz9/Pinnochio_Ep10_Hd.mp4/file"
   },
-
   {
     id: "11501",
     title: "PINOCCHIO S1EP11",
@@ -13483,7 +13255,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/124dvvsah46xnub/PINNOCHIO_11.avi/file"
   },
-
   {
     id: "11502",
     title: "PINOCCHIO S1EP12",
@@ -13498,7 +13269,6 @@ const movies = [
     watchLink: "https://hgcloud.to/g11pjnhtjhxy",
     downloadLink: "https://www.mediafire.com/file/x4cg6helblyjxtg/Pinnochio_Ep12_Hd.mp4/file"
   },
-
   {
     id: "11503",
     title: "PINOCCHIO S1EP13",
@@ -13513,7 +13283,6 @@ const movies = [
     watchLink: "https://hgcloud.to/cljx9h33dg30",
     downloadLink: "https://www.mediafire.com/file/btm5t89gb74mc9l/Pinnochio_Ep13_Hd.mp4/file"
   },
-
   {
     id: "11504",
     title: "PINOCCHIO S1EP14",
@@ -13528,7 +13297,6 @@ const movies = [
     watchLink: "https://hgcloud.to/0mdi1xb5nfcp",
     downloadLink: "https://www.mediafire.com/file/gfslovugcshdbn8/Pinnochio_Ep14_Hd.mp4/file"
   },
-
   {
     id: "11505",
     title: "PINOCCHIO S1EP15",
@@ -13543,7 +13311,6 @@ const movies = [
     watchLink: "https://hgcloud.to/2ix8i52lbp3o",
     downloadLink: "https://www.mediafire.com/file/al6unfn9gs4f5t6/Pinnochio+Ep15+Hd.mp4/file"
   },
-
   {
     id: "11506",
     title: "PINOCCHIO S1EP16",
@@ -13558,7 +13325,6 @@ const movies = [
     watchLink: "https://hgcloud.to/bxe509xsq9ki",
     downloadLink: "https://www.mediafire.com/file/mb08h2v5lxnux7r/Pinnochio+Ep16+Hd.mp4/file"
   },
-
   {
     id: "11507",
     title: "PINOCCHIO S1EP17",
@@ -13573,7 +13339,6 @@ const movies = [
     watchLink: "https://hgcloud.to/hxn6ntx7hxxr",
     downloadLink: "https://www.mediafire.com/file/qf9ywdanfrwvghh/Pinnochio_Ep17_Hd.mp4/file"
   },
-
   {
     id: "11508",
     title: "PINOCCHIO S1EP18",
@@ -13588,7 +13353,6 @@ const movies = [
     watchLink: "https://hgcloud.to/7zdf1q1hjspj",
     downloadLink: "https://www.mediafire.com/file/1arg5bts2q0w5cz/Pinnochio_Ep18_Hd.mp4/file"
   },
-
   {
     id: "11509",
     title: "PINOCCHIO S1EP19",
@@ -13603,7 +13367,6 @@ const movies = [
     watchLink: "https://hgcloud.to/f72xfs2qha95",
     downloadLink: "https://www.mediafire.com/file/ue9p4ka14x2ltw8/Pinnochio_Ep19_Hd.mp4/file"
   },
-
   {
     id: "11510",
     title: "PINOCCHIO S1EP20",
@@ -13618,7 +13381,6 @@ const movies = [
     watchLink: "https://hgcloud.to/3gt74zwfhi7f",
     downloadLink: "https://www.mediafire.com/file/kvtuxxh3gju7k8c/Pinnochio+Ep20+Final+Hd.mp4/file"
   },
-
   {
     id: "11511",
     title: "SANTO S1EP1",
@@ -13633,7 +13395,6 @@ const movies = [
     watchLink: "https://hgcloud.to/davut9311t6h",
     downloadLink: "https://www.mediafire.com/file/bgy9onz94smr7cn/Santo_1.mp4/file"
   },
-
   {
     id: "11512",
     title: "SANTO S1EP2",
@@ -13648,7 +13409,6 @@ const movies = [
     watchLink: "https://hgcloud.to/xuaefonbzz2z",
     downloadLink: "https://www.mediafire.com/file/s2n9wyqri1g8raw/Santo_2.mp4/file"
   },
-
   {
     id: "11513",
     title: "SANTO S1EP3",
@@ -13663,7 +13423,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ny1zmk4ez9ef",
     downloadLink: "https://www.mediafire.com/file/vrdeygcc4agyz3q/Santo_3.mp4/file"
   },
-
   {
     id: "11514",
     title: "SANTO S1EP4",
@@ -13678,7 +13437,6 @@ const movies = [
     watchLink: "https://hgcloud.to/fomrgyccvwl1",
     downloadLink: "https://www.mediafire.com/file/2fas2lr600i7k21/Santo_4.mp4/file"
   },
-
   {
     id: "11515",
     title: "SANTO S1EP5",
@@ -13693,7 +13451,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ryh6pv6zw16c",
     downloadLink: "https://www.mediafire.com/file/azylq95yffwvx7t/Santo_5.mp4/file"
   },
-
   {
     id: "11516",
     title: "SANTO S1EP6",
@@ -13708,7 +13465,6 @@ const movies = [
     watchLink: "https://hgcloud.to/nyry46x003dn",
     downloadLink: "https://www.mediafire.com/file/92xu0rzdzkkbu61/Santo_6_Final.mp4/file"
   },
-
   {
     id: "11517",
     title: "SIX S1EP1",
@@ -13723,7 +13479,6 @@ const movies = [
     watchLink: "https://hgcloud.to/g81tj6niv3t5",
     downloadLink: "https://www.mediafire.com/file/aiu88c6jdyjkp85/Six_Ep1hd.mp4_2.mp4/file"
   },
-
   {
     id: "11518",
     title: "SIX S1EP2",
@@ -13738,7 +13493,6 @@ const movies = [
     watchLink: "https://hgcloud.to/w9dnd5biozx2",
     downloadLink: "https://www.mediafire.com/file/oaq64uheysy4ivo/Six_Ep2_Hd.mp4.mp4/file"
   },
-
   {
     id: "11519",
     title: "SIX S1EP3",
@@ -13753,7 +13507,6 @@ const movies = [
     watchLink: "https://hgcloud.to/vv8e880ok213",
     downloadLink: "https://www.mediafire.com/file/kz4in7ocpfbf4ek/Six_Ep3_Hd.mp4.mp4/file"
   },
-
   {
     id: "11520",
     title: "SIX S1EP4",
@@ -13768,7 +13521,6 @@ const movies = [
     watchLink: "https://hgcloud.to/m3u53yp5kc94",
     downloadLink: "https://www.mediafire.com/file/n7zy7k1a2hlvymq/Six+S01+Ep4+Hd.mp4/file"
   },
-
   {
     id: "11521",
     title: "SIX S1EP5",
@@ -13783,7 +13535,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ngt00ksod2zo",
     downloadLink: "https://www.mediafire.com/file/u1qe20mvi0yj2eh/Six+S01+Ep5+Hd.mp4/file"
   },
-
   {
     id: "11522",
     title: "SIX S1EP6",
@@ -13798,7 +13549,6 @@ const movies = [
     watchLink: "https://hgcloud.to/1obnkplp9tz3",
     downloadLink: "https://www.mediafire.com/file/eizqkjjxrk20lnk/Six+S01+Ep6+Hd.mp4/file"
   },
-
   {
     id: "11523",
     title: "SIX S1EP7",
@@ -13813,7 +13563,6 @@ const movies = [
     watchLink: "https://hgcloud.to/3ccn3yfo2nda",
     downloadLink: "https://www.mediafire.com/file/x6pltg02erruywq/Six+S01+Ep7+Hd.mp4/file"
   },
-
   {
     id: "11524",
     title: "SIX S1EP8",
@@ -13828,7 +13577,6 @@ const movies = [
     watchLink: "https://hgcloud.to/13xrddutq8j1",
     downloadLink: "https://www.mediafire.com/file/k1g9hongv8rypew/Six+S1+Ep8+Final+Hd.mp4/file"
   },
-
   {
     id: "11525",
     title: "GAME OF THRONES S7EP1",
@@ -13843,7 +13591,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/abs6ny9q4hsd2c3/Game+Of+Throne+S7+Ep1+Hd.mp4/file"
   },
-
   {
     id: "11526",
     title: "GAME OF THRONES S7EP2",
@@ -13858,7 +13605,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/6kr9pfimdubjs4c/Game+Of+Throne+S7+Ep2.mp4/file"
   },
-
   {
     id: "11527",
     title: "GAME OF THRONES S7EP3",
@@ -13873,7 +13619,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/qi168f2o3e6l5tc/Game+Of+Throne+S7+Ep3.mp4/file"
   },
-
   {
     id: "11528",
     title: "GAME OF THRONES S7EP4",
@@ -13888,7 +13633,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/z6jk2zkf8vx1zxt/Game+Of+Throne+S7+Ep4.mp4/file"
   },
-
   {
     id: "11529",
     title: "GAME OF THRONES S7EP5",
@@ -13903,7 +13647,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/mp3qc932mc6o4i4/Game+Of+Thrones+S7ep05.mp4/file"
   },
-
   {
     id: "11530",
     title: "GAME OF THRONES S7EP6",
@@ -13918,7 +13661,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/t06l08td15ol017/Game+Of+Throne+S7+Ep6.mp4/file"
   },
-
   {
     id: "11531",
     title: "GAME OF THRONES S7EP7",
@@ -13933,7 +13675,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/96u2r873vty9hc0/Game+Of+Throne+S7+Ep7+Final.mp4/file"
   },
-
   {
     id: "11532",
     title: "GAME OF THRONES S8EP1",
@@ -13948,7 +13689,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/dubh7k94wp2wmrg/Game_Of_Throne_S8_Ep1_Hd.mp4/file"
   },
-
   {
     id: "11533",
     title: "GAME OF THRONES S8EP2",
@@ -13963,7 +13703,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/l2etttojuve37ap/Game_Of_Throne_S8_Ep2.mp4/file"
   },
-
   {
     id: "11534",
     title: "GAME OF THRONES S8EP3",
@@ -13978,7 +13717,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/nad286fj7tpfycb/Game_Of_Throne_S8_Ep_3.mp4/file"
   },
-
   {
     id: "11535",
     title: "GAME OF THRONES S8EP4",
@@ -13993,7 +13731,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/qndiyx9l38cr5rh/Game_Of_Throne_S8_Ep4.mp4/file"
   },
-
   {
     id: "11536",
     title: "GAME OF THRONES S8EP5",
@@ -14008,7 +13745,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/egkkk1vse50rba4/Game_Of_Throne_S8_Ep5.mp4/file"
   },
-
   {
     id: "11537",
     title: "GAME OF THRONES S8EP6",
@@ -14023,7 +13759,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/ngr6luiqbtgdlsw/Game_Of_Throne_S8_Final.mp4/file"
   },
-
   {
     id: "11538",
     title: "GAME OF THRONES S6EP1",
@@ -14038,7 +13773,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/wd9x81benpxommp/Game_Of_Throne_S6_Ep1.mp4/file"
   },
-
   {
     id: "11539",
     title: "GAME OF THRONES S6EP2",
@@ -14053,7 +13787,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/d7ulnku1sd91c5a/Game_Of_Throne_S6_Ep2.mp4/file"
   },
-
   {
     id: "11540",
     title: "GAME OF THRONES S6EP3",
@@ -14068,7 +13801,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/nrjpf8c0y466d10/Game_Of_Throne_S6_Ep3.mp4/file"
   },
-
   {
     id: "11541",
     title: "GAME OF THRONES S6EP4",
@@ -14083,7 +13815,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/80fctm43imjncvu/Game_Of_Throne_S6_Ep4.mp4/file"
   },
-
   {
     id: "11542",
     title: "GAME OF THRONES S6EP5",
@@ -14098,7 +13829,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/9cihjv00m2tuvhx/Game_Of_Throne_S6_Ep5.mp4/file"
   },
-
   {
     id: "11543",
     title: "GAME OF THRONES S6EP6",
@@ -14113,7 +13843,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/myorslpighngrwe/Game_Of_Throne_S6_Ep6.mp4/file"
   },
-
   {
     id: "11544",
     title: "GAME OF THRONES S6EP7",
@@ -14128,7 +13857,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/s4p20s5qjcvi9ek/Game_Of_Throne_S6_Ep7.mp4/file"
   },
-
   {
     id: "11545",
     title: "GAME OF THRONES S6EP8",
@@ -14143,7 +13871,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/saqitnol1oh3a94/Game_Of_Throne_S6_Ep8.mp4/file"
   },
-
   {
     id: "11546",
     title: "GAME OF THRONES S6EP9",
@@ -14158,7 +13885,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/7qdoh22hywav5oq/Game_Of_Throne_S6_Ep9.mp4/file"
   },
-
   {
     id: "11547",
     title: "GAME OF THRONES S6EP10",
@@ -14173,7 +13899,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/2196hvyobjugjkj/Game_Of_Throne_S6_Ep10_Final.mp4/file"
   },
-
   {
     id: "11556",
     title: "SMALLVILLE SEASON 1 S1EP1",
@@ -14188,7 +13913,6 @@ const movies = [
     watchLink: "https://hgcloud.to/baaze3gxsg9e",
     downloadLink: "https://www.mediafire.com/file/z83vd3fuldl5mkd/Smallville_S01_Ep1_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11557",
     title: "SMALLVILLE SEASON 1 S1EP2",
@@ -14203,7 +13927,6 @@ const movies = [
     watchLink: "https://hgcloud.to/umysrnz7s084",
     downloadLink: "https://www.mediafire.com/file/v035jahahrbzl2g/Smallville_S01_Ep2_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11558",
     title: "SMALLVILLE SEASON 1 S1EP3",
@@ -14218,7 +13941,6 @@ const movies = [
     watchLink: "https://hgcloud.to/740sifhu7fvn",
     downloadLink: "https://www.mediafire.com/file/0klgqdbjmhmxxqp/Smallville_S01_Ep3_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11559",
     title: "SMALLVILLE SEASON 1 S1EP4",
@@ -14233,7 +13955,6 @@ const movies = [
     watchLink: "https://hgcloud.to/qpba6h30bb70",
     downloadLink: "https://www.mediafire.com/file/4exm91tzkqjy5y2/Smallville_S01_Ep4_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11560",
     title: "SMALLVILLE SEASON 1 S1EP5",
@@ -14248,7 +13969,6 @@ const movies = [
     watchLink: "https://hgcloud.to/cg0q6iaoivl9",
     downloadLink: "https://www.mediafire.com/file/t9hd290m8fmc5mu/Smallville_S01_Ep5_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11561",
     title: "SMALLVILLE SEASON 1 S1EP6",
@@ -14263,7 +13983,6 @@ const movies = [
     watchLink: "https://hgcloud.to/4jcf7sq3mtpi",
     downloadLink: "https://www.mediafire.com/file/ep8eai0kwm80zw1/Smallville_S01_Ep6_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11562",
     title: "SMALLVILLE SEASON 1 S1EP7",
@@ -14278,7 +13997,6 @@ const movies = [
     watchLink: "https://hgcloud.to/qwubsroho1o9",
     downloadLink: "https://www.mediafire.com/file/dadw57zz1nsmlxg/Smallville_S01_Ep7_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11563",
     title: "SMALLVILLE SEASON 1 S1EP8",
@@ -14293,7 +14011,6 @@ const movies = [
     watchLink: "https://hgcloud.to/5zni6jq5rhai",
     downloadLink: "https://www.mediafire.com/file/zzk6qjx140v3i1j/Smallville_S01_Ep8_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11564",
     title: "SMALLVILLE SEASON 1 S1EP9",
@@ -14308,7 +14025,6 @@ const movies = [
     watchLink: "https://hgcloud.to/bnkt2kdamgb9",
     downloadLink: "https://www.mediafire.com/file/ygxdws7gnlagrvg/Smallville_S01_Ep9_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11565",
     title: "SMALLVILLE SEASON 1 S1EP10",
@@ -14323,7 +14039,6 @@ const movies = [
     watchLink: "https://hgcloud.to/yqdl9xemr281",
     downloadLink: "https://www.mediafire.com/file/fig54f06rgh7tuu/Smallville_S01_Ep10_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11566",
     title: "SMALLVILLE SEASON 1 S1EP11",
@@ -14338,7 +14053,6 @@ const movies = [
     watchLink: "https://hgcloud.to/fuctrzl0hbvl",
     downloadLink: "https://www.mediafire.com/file/4pa2qkz6vtiaf8w/Smallville_S01_Ep11_Mp4.mp4/file"
   },
-
   {
     id: "11567",
     title: "SMALLVILLE SEASON 1 S1EP12",
@@ -14353,7 +14067,6 @@ const movies = [
     watchLink: "https://hgcloud.to/4j85hy1jlkji",
     downloadLink: "https://www.mediafire.com/file/y7qkur4lxshatbs/Smallville_S01_Ep12_Mp4.mp4/file"
   },
-
   {
     id: "11568",
     title: "SMALLVILLE SEASON 1 S1EP13",
@@ -14368,7 +14081,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ii7be38k3z7q",
     downloadLink: "https://www.mediafire.com/file/jjhqxi6wyidnds7/Smallville_S01_Ep13_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11569",
     title: "SMALLVILLE SEASON 1 S1EP14",
@@ -14383,7 +14095,6 @@ const movies = [
     watchLink: "https://hgcloud.to/cvt3odjxki6b",
     downloadLink: "https://www.mediafire.com/file/yxhw6gb20whwcm3/Smallville_S01_Ep14__Hd_Mp4.mp4/file"
   },
-
   {
     id: "11570",
     title: "SMALLVILLE SEASON 1 S1EP15",
@@ -14398,7 +14109,6 @@ const movies = [
     watchLink: "https://hgcloud.to/xst2t7zzfuzx",
     downloadLink: "https://www.mediafire.com/file/fvlw6lf1t7dm6ub/Smallville_S01_Ep15_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11571",
     title: "SMALLVILLE SEASON 1 S1EP16",
@@ -14413,7 +14123,6 @@ const movies = [
     watchLink: "https://hgcloud.to/y9mu1s36p6n3",
     downloadLink: "https://www.mediafire.com/file/a6a7ttw9ceb2onv/Smallville_S1_Ep16_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11572",
     title: "SMALLVILLE SEASON 1 S1EP17",
@@ -14428,7 +14137,6 @@ const movies = [
     watchLink: "https://hgcloud.to/kp2hhm6zbmj6",
     downloadLink: "https://www.mediafire.com/file/bgfk807p2ngzpvi/Smallville_S01_Ep17_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11573",
     title: "SMALLVILLE SEASON 1 S1EP18",
@@ -14443,7 +14151,6 @@ const movies = [
     watchLink: "https://hgcloud.to/d1xhpzt4eyg3",
     downloadLink: "https://www.mediafire.com/file/whsja7i6dztjov9/Smallville_S01_Ep18_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11574",
     title: "THE VAMPIRE DIARIES S1EP1",
@@ -14458,7 +14165,6 @@ const movies = [
     watchLink: "https://hgcloud.to/g8tsb67m08hi",
     downloadLink: "https://www.mediafire.com/file/zk1v497hy8rn2fl/Vampire+dieries+S1+Ep1.mp4/file"
   },
-
   {
     id: "11575",
     title: "THE VAMPIRE DIARIES S1EP2",
@@ -14473,7 +14179,6 @@ const movies = [
     watchLink: "https://hgcloud.to/y3yjyg24gwj7",
     downloadLink: "https://www.mediafire.com/file/7tst43wf21b9x3l/Vampire+dieries+S1+Ep2.mp4/file"
   },
-
   {
     id: "11576",
     title: "THE VAMPIRE DIARIES S1EP3",
@@ -14488,7 +14193,6 @@ const movies = [
     watchLink: "https://hgcloud.to/3rpdfkkft1x6",
     downloadLink: "https://www.mediafire.com/file/wax2gn3o9042xxc/Vampire+dierlies+S1+Ep3.mp4/file"
   },
-
   {
     id: "11577",
     title: "THE VAMPIRE DIARIES S1EP4",
@@ -14503,7 +14207,6 @@ const movies = [
     watchLink: "https://hgcloud.to/6fw0u5h0ua2i",
     downloadLink: "https://www.mediafire.com/file/vmvp68t6awihn5o/Vampire_dierlies_S1_Ep4.mp4/file"
   },
-
   {
     id: "11578",
     title: "THE VAMPIRE DIARIES S1EP5",
@@ -14518,7 +14221,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ckwrpifks1fg",
     downloadLink: "https://www.mediafire.com/file/62pcqxljo7ei43s/Vampire_dierlies_S1_Ep5.mp4/file"
   },
-
   {
     id: "11579",
     title: "THE VAMPIRE DIARIES S1EP6",
@@ -14533,7 +14235,6 @@ const movies = [
     watchLink: "https://hgcloud.to/0v4qbh41lagi",
     downloadLink: "https://www.mediafire.com/file/1ox30iu2elyi4ry/Vampire_dierlies_S1_Ep6.mp4/file"
   },
-
   {
     id: "11580",
     title: "THE VAMPIRE DIARIES S1EP7",
@@ -14548,7 +14249,6 @@ const movies = [
     watchLink: "https://hgcloud.to/02jqkxscsf5i",
     downloadLink: "https://www.mediafire.com/file/1t9gg4pqggfplq0/Vampire_dierlies_S1_Ep7.mp4/file"
   },
-
   {
     id: "11581",
     title: "THE VAMPIRE DIARIES S1EP8",
@@ -14563,7 +14263,6 @@ const movies = [
     watchLink: "https://hgcloud.to/5xju8bi25gkn",
     downloadLink: "https://www.mediafire.com/file/3jwr33uqxgaa2gp/Vampire_dierlies_S1_Ep8.mp4/file"
   },
-
   {
     id: "11582",
     title: "THE VAMPIRE DIARIES S1EP9",
@@ -14578,7 +14277,6 @@ const movies = [
     watchLink: "https://hgcloud.to/xa66m2bkxm0i",
     downloadLink: "https://www.mediafire.com/file/hdqhtg5r3nyrdk7/Vampire_dierlies_S1_Ep9.mp4/file"
   },
-
   {
     id: "11583",
     title: "THE VAMPIRE DIARIES S1EP10",
@@ -14593,7 +14291,6 @@ const movies = [
     watchLink: "https://hgcloud.to/92tpv2t0fjiw",
     downloadLink: "https://www.mediafire.com/file/bcjb3i3w59h08y5/Vampire_dierlies_S1_Ep10.mp4/file"
   },
-
   {
     id: "11584",
     title: "THE VAMPIRE DIARIES S1EP11",
@@ -14608,7 +14305,6 @@ const movies = [
     watchLink: "https://hgcloud.to/vb9esyrzeu9c",
     downloadLink: "https://www.mediafire.com/file/e1t4o4ydptzmgyg/Vampire_dierlies_S1_Ep11.mp4/file"
   },
-
   {
     id: "11585",
     title: "THE VAMPIRE DIARIES S1EP12",
@@ -14623,7 +14319,6 @@ const movies = [
     watchLink: "https://hgcloud.to/yi6mn7ehzk5y",
     downloadLink: "https://www.mediafire.com/file/bghts17mw5a2i46/Vampire_dierlies_S1_Ep12.mp4/file"
   },
-
   {
     id: "11586",
     title: "THE VAMPIRE DIARIES S1EP13",
@@ -14638,7 +14333,6 @@ const movies = [
     watchLink: "https://hgcloud.to/dhpbseqk6bhf",
     downloadLink: "https://www.mediafire.com/file/s2lxesnilo1y0d4/Vampire_dierlies_S1_Ep13.mp4/file"
   },
-
   {
     id: "11587",
     title: "THE VAMPIRE DIARIES S1EP14",
@@ -14653,7 +14347,6 @@ const movies = [
     watchLink: "https://hgcloud.to/1tve01fw02ow",
     downloadLink: "https://www.mediafire.com/file/vg05q32690f6tbl/Vampire_dierlies_S1_Ep14.mp4/file"
   },
-
   {
     id: "11588",
     title: "THE VAMPIRE DIARIES S1EP15",
@@ -14668,7 +14361,6 @@ const movies = [
     watchLink: "https://hgcloud.to/quw94z494cqn",
     downloadLink: "https://www.mediafire.com/file/1y24b487m70wr0h/Vampire_dierlies_S1_Ep15.mp4/file"
   },
-
   {
     id: "11589",
     title: "THE VAMPIRE DIARIES S1EP16",
@@ -14683,7 +14375,6 @@ const movies = [
     watchLink: "https://hgcloud.to/x3021uyhumtv",
     downloadLink: "https://www.mediafire.com/file/0pczq7rjdgs4fu4/Vampire_dierlies_S1_Ep16.mp4/file"
   },
-
   {
     id: "11590",
     title: "THE VAMPIRE DIARIES S1EP17",
@@ -14698,7 +14389,6 @@ const movies = [
     watchLink: "https://hgcloud.to/l6nmcvhh6uev",
     downloadLink: "https://www.mediafire.com/file/p3q0iodc9yj5ht4/Vampire_dierlies_S1_Ep17.mp4/file"
   },
-
   {
     id: "11591",
     title: "THE VAMPIRE DIARIES S1EP18",
@@ -14713,7 +14403,6 @@ const movies = [
     watchLink: "https://hgcloud.to/fwqr1g9h14tf",
     downloadLink: "https://www.mediafire.com/file/andiqgvuo6mqfor/Vampire_dierlies_S1_Ep18.mp4/file"
   },
-
   {
     id: "11592",
     title: "THE VAMPIRE DIARIES S1EP19",
@@ -14728,7 +14417,6 @@ const movies = [
     watchLink: "https://hgcloud.to/bvqco48iabod",
     downloadLink: "https://www.mediafire.com/file/fsvfdl7n79xb8ay/Vampire+deirlies+S1+Ep19.mp4/file"
   },
-
   {
     id: "11593",
     title: "THE VAMPIRE DIARIES S1EP20",
@@ -14743,7 +14431,6 @@ const movies = [
     watchLink: "https://hgcloud.to/6ggjj57e75cj",
     downloadLink: "https://www.mediafire.com/file/oir4s4euxhhhxoh/Vampire_deirlies_S1_Ep20.mp4/file"
   },
-
   {
     id: "11594",
     title: "THE VAMPIRE DIARIES S1EP21",
@@ -14758,7 +14445,6 @@ const movies = [
     watchLink: "https://hgcloud.to/po4u47z97fl7",
     downloadLink: "https://www.mediafire.com/file/mtph91nhkc7ezx0/Vampire_Dierlies_S1_Ep21.mp4/file"
   },
-
   {
     id: "11595",
     title: "THE VAMPIRE DIARIES S1EP22",
@@ -14773,9 +14459,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ikxmqz40hgvd",
     downloadLink: "https://www.mediafire.com/file/53y00v2cqbgpzxi/Vampire_dieries_S1_Ep22.mp4/file"
   },
-
-  
-
   {
     id: "11601",
     title: "CHILDREN OF SISTERS S1EP1",
@@ -14790,7 +14473,6 @@ const movies = [
     watchLink: "",
     downloadLink: "https://www.mediafire.com/file/lbpj685ilv7cbaw/Children+Of+Sister+Ep+S01e01.mp4/file"
   },
-
   {
     id: "11602",
     title: "CHILDREN OF SISTERS S1EP2",
@@ -14805,7 +14487,6 @@ const movies = [
     watchLink: "https://hgcloud.to/w9vmc35v3z0l",
     downloadLink: "https://www.mediafire.com/file/nqqxxi74e72cvz2/Children_Of_Sister_Ep_S01e02.mp4/file"
   },
-
   {
     id: "11603",
     title: "CHILDREN OF SISTERS S1EP3A",
@@ -14820,7 +14501,6 @@ const movies = [
     watchLink: "https://hgcloud.to/tnvneyz2okjg",
     downloadLink: "https://www.mediafire.com/file/o4khlg7hi4xt8pl/Children_Of_Sister_Ep_S01e03a.mp4/file"
   },
-
   {
     id: "11604",
     title: "CHILDREN OF SISTERS S1EP3B",
@@ -14835,7 +14515,6 @@ const movies = [
     watchLink: "https://hgcloud.to/og5s73wvf58v",
     downloadLink: "https://www.mediafire.com/file/ib2qjl4v7oj4co7/Children_Of_Sister_Ep_S01e03b.mp4/file"
   },
-
   {
     id: "11605",
     title: "CHILDREN OF SISTERS S1EP4",
@@ -14850,7 +14529,6 @@ const movies = [
     watchLink: "https://hgcloud.to/adgvb44ouo6o",
     downloadLink: "https://www.mediafire.com/file/cfzn1owyu6nm2po/Children_Of_Sister_Ep_S01e04.mp4/file"
   },
-
   {
     id: "11606",
     title: "CHILDREN OF SISTERS S1EP5",
@@ -14865,7 +14543,6 @@ const movies = [
     watchLink: "https://hgcloud.to/o748dih0c581",
     downloadLink: "https://www.mediafire.com/file/fkvtzb3jy3cxluw/Children_Of_Sister_Ep_S01e05.mp4/file"
   },
-
   {
     id: "11607",
     title: "CHILDREN OF SISTERS S1EP6",
@@ -14880,7 +14557,6 @@ const movies = [
     watchLink: "https://hgcloud.to/dqmz86cz5lus",
     downloadLink: "https://www.mediafire.com/file/pp438s6cjip2z4j/Children_Of_Sister_Ep_S01e06.mp4/file"
   },
-
   {
     id: "11608",
     title: "CHILDREN OF SISTERS S1EP7",
@@ -14895,7 +14571,6 @@ const movies = [
     watchLink: "https://hgcloud.to/pbzav3uv5vpk",
     downloadLink: "https://www.mediafire.com/file/lg8zmyxnm7rkshz/Children_Of_Sister_Ep_S01e07.mp4/file"
   },
-
   {
     id: "11609",
     title: "CHILDREN OF SISTERS S1EP8",
@@ -14910,7 +14585,6 @@ const movies = [
     watchLink: "https://hgcloud.to/shainkg6poso",
     downloadLink: "https://www.mediafire.com/file/s47mu5ysmshwdzz/Children_Of_Sister_Ep_S01e08.mp4/file"
   },
-
   {
     id: "11610",
     title: "CHILDREN OF SISTERS S1EP9",
@@ -14925,7 +14599,6 @@ const movies = [
     watchLink: "https://hgcloud.to/wkcz3bv6twx8",
     downloadLink: "https://www.mediafire.com/file/19pmdhjiw7yncod/Children_Of_Sister_Ep_S01e09.mp4/file"
   },
-
   {
     id: "11611",
     title: "CHILDREN OF SISTERS S1EP10",
@@ -14940,7 +14613,6 @@ const movies = [
     watchLink: "https://hgcloud.to/bucq9zz6jbe4",
     downloadLink: "https://www.mediafire.com/file/t44hpzhguiopduj/Children_Of_Sister_Ep_S01e10.mp4/file"
   },
-
   {
     id: "11612",
     title: "CHILDREN OF SISTERS S1EP11",
@@ -14955,7 +14627,6 @@ const movies = [
     watchLink: "https://hgcloud.to/9pz4ukgpy51i",
     downloadLink: "https://www.mediafire.com/file/iadg6td81xj5bzw/Children_Of_Sisters_S01e11.mp4/file"
   },
-
   {
     id: "11613",
     title: "CHILDREN OF SISTERS S1EP12",
@@ -14970,7 +14641,6 @@ const movies = [
     watchLink: "https://hgcloud.to/9k2t6qkxwyj2",
     downloadLink: "https://www.mediafire.com/file/ol8e24pv3cobrxy/Children_Of_Sisters_S01e12..mp4/file"
   },
-
   {
     id: "11614",
     title: "CHILDREN OF SISTERS S1EP13",
@@ -14985,7 +14655,6 @@ const movies = [
     watchLink: "https://hgcloud.to/3h3z0vqfpyo4",
     downloadLink: "https://www.mediafire.com/file/ufd1hp6tzs3vi5r/Children_Of_Sisters_S01e13.mp4/file"
   },
-
   {
     id: "11615",
     title: "CHILDREN OF SISTERS S1EP14",
@@ -15000,7 +14669,6 @@ const movies = [
     watchLink: "https://hgcloud.to/9hr3a1w7n9jf",
     downloadLink: "https://www.mediafire.com/file/b54774ba3lokc7e/Children_Of_Sisters_S01e14.mp4/file"
   },
-
   {
     id: "11616",
     title: "CHILDREN OF SISTERS S1EP15",
@@ -15015,7 +14683,6 @@ const movies = [
     watchLink: "https://hgcloud.to/y7mhya839r60",
     downloadLink: "https://www.mediafire.com/file/ylrx5x1jpf4wm88/Children_Of_Sister_S01e15.mp4/file"
   },
-
   {
     id: "11617",
     title: "CHILDREN OF SISTERS S1EP16",
@@ -15030,7 +14697,6 @@ const movies = [
     watchLink: "https://hgcloud.to/hfk5swaklzc3",
     downloadLink: "https://www.mediafire.com/file/ttgphnvezyj54l7/Children+Of+Sister+S01e16.mp4/file"
   },
-
   {
     id: "11618",
     title: "CHILDREN OF SISTERS S1EP17",
@@ -15045,7 +14711,6 @@ const movies = [
     watchLink: "https://hgcloud.to/qdxtzqscgksq",
     downloadLink: "https://www.mediafire.com/file/ysvigqba21ud9lp/Children+Of+Sister+S01e17.mp4/file"
   },
-
   {
     id: "11619",
     title: "CHILDREN OF SISTERS S1EP18",
@@ -15060,7 +14725,6 @@ const movies = [
     watchLink: "https://hgcloud.to/oq34evuaqvb4",
     downloadLink: "https://www.mediafire.com/file/8xv6najdmb1jta7/Children+Of+Sister+S01e18.mp4/file"
   },
-
   {
     id: "11620",
     title: "CHILDREN OF SISTERS S1EP19",
@@ -15075,7 +14739,6 @@ const movies = [
     watchLink: "https://hgcloud.to/yj4yopowrpt3",
     downloadLink: "https://www.mediafire.com/file/s9tzs0bt8iqm6ek/Children+Of+Sister+S01e19.mp4/file"
   },
-
   {
     id: "11621",
     title: "CHILDREN OF SISTERS S1EP20",
@@ -15090,7 +14753,6 @@ const movies = [
     watchLink: "https://hgcloud.to/fy6g5gtjji97",
     downloadLink: "https://www.mediafire.com/file/osczmazcsbuim4k/Children+Of+Sister+S01e20.mp4/file"
   },
-
   {
     id: "11622",
     title: "CHILDREN OF SISTERS S1EP21",
@@ -15105,7 +14767,6 @@ const movies = [
     watchLink: "https://hgcloud.to/xougx795ikfp",
     downloadLink: "https://www.mediafire.com/file/in848o9m1r1lw12/Children_Of_Sister_Ep_S01e21.mp4/file"
   },
-
   {
     id: "11623",
     title: "CHILDREN OF SISTERS S1EP22",
@@ -15120,7 +14781,6 @@ const movies = [
     watchLink: "https://hgcloud.to/k8ywdta1ze8n",
     downloadLink: "https://www.mediafire.com/file/ipbr5w9lzu3wo9b/Children_Of_Sister_Ep_S01e22.mp4/file"
   },
-
   {
     id: "11624",
     title: "CHILDREN OF SISTERS S1EP23",
@@ -15135,7 +14795,6 @@ const movies = [
     watchLink: "https://hgcloud.to/nxkc83cxpjwl",
     downloadLink: "https://www.mediafire.com/file/hj87th46qy0p7hb/Children_Of_Sister_Ep_S01e23.mp4/file"
   },
-
   {
     id: "11625",
     title: "CHILDREN OF SISTERS S1EP24",
@@ -15150,7 +14809,6 @@ const movies = [
     watchLink: "https://hgcloud.to/kfphbwnp917b",
     downloadLink: "https://www.mediafire.com/file/kfnhqu66x4hmu42/Children_Of_Sister_Ep_S01e24.mp4/file"
   },
-
   {
     id: "11626",
     title: "CHILDREN OF SISTERS S1EP25",
@@ -15165,7 +14823,6 @@ const movies = [
     watchLink: "https://hgcloud.to/c9bwgpv5wuz8",
     downloadLink: "https://www.mediafire.com/file/mfsq48a6evtvmdw/Children_Of_Sister_Ep_S01e25.mp4/file"
   },
-
   {
     id: "11627",
     title: "CHILDREN OF SISTERS S1EP26",
@@ -15180,7 +14837,6 @@ const movies = [
     watchLink: "https://hgcloud.to/jsujcp112ne7",
     downloadLink: "https://www.mediafire.com/file/eoyksa41755rtsq/Children_Of_Sister_Ep_S01e26.mp4/file"
   },
-
   {
     id: "11628",
     title: "CHILDREN OF SISTERS S1EP27",
@@ -15195,7 +14851,6 @@ const movies = [
     watchLink: "https://hgcloud.to/pudw54mqxxyu",
     downloadLink: "https://www.mediafire.com/file/4srkxhqpr6lrboh/Children_Of_Sister_Ep_S01e27.mp4/file"
   },
-
   {
     id: "11629",
     title: "CHILDREN OF SISTERS S1EP28",
@@ -15210,7 +14865,6 @@ const movies = [
     watchLink: "https://hgcloud.to/4py5wtm67w8e",
     downloadLink: "https://www.mediafire.com/file/pzn1jwjgxf0vxdm/Children_Of_Sister_Ep_S01e28.mp4/file"
   },
-
   {
     id: "11630",
     title: "CHILDREN OF SISTERS S1EP29",
@@ -15225,7 +14879,6 @@ const movies = [
     watchLink: "https://hgcloud.to/6ymy60oztukg",
     downloadLink: "https://www.mediafire.com/file/m5y5ery2rw3tbop/Children_Of_Sister_Ep_S01e29.mp4/file"
   },
-
   {
     id: "11631",
     title: "CHILDREN OF SISTERS S1EP30",
@@ -15240,7 +14893,6 @@ const movies = [
     watchLink: "https://hgcloud.to/jt1p71nuyp64",
     downloadLink: "https://www.mediafire.com/file/6hnkgun91418a5r/Children_Of_Sister_S01e30.mp4/file"
   },
-
   {
     id: "11632",
     title: "CHILDREN OF SISTERS S1EP31",
@@ -15255,7 +14907,6 @@ const movies = [
     watchLink: "https://hgcloud.to/v770hymaqwhj",
     downloadLink: "https://www.mediafire.com/file/grh5m889218miv4/Children_Of_Sister_Ep_S01e31.mp4/file"
   },
-
   {
     id: "11633",
     title: "CHILDREN OF SISTERS S1EP32",
@@ -15270,7 +14921,6 @@ const movies = [
     watchLink: "https://hgcloud.to/wvs01hziyq4w",
     downloadLink: "https://www.mediafire.com/file/op5j2hfqg1dceal/Children_Of_Sister_S01e32.mp4/file"
   },
-
   {
     id: "11634",
     title: "CHILDREN OF SISTERS S1EP33",
@@ -15285,7 +14935,6 @@ const movies = [
     watchLink: "https://hgcloud.to/oyt1ltqnya8a",
     downloadLink: "https://www.mediafire.com/file/mndmn52p8j8tdu7/Children_Of_Sister_S01e33.mp4/file"
   },
-
   {
     id: "11635",
     title: "CHILDREN OF SISTERS S1EP34",
@@ -15300,7 +14949,6 @@ const movies = [
     watchLink: "https://hgcloud.to/58xzhwim5ne6",
     downloadLink: "https://www.mediafire.com/file/ukz3z3scyoo5h09/Children_Of_Sister_S01e34.mp4/file"
   },
-
   {
     id: "11636",
     title: "CHILDREN OF SISTERS S1EP35",
@@ -15315,7 +14963,6 @@ const movies = [
     watchLink: "https://hgcloud.to/s85jhq1tnj9f",
     downloadLink: "https://www.mediafire.com/file/hu7fu4o4co3ww37/Children_Of_Sister_S01e35.mp4/file"
   },
-
   {
     id: "11637",
     title: "CHILDREN OF SISTERS S1EP36",
@@ -15330,7 +14977,6 @@ const movies = [
     watchLink: "https://hgcloud.to/8g5tozn3leau",
     downloadLink: "https://www.mediafire.com/file/d9e58kzuz2h8jnh/Children_Of_Sister_S01e36.mp4/file"
   },
-
   {
     id: "11638",
     title: "CHILDREN OF SISTERS S1EP37",
@@ -15345,7 +14991,6 @@ const movies = [
     watchLink: "https://hgcloud.to/sz493rngx4bw",
     downloadLink: "https://www.mediafire.com/file/hu4vmn19qm95qds/Children_Of_Sister_S01e37.mp4/file"
   },
-
   {
     id: "11639",
     title: "CHILDREN OF SISTERS S1EP38",
@@ -15360,7 +15005,6 @@ const movies = [
     watchLink: "https://hgcloud.to/yhdyz6sz47be",
     downloadLink: "https://www.mediafire.com/file/jabwz61u1424rgs/Children_Of_Sister_S01e38.mp4/file"
   },
-
   {
     id: "11640",
     title: "CHILDREN OF SISTERS S1EP39",
@@ -15375,7 +15019,6 @@ const movies = [
     watchLink: "https://hgcloud.to/1jye7lyx9tr9",
     downloadLink: "https://www.mediafire.com/file/3cbdh8zmd2123bw/Children_Of_Sister_S01e39.mp4/file"
   },
-
   {
     id: "11641",
     title: "CHILDREN OF SISTERS S1EP40",
@@ -15390,7 +15033,6 @@ const movies = [
     watchLink: "https://hgcloud.to/fbi5z2el72b0",
     downloadLink: "https://www.mediafire.com/file/y28k5jyswrlaol8/Children_Of_Sister_S01e40.mp4/file"
   },
-
   {
     id: "11642",
     title: "CHILDREN OF SISTERS S1EP41 FINAL",
@@ -15405,9 +15047,6 @@ const movies = [
     watchLink: "https://hgcloud.to/5cfzxu7runpl",
     downloadLink: "https://www.mediafire.com/file/10r478opep87ykm/Children_Of_Sister_S01e41.mp4/file"
   },
-
-  
-
   {
     id: "11643",
     title: "TUNNEL S1EP1",
@@ -15422,7 +15061,6 @@ const movies = [
     watchLink: "https://hgcloud.to/f2te0h7xrikg",
     downloadLink: "https://www.mediafire.com/file/3xlkvxvdofemonq/E01+Tunnel.mp4/file"
   },
-
   {
     id: "11644",
     title: "TUNNEL S1EP2",
@@ -15437,7 +15075,6 @@ const movies = [
     watchLink: "https://hgcloud.to/gidn4gvap7b4",
     downloadLink: "https://www.mediafire.com/file/511mls7muhevrdf/E02+Tunnel.mp4/file"
   },
-
   {
     id: "11645",
     title: "TUNNEL S1EP3",
@@ -15452,7 +15089,6 @@ const movies = [
     watchLink: "https://hgcloud.to/f1hcerzcfp1i",
     downloadLink: "https://www.mediafire.com/file/i1p05lgnxa660tu/Tunnel_Ep3_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11646",
     title: "TUNNEL S1EP4",
@@ -15467,7 +15103,6 @@ const movies = [
     watchLink: "https://hgcloud.to/s9pzsdomdhq2",
     downloadLink: "https://www.mediafire.com/file/602agd8vgrhkcy7/Tunnel+Ep4+Hd+Mp4.mp4/file"
   },
-
   {
     id: "11647",
     title: "TUNNEL S1EP5",
@@ -15482,7 +15117,6 @@ const movies = [
     watchLink: "https://hgcloud.to/oljlrk6bv2zh",
     downloadLink: "https://www.mediafire.com/file/l2rsoi4uq2vr4r0/Tunnel_Ep5_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11648",
     title: "TUNNEL S1EP6",
@@ -15497,7 +15131,6 @@ const movies = [
     watchLink: "https://hgcloud.to/illqin6wu2pg",
     downloadLink: "https://www.mediafire.com/file/m0on6svl7slteh3/Tunnel_Ep6_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11649",
     title: "TUNNEL S1EP7",
@@ -15512,7 +15145,6 @@ const movies = [
     watchLink: "https://hgcloud.to/b9nkdw92p6q1",
     downloadLink: "https://www.mediafire.com/file/wlb2q11ovaht709/Tunnel_Ep7_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11650",
     title: "TUNNEL S1EP8",
@@ -15527,7 +15159,6 @@ const movies = [
     watchLink: "https://hgcloud.to/a6751dpl1hl3",
     downloadLink: "https://www.mediafire.com/file/p7x0d7fwgtbsrb2/Tunnel_Ep8_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11651",
     title: "TUNNEL S1EP9",
@@ -15542,7 +15173,6 @@ const movies = [
     watchLink: "https://hgcloud.to/48lrjb2faikl",
     downloadLink: "https://www.mediafire.com/file/7mimk4otzsmsqxs/Tunnel_Ep9_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11652",
     title: "TUNNEL S1EP10",
@@ -15557,7 +15187,6 @@ const movies = [
     watchLink: "https://hgcloud.to/jrb3hjkqpnjs",
     downloadLink: "https://www.mediafire.com/file/kzboprprodykftg/Tunnel_Ep10_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11653",
     title: "TUNNEL S1EP11",
@@ -15572,7 +15201,6 @@ const movies = [
     watchLink: "https://hgcloud.to/c17d3id8sc6y",
     downloadLink: "https://www.mediafire.com/file/mvhdl1m9bm8iuwv/Tunnel_Ep11_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11654",
     title: "TUNNEL S1EP12",
@@ -15587,7 +15215,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ln4a0p4zzrw3",
     downloadLink: "https://www.mediafire.com/file/2g1hep1bw5qc1df/Tunnel_Ep12_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11655",
     title: "TUNNEL S1EP13",
@@ -15602,7 +15229,6 @@ const movies = [
     watchLink: "https://hgcloud.to/sax8kse1jy73",
     downloadLink: "https://www.mediafire.com/file/ijkol3nsd4xfhat/Tunnel_Ep13_Hd_Mp4.mp4/file"
   },
-
   {
     id: "11656",
     title: "TUNNEL S1EP14",
@@ -15617,7 +15243,6 @@ const movies = [
     watchLink: "https://hgcloud.to/9k3hxtfjnc5p",
     downloadLink: "https://www.mediafire.com/file/49cx6j2n17bzoj8/Tunnel+Ep14+Hd+Mp4.mp4/file"
   },
-
   {
     id: "11657",
     title: "TUNNEL S1EP15",
@@ -15632,7 +15257,6 @@ const movies = [
     watchLink: "https://hgcloud.to/ys83qevn7np3",
     downloadLink: "https://www.mediafire.com/file/uyjbp5q2nqbclf8/Tunnel+Ep15+Hd+Mp4.mp4/file"
   },
-
   {
     id: "11658",
     title: "TUNNEL S1EP16 FINAL",
@@ -15674,7 +15298,5 @@ const movies = [
     genre: ["Thriller", "Mystery"],
     watchLink: "https://hgcloud.to/t27li1qdbh8x",
     downloadLink: "https://www.mediafire.com/file/l0p3k4l4hhlvbir/Drishyam+B+HHd.mp4/file"
-  },
-
-  ];
->>>>>>> 53f579b39bcb1ae89d6a73239ade56163d44e701
+  }
+];
