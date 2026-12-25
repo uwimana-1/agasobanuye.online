@@ -1682,10 +1682,152 @@ body {
 .hero-arrow.prev { left: 14px; }
 .hero-arrow.next { right: 14px; }
 
+/* ===== Featured hero + new uploads strip (oshakur style) ===== */
+.featured-hero {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #000;
+    min-height: 340px;
+    display: flex;
+}
+
+.hero-tags {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.hero-type {
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+.details-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.7rem 1.4rem;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.35);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.details-btn:hover { background: rgba(255,255,255,0.28); }
+
+.recent-strip {
+    margin-top: 1.4rem;
+}
+
+.recent-strip-title {
+    color: var(--text-color);
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.recent-strip-title i { color: var(--primary, #e50914); }
+
+.recent-strip-row {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 0.6rem;
+    scrollbar-width: thin;
+}
+
+.recent-card {
+    flex: 0 0 220px;
+    cursor: pointer;
+    background: var(--surface-color, #171717);
+    border: 1px solid var(--surface-border, #2a2a2a);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.recent-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--primary, #e50914);
+}
+
+.recent-card-poster {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    background: #000;
+}
+
+.recent-card-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.recent-card-tag {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(0,0,0,0.75);
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 0.2rem 0.55rem;
+    border-radius: 4px;
+}
+
+.recent-card-info {
+    padding: 0.65rem 0.8rem 0.8rem;
+}
+
+.recent-card-title {
+    color: var(--text-color);
+    font-weight: 700;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 0.25rem;
+}
+
+.recent-card-sub {
+    color: var(--muted-text);
+    font-size: 0.78rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.recent-card-sub i { margin-right: 0.25rem; opacity: 0.8; }
+
+.recent-card-views {
+    color: var(--muted-text);
+    font-size: 0.72rem;
+    margin-top: 0.3rem;
+    opacity: 0.8;
+}
+
 @media (max-width: 768px) {
     .hero-slide-content { padding: 1.4rem; max-width: 100%; }
     .hero-title { font-size: 1.5rem; }
     .hero-slider { min-height: 300px; }
+    .featured-hero { min-height: 300px; }
+    .recent-card { flex-basis: 160px; }
 }
 
 /* ===== Series group tile ===== */

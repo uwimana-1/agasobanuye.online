@@ -88,70 +88,73 @@ function initializeScrollButtons() {
     });
 }
 
-// Render hero slider: trending / newest uploads at the top of the page
-let heroIndex = 0;
-let heroTimer = null;
-let heroSlides = [];
-
+// Render top section like oshakurmovies.party:
+// one big FEATURED panel for the newest upload + a NEW UPLOADS row below it.
 function renderHero() {
     const slider = document.getElementById('hero-slider');
     if (!slider) return;
 
-    // Pick up to 6 non-series movies, preferring featured/popular flags
-    let picks = movies.filter(m =>
-        String(m.type || '').toLowerCase() !== 'series' && (m.isFeatured || m.isPopular));
-    if (picks.length < 2) {
-        picks = movies.filter(m => String(m.type || '').toLowerCase() !== 'series');
-    }
-    heroSlides = picks.slice(0, 6);
-    if (heroSlides.length === 0) { slider.innerHTML = ''; return; }
+    if (!movies.length) { slider.innerHTML = ''; return; }
+
+    // Newest uploads live at the END of the movies array
+    const newestFirst = movies.slice().reverse();
+
+    // Featured pick: newest flagged title, else simply the newest entry
+    const featured = newestFirst.find(m => m.isFeatured || m.isPopular) || newestFirst[0];
+    const featuredIdx = movies.indexOf(featured);
 
     const typeLabel = (t) => {
         const v = String(t || '').toLowerCase();
         if (v === 'series') return 'SERIES';
-        if (v.includes('action')) return 'ACTION MOVIE';
+        if (v.includes('action')) return 'ACTION';
         return 'MOVIE';
     };
+    const genreTag = (m) => (m.genre && m.genre.length ? m.genre[0] : typeLabel(m.type));
 
-    slider.innerHTML = heroSlides.map((m, i) => `
-        <div class="hero-slide ${i === 0 ? 'active' : ''}" data-idx="${i}">
-            <div class="hero-slide-bg" style="background-image:url('${m.poster}')"></div>
+    // Strip: newest titles, featured one excluded, max 14
+    const strip = newestFirst.filter(m => m !== featured).slice(0, 14);
+
+    slider.innerHTML = `
+        <div class="featured-hero">
+            <div class="hero-slide-bg" style="background-image:url('${featured.poster}')"></div>
             <div class="hero-slide-gradient"></div>
             <div class="hero-slide-content">
-                <span class="hero-badge">${typeLabel(m.type)}</span>
-                <h2 class="hero-title">${m.title}</h2>
-                <div class="hero-meta">${m.interpreter || ''}${m.year ? ' • ' + m.year : ''}${m.genre && m.genre.length ? ' • ' + m.genre.join(', ') : ''}</div>
-                ${m.description ? `<p class="hero-desc">${m.description}</p>` : ''}
+                <div class="hero-tags">
+                    <span class="hero-badge">FEATURED</span>
+                    <span class="hero-type">${genreTag(featured)}</span>
+                </div>
+                <h2 class="hero-title">${featured.title}</h2>
+                <div class="hero-meta">${typeLabel(featured.type)}${featured.interpreter ? ' • ' + featured.interpreter : ''}${featured.year ? ' • ' + featured.year : ''}</div>
+                ${featured.description ? `<p class="hero-desc">${featured.description}</p>` : ''}
                 <div class="hero-actions">
-                    ${watchUrl(m) ? `<a class="watch-btn" href="${watchUrl(m)}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch Now</a>` : ''}
-                    ${m.downloadLink ? `<a class="download-btn" href="${m.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>` : ''}
-                    ${m.trailerLink ? `<a class="trailer-btn" href="${m.trailerLink}" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Trailer</a>` : ''}
+                    ${watchUrl(featured) ? `<a class="watch-btn" href="${watchUrl(featured)}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch Now</a>` : ''}
+                    ${featured.downloadLink ? `<a class="download-btn" href="${featured.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>` : ''}
+                    <a class="details-btn" href="movie.html?i=${featuredIdx}"><i class="fas fa-info-circle"></i> Details</a>
                 </div>
             </div>
         </div>
-    `).join('') + `
-        <button class="hero-arrow prev" onclick="heroGo(-1)">‹</button>
-        <button class="hero-arrow next" onclick="heroGo(1)">›</button>
-        <div class="hero-dots">${heroSlides.map((_, i) =>
-            `<button class="hero-dot ${i === 0 ? 'active' : ''}" onclick="heroGoTo(${i})"></button>`).join('')}
-        </div>`;
-
-    heroIndex = 0;
-    if (heroTimer) clearInterval(heroTimer);
-    heroTimer = setInterval(() => heroGo(1), 6000);
-}
-
-function heroGo(dir) {
-    if (!heroSlides.length) return;
-    heroGoTo((heroIndex + dir + heroSlides.length) % heroSlides.length);
-}
-
-function heroGoTo(i) {
-    heroIndex = i;
-    document.querySelectorAll('.hero-slide').forEach((s, idx) =>
-        s.classList.toggle('active', idx === i));
-    document.querySelectorAll('.hero-dot').forEach((d, idx) =>
-        d.classList.toggle('active', idx === i));
+        ${strip.length ? `
+        <div class="recent-strip">
+            <div class="recent-strip-title"><i class="fas fa-bolt"></i> NEW UPLOADS</div>
+            <div class="recent-strip-row">
+                ${strip.map(m => {
+                    const idx = movies.indexOf(m);
+                    return `
+                    <div class="recent-card" onclick="window.location.href='movie.html?i=${idx}'">
+                        <div class="recent-card-poster">
+                            <img src="${m.poster}" alt="${m.title}" loading="lazy" decoding="async">
+                            <span class="recent-card-tag">${genreTag(m)}</span>
+                        </div>
+                        <div class="recent-card-info">
+                            <div class="recent-card-title">${m.title}</div>
+                            <div class="recent-card-sub"><i class="fas fa-microphone"></i> ${m.interpreter || '—'}</div>
+                            <div class="recent-card-views"><i class="fas fa-eye"></i> ${fmtViews(getViewCount(idx))} views</div>
+                        </div>
+                    </div>`;
+                }).join('')}
+            </div>
+        </div>` : ''}
+    `;
 }
 
 // Render featured movies section (HOME - Newest movies first)
