@@ -113,6 +113,7 @@ function renderHero() {
 
     // Strip: newest titles, featured one excluded, max 14
     const strip = newestFirst.filter(m => m !== featured).slice(0, 14);
+    const isSeries = (m) => isSeriesWork(m);
 
     slider.innerHTML = `
         <div class="featured-hero">
@@ -120,30 +121,32 @@ function renderHero() {
             <div class="hero-slide-gradient"></div>
             <div class="hero-slide-content">
                 <div class="hero-tags">
-                    <span class="hero-badge">FEATURED</span>
+                    <span class="hero-badge">NEW RELEASE</span>
                     <span class="hero-type">${genreTag(featured)}</span>
                 </div>
                 <h2 class="hero-title">${featured.title}</h2>
                 <div class="hero-meta">${typeLabel(featured.type)}${featured.interpreter ? ' • ' + featured.interpreter : ''}${featured.year ? ' • ' + featured.year : ''}</div>
                 ${featured.description ? `<p class="hero-desc">${featured.description}</p>` : ''}
                 <div class="hero-actions">
-                    ${watchUrl(featured) ? `<a class="watch-btn" href="${watchUrl(featured)}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch Now</a>` : ''}
-                    ${featured.downloadLink ? `<a class="download-btn" href="${featured.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>` : ''}
+                    ${watchUrl(featured) ? `<a class="watch-btn hero-watch" href="${watchUrl(featured)}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch Now</a>` : ''}
                     <a class="details-btn" href="movie.html?i=${featuredIdx}"><i class="fas fa-info-circle"></i> Details</a>
+                    ${featured.downloadLink ? `<a class="download-btn" href="${featured.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>` : ''}
                 </div>
             </div>
         </div>
         ${strip.length ? `
         <div class="recent-strip">
-            <div class="recent-strip-title"><i class="fas fa-bolt"></i> NEW UPLOADS</div>
-            <div class="recent-strip-row">
-                ${strip.map(m => {
+            <div class="recent-strip-title"><i class="fas fa-clock"></i> Recent Uploads</div>
+            <div class="recent-grid">
+                ${strip.map((m, pos) => {
                     const idx = movies.indexOf(m);
                     return `
                     <div class="recent-card" onclick="window.location.href='movie.html?i=${idx}'">
                         <div class="recent-card-poster">
                             <img src="${m.poster}" alt="${m.title}" loading="lazy" decoding="async">
                             <span class="recent-card-tag">${genreTag(m)}</span>
+                            ${pos < 5 ? '<span class="recent-card-new">NEW</span>' : ''}
+                            ${isSeries(m) ? '<span class="recent-card-eps">SERIES</span>' : ''}
                         </div>
                         <div class="recent-card-info">
                             <div class="recent-card-title">${m.title}</div>

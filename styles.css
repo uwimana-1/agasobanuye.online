@@ -1634,6 +1634,11 @@ body {
     border-radius: 8px;
 }
 
+.hero-watch {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
 .hero-dots {
     position: absolute;
     bottom: 14px;
@@ -1741,16 +1746,13 @@ body {
 
 .recent-strip-title i { color: var(--primary, #e50914); }
 
-.recent-strip-row {
-    display: flex;
+.recent-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
     gap: 1rem;
-    overflow-x: auto;
-    padding-bottom: 0.6rem;
-    scrollbar-width: thin;
 }
 
 .recent-card {
-    flex: 0 0 220px;
     cursor: pointer;
     background: var(--surface-color, #171717);
     border: 1px solid var(--surface-border, #2a2a2a);
@@ -1766,8 +1768,34 @@ body {
 
 .recent-card-poster {
     position: relative;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 2 / 3;
     background: #000;
+}
+
+.recent-card-new {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: var(--primary, #e50914);
+    color: #fff;
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    padding: 0.15rem 0.45rem;
+    border-radius: 4px;
+}
+
+.recent-card-eps {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(0,0,0,0.75);
+    color: #fff;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 0.15rem 0.45rem;
+    border-radius: 4px;
 }
 
 .recent-card-poster img {
@@ -1827,7 +1855,7 @@ body {
     .hero-title { font-size: 1.5rem; }
     .hero-slider { min-height: 300px; }
     .featured-hero { min-height: 300px; }
-    .recent-card { flex-basis: 160px; }
+    .recent-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.6rem; }
 }
 
 /* ===== Series group tile ===== */
