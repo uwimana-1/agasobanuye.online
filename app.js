@@ -321,6 +321,7 @@ function renderSeasonTiles(container, episodes) {
     container.innerHTML = '';
     order.forEach(key => {
         const g = groups[key];
+        const interpreter = (g.episodes.find(ep => ep.interpreter) || {}).interpreter || '';
         const tile = document.createElement('div');
         // One poster card per season - clicking reveals that season's episodes
         tile.className = 'movie-card series-tile';
@@ -331,9 +332,11 @@ function renderSeasonTiles(container, episodes) {
                 <img src="${g.episodes[0].poster}" alt="${g.name}" class="movie-poster" loading="lazy" decoding="async">
                 <div class="play-button"><i class="fas fa-play"></i></div>
                 <span class="series-badge">${g.episodes.length} EP</span>
+                ${interpreter ? `<span class="interpreter-badge"><i class="fas fa-microphone"></i> ${interpreter}</span>` : ''}
             </div>
             <div class="movie-card-info">
                 <div class="movie-card-title">${g.name}</div>
+                ${interpreter ? `<div class="movie-card-interpreter"><i class="fas fa-microphone"></i> ${interpreter}</div>` : ''}
                 <div class="movie-card-interpreter">${g.episodes.length} episode${g.episodes.length > 1 ? 's' : ''} • Tap for episodes</div>
                 ${viewsBadge(movies.indexOf(g.episodes[0]))}
             </div>
@@ -388,7 +391,7 @@ function doSearch() {
     // Search movies
     const results = movies.filter(movie => 
         movie.title.toLowerCase().includes(term) || 
-        movie.interpreter.toLowerCase().includes(term)
+        (movie.interpreter || '').toLowerCase().includes(term)
     );
     
     // Create simple HTML cards - click opens the detail page
@@ -724,6 +727,7 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
             if (a.code.ep !== b.code.ep) return a.code.ep - b.code.ep;
             return a.i - b.i;
         });
+    const interpreter = (sorted.map(({ ep }) => ep).find(ep => ep.interpreter) || {}).interpreter || '';
 
     const header = document.createElement('div');
     header.className = 'episodes-header';
@@ -732,6 +736,7 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
             <i class="fas fa-arrow-left"></i> Back
         </button>
         <h3>${seriesName}</h3>
+        ${interpreter ? `<span class="episode-interpreter"><i class="fas fa-microphone"></i> ${interpreter}</span>` : ''}
         <span class="episode-total">${sorted.length} episode${sorted.length > 1 ? 's' : ''}</span>
     `;
     wrap.appendChild(header);
@@ -744,7 +749,7 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
             <img src="${posterUrl}" alt="${seriesName}" class="season-banner-poster" loading="lazy" decoding="async">
             <div class="season-banner-info">
                 <div class="season-banner-title">${seriesName}</div>
-                <div class="season-banner-meta">${sorted.length} episode${sorted.length > 1 ? 's' : ''}</div>
+                <div class="season-banner-meta">${interpreter ? `${interpreter} • ` : ''}${sorted.length} episode${sorted.length > 1 ? 's' : ''}</div>
             </div>
         `;
         wrap.appendChild(banner);
@@ -814,7 +819,7 @@ function showSeriesAllEpisodes(seriesName, allEpisodes, groupKey) {
                 </div>
                 <div class="movie-card-info">
                     <div class="movie-card-title">${g.name}</div>
-                    <div class="movie-card-interpreter">${g.episodes.length} eps</div>
+                    <div class="movie-card-interpreter">${(g.episodes.find(ep => ep.interpreter) || {}).interpreter || '—'} • ${g.episodes.length} eps</div>
                 </div>
             `;
             card.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes, g.key));

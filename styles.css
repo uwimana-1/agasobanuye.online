@@ -1997,6 +1997,28 @@ body {
     z-index: 5;
 }
 
+.interpreter-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(229, 9, 20, 0.9);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.2rem 0.5rem;
+    border-radius: 6px;
+    z-index: 5;
+    max-width: calc(100% - 16px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.movie-card-interpreter i {
+    margin-right: 0.25rem;
+    opacity: 0.8;
+}
+
 /* Hero description + trailer button */
 .hero-desc {
     color: #ccc;
@@ -2305,4 +2327,12 @@ a.watch-btn, a.download-btn, a.trailer-btn {
     .quick-detail { padding: 0.75rem; }
     .quick-detail-poster { width: 100px; }
     .quick-detail-title { font-size: 1.1rem; }
+}
+
+.episode-interpreter {
+    color: var(--muted-text);
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
 }
