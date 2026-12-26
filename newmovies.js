@@ -45,5 +45,19 @@ movies.push(
     watchLink: "https://vsembed.com/hkkf0",
     downloadLink: "https://www.mediafire.com/file/aycw73xaarzzyuu/VIOLENT_NIGHT.mp4/file"
   },
+  {
+    id: "12002",
+    title: "THE GARDENER",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GARDENER.jpeg",
+    description: "\"The Gardener\" (2021) is an action-thriller film about an immigrant who lives a quiet life as a gardener at a manor house in England. However, his peaceful existence is disrupted when ruthless home invaders threaten the family he works for. To protect them, he must rely on his old skills and confront the attackers.",
+    year: 2021,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://vsembed.com/ttewk",
+    downloadLink: "https://www.mediafire.com/file/i5kb5k2hby90t21/The_Gardener.mp4/file"
+  },
 
 );
