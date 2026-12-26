@@ -31,4 +31,19 @@ movies.push(
 
   // ---------- YOUR NEW MOVIES GO BELOW ----------
 
+  {
+    id: "12001",
+    title: "VIOLENT NIGHT",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/VIOLENTNIGHT.jpeg",
+    description: "An elite team of mercenaries breaks into a family compound on Christmas Eve, taking everyone hostage inside. However, they aren't prepared for a surprise combatant: Santa Claus is on the grounds, and he's about to show why this Nick is no saint.",
+    year: 2022,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Comedy", "Thriller"],
+    watchLink: "https://vsembed.com/hkkf0",
+    downloadLink: "https://www.mediafire.com/file/aycw73xaarzzyuu/VIOLENT_NIGHT.mp4/file"
+  },
+
 );
