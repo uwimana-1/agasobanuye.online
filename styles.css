@@ -1923,6 +1923,15 @@ body {
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
 }
 
+.episode-thumb {
+    width: 56px;
+    height: 76px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+    background: #000;
+}
+
 .episode-num {
     flex-shrink: 0;
     min-width: 64px;

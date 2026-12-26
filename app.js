@@ -776,8 +776,11 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
         const dlBtn = ep.downloadLink
             ? `<a class="download-btn" href="${ep.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>`
             : `<span class="download-btn disabled" title="Download link unavailable"><i class="fas fa-download"></i> Download</span>`;
+        const epPoster = ep.poster || (allEpisodes[0] && allEpisodes[0].poster) || '';
         row.innerHTML = `
+            ${epPoster ? `<img class="episode-thumb" src="${epPoster}" alt="" loading="lazy" decoding="async">` : ''}
             <span class="episode-num">Ep ${epNum}${seasonTag}</span>
+            <span class="episode-title">${ep.title}</span>
             <span class="episode-actions">
                 ${watchBtn}
                 ${dlBtn}
