@@ -113,6 +113,8 @@ function renderHero() {
 
     // Strip: newest titles, featured one excluded, max 14
     const strip = newestFirst.filter(m => m !== featured).slice(0, 14);
+    // Side cards inside the hero: next 3 newest titles
+    const sideItems = strip.slice(0, 3);
     const isSeries = (m) => isSeriesWork(m);
 
     slider.innerHTML = `
@@ -133,6 +135,20 @@ function renderHero() {
                     ${featured.downloadLink ? `<a class="download-btn" href="${featured.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>` : ''}
                 </div>
             </div>
+            ${sideItems.length ? `
+            <div class="hero-side">
+                ${sideItems.map(m => {
+                    const idx = movies.indexOf(m);
+                    return `
+                    <div class="hero-side-card" onclick="window.location.href='movie.html?i=${idx}'">
+                        <img src="${m.poster}" alt="${m.title}" loading="lazy" decoding="async">
+                        <div class="hero-side-info">
+                            <div class="hero-side-title">${m.title}</div>
+                            <div class="hero-side-sub"><i class="fas fa-microphone"></i> ${m.interpreter || '—'}</div>
+                        </div>
+                    </div>`;
+                }).join('')}
+            </div>` : ''}
         </div>
         ${strip.length ? `
         <div class="recent-strip">

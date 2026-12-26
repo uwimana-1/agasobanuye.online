@@ -1639,6 +1639,81 @@ body {
     letter-spacing: 0.3px;
 }
 
+/* Right-side poster cards inside the hero (oshakurfilms style) */
+.hero-slide-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-side {
+    position: relative;
+    z-index: 2;
+    flex: 0 0 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.8rem;
+    padding: 2rem 2rem 2rem 0;
+}
+
+.hero-side-card {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 10px;
+    padding: 0.5rem;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+    transition: transform 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.hero-side-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary, #e50914);
+    background: rgba(255,255,255,0.14);
+}
+
+.hero-side-card img {
+    width: 64px;
+    height: 88px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+    background: #000;
+}
+
+.hero-side-info {
+    min-width: 0;
+}
+
+.hero-side-title {
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.25;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.hero-side-sub {
+    color: #bbb;
+    font-size: 0.72rem;
+    margin-top: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.hero-side-sub i { margin-right: 0.25rem; opacity: 0.8; }
+
+@media (max-width: 900px) {
+    .hero-side { display: none; }
+}
+
 .hero-dots {
     position: absolute;
     bottom: 14px;
