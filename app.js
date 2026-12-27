@@ -386,57 +386,150 @@ function renderSeries() {
     window.__seriesGroups = groups;
 }
 
-// Ultra-simple search with guaranteed visible buttons
+// ---------- Search ----------
+// Group raw movie matches so a series shows as ONE card ("NAME — N episodes")
+// instead of one card per episode.
+function groupSearchResults(list) {
+    const groups = [];
+    const map = {};
+    list.forEach(m => {
+        let key;
+        if (isSeriesWork(m)) {
+            const season = parseEpisodeCode(m.title).season || 0;
+            key = 'S:' + seriesBaseName(m.title).toUpperCase() + '|S' + season;
+        } else {
+            key = 'M:' + movies.indexOf(m);
+        }
+        if (!map[key]) {
+            map[key] = { movie: m, episodes: [] };
+            groups.push(map[key]);
+        }
+        map[key].episodes.push(m);
+    });
+    return groups;
+}
+
+function searchGroupLabel(g) {
+    if (g.episodes.length > 1) {
+        const season = parseEpisodeCode(g.movie.title).season || 0;
+        const base = seriesBaseName(g.movie.title);
+        return base + (season ? ' — Season ' + season : '') + ' • ' + g.episodes.length + ' episodes';
+    }
+    return g.movie.title;
+}
+
+function searchGroupSub(g) {
+    const parts = [];
+    const interp = g.movie.interpreter || (g.episodes.find(e => e.interpreter) || {}).interpreter;
+    if (interp) parts.push(interp);
+    if (g.episodes.length === 1) parts.push(g.movie.year || g.movie.type || '');
+    else parts.push('Series');
+    return parts.filter(Boolean).join(' • ');
+}
+
 function doSearch() {
     const searchInput = document.getElementById('search-input');
-    const term = searchInput.value.toLowerCase().trim();
-    
+    const term = (searchInput.value || '').toLowerCase().trim();
+    hideSearchSuggest();
+
     if (!term) {
-        alert('Please enter a search term');
+        clearAll();
         return;
     }
-    
+
     // Hide all sections
-    document.getElementById('featured').style.display = 'none';
-    document.getElementById('action').style.display = 'none';
-    document.getElementById('cartoons').style.display = 'none';
-    document.getElementById('series').style.display = 'none';
-    
-    // Show search results
+    ['featured', 'action', 'cartoons', 'series'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = 'none';
+    });
+
     const searchSection = document.getElementById('search-results');
     const searchContainer = document.getElementById('search-movies');
     searchSection.style.display = 'block';
-    
-    // Search movies
-    const results = movies.filter(movie => 
-        movie.title.toLowerCase().includes(term) || 
-        (movie.interpreter || '').toLowerCase().includes(term)
+    searchContainer.innerHTML = '';
+    searchContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+    const results = movies.filter(movie =>
+        (movie.title || '').toLowerCase().includes(term) ||
+        (movie.interpreter || '').toLowerCase().includes(term) ||
+        (movie.genre || []).some(g => String(g).toLowerCase().includes(term))
     );
-    
-    // Create simple HTML cards - click opens the detail page
-    let html = '';
-    results.forEach(movie => {
-        const idx = movies.indexOf(movie);
-        html += `
-            <div class="movie-card" onclick="openMovieDetail(${idx})" style="cursor:pointer">
-                <div style="position: relative;">
-                    <img src="${movie.poster}" alt="${movie.title}" class="movie-poster" loading="lazy" decoding="async">
-                    <div class="play-button"><i class="fas fa-play"></i></div>
-                </div>
-                <div class="movie-card-info">
-                    <div class="movie-card-title">${movie.title}</div>
-                    <div class="movie-card-interpreter">${movie.interpreter || ''}</div>
-                </div>
+
+    const groups = groupSearchResults(results);
+    if (!groups.length) {
+        searchContainer.innerHTML = `<p class="no-movies">No movies found for "${term}"</p>`;
+        return;
+    }
+
+    groups.forEach(g => {
+        const firstIdx = movies.indexOf(g.episodes[0]);
+        const card = document.createElement('div');
+        card.className = 'movie-card';
+        card.style.cursor = 'pointer';
+        card.innerHTML = `
+            <div style="position: relative;">
+                <img src="${g.movie.poster || ''}" alt="${searchGroupLabel(g)}" class="movie-poster" loading="lazy" decoding="async">
+                ${g.episodes.length > 1 ? `<span class="series-badge">${g.episodes.length} EP</span>` : ''}
+                <div class="play-button"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="movie-card-info">
+                <div class="movie-card-title">${searchGroupLabel(g)}</div>
+                <div class="movie-card-interpreter">${searchGroupSub(g)}</div>
             </div>
         `;
+        card.addEventListener('click', () => openMovieDetail(firstIdx));
+        searchContainer.appendChild(card);
     });
-    
-    searchContainer.innerHTML = html;
+}
+
+// ---------- Live search suggestions (dropdown under the search box) ----------
+function updateSearchSuggest() {
+    const box = document.getElementById('search-suggest');
+    const input = document.getElementById('search-input');
+    if (!box || !input) return;
+    const term = (input.value || '').toLowerCase().trim();
+    if (term.length < 2) { box.innerHTML = ''; box.style.display = 'none'; return; }
+
+    const results = movies.filter(movie =>
+        (movie.title || '').toLowerCase().includes(term) ||
+        (movie.interpreter || '').toLowerCase().includes(term) ||
+        (movie.genre || []).some(g => String(g).toLowerCase().includes(term))
+    ).slice(0, 30);
+
+    const groups = groupSearchResults(results).slice(0, 8);
+    if (!groups.length) { box.innerHTML = ''; box.style.display = 'none'; return; }
+
+    box.innerHTML = groups.map((g, i) => `
+        <div class="search-suggest-item" data-i="${i}">
+            <img src="${g.movie.poster || ''}" alt="" loading="lazy">
+            <div class="search-suggest-info">
+                <div class="search-suggest-title">${searchGroupLabel(g)}</div>
+                <div class="search-suggest-sub">${searchGroupSub(g)}</div>
+            </div>
+            <i class="fas fa-chevron-right search-suggest-arrow"></i>
+        </div>
+    `).join('');
+    box.style.display = 'block';
+
+    box.querySelectorAll('.search-suggest-item').forEach(el => {
+        el.addEventListener('mousedown', e => {
+            e.preventDefault();
+            const g = groups[parseInt(el.dataset.i, 10)];
+            hideSearchSuggest();
+            openMovieDetail(movies.indexOf(g.episodes[0]));
+        });
+    });
+}
+
+function hideSearchSuggest() {
+    const box = document.getElementById('search-suggest');
+    if (box) { box.innerHTML = ''; box.style.display = 'none'; }
 }
 
 function clearAll() {
     // Clear search input
     document.getElementById('search-input').value = '';
+    hideSearchSuggest();
     
     // Hide search results
     document.getElementById('search-results').style.display = 'none';
@@ -449,42 +542,30 @@ function clearAll() {
 }
 
 function initializeSearch() {
-    console.log('Initializing search functionality...');
-    
     const searchInput = document.getElementById('search-input');
     const searchBtn = document.getElementById('search-btn');
-    
-    console.log('Search input element:', searchInput);
-    console.log('Search button element:', searchBtn);
-    
-    if (!searchInput || !searchBtn) {
-        console.error('Search elements not found!');
-        return;
-    }
-    
-    // Simple direct search on button click
-    searchBtn.onclick = function() {
-        console.log('Search button clicked - direct method');
-        window.searchMovies();
-    };
-    
-    // Search on Enter key
+    if (!searchInput || !searchBtn) return;
+
+    searchBtn.onclick = doSearch;
+
+    // Live suggestions while typing
+    let suggestTimer = null;
+    searchInput.addEventListener('input', () => {
+        clearTimeout(suggestTimer);
+        suggestTimer = setTimeout(updateSearchSuggest, 150);
+    });
+    searchInput.addEventListener('focus', updateSearchSuggest);
+    searchInput.addEventListener('blur', () => setTimeout(hideSearchSuggest, 150));
+
     searchInput.addEventListener('keydown', function(e) {
         if (e.key === 'Enter') {
-            console.log('Enter key pressed - direct method');
-            window.searchMovies();
-        }
-    });
-    
-    // Clear search on Escape key
-    searchInput.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') {
-            console.log('Escape key pressed');
+            e.preventDefault();
+            doSearch();
+        } else if (e.key === 'Escape') {
+            hideSearchSuggest();
             clearSearch();
         }
     });
-    
-    console.log('Search initialization complete');
 }
 
 // Perform search
@@ -584,44 +665,23 @@ function displaySearchResults(results, searchTerm) {
 
 // Clear search
 function clearSearch() {
-    console.log('Clearing search');
-    
-    try {
-        const searchInput = document.getElementById('search-input');
-        if (searchInput) {
-            searchInput.value = '';
-            console.log('Search input cleared');
-        }
-        
-        // Hide search results
-        const searchSection = document.getElementById('search-results');
-        if (searchSection) {
-            searchSection.style.display = 'none';
-            console.log('Search results hidden');
-        }
-        
-        // Show all sections
-        const featuredSection = document.getElementById('featured');
-        const actionSection = document.getElementById('action');
-        const seriesSection = document.getElementById('series');
-        
-        if (featuredSection) {
-            featuredSection.style.display = 'block';
-            console.log('Featured section shown');
-        }
-        if (actionSection) {
-            actionSection.style.display = 'block';
-            console.log('Action section shown');
-        }
-        if (seriesSection) {
-            seriesSection.style.display = 'block';
-            console.log('Series section shown');
-        }
-        
-    } catch (error) {
-        console.error('Clear search error:', error);
-        alert('Error clearing search: ' + error.message);
+    hideSearchSuggest();
+    const searchInput = document.getElementById('search-input');
+    if (searchInput) {
+        searchInput.value = '';
     }
+
+    // Hide search results
+    const searchSection = document.getElementById('search-results');
+    if (searchSection) {
+        searchSection.style.display = 'none';
+    }
+
+    // Show all sections
+    ['featured', 'action', 'cartoons', 'series'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = 'block';
+    });
 }
 
 // Create a movie card: poster + info only. Clicking opens the detail page
