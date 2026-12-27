@@ -284,5 +284,19 @@ movies.push(
     watchLink: "https://iplayerhls.com/6c0l707mpbro",
     downloadLink: "https://www.mediafire.com/file/ru4419xx4qgb5sn/Singham_Again.mp4/file"
   },
+  {
+    id: "12019",
+    title: "RASTRA KAVACH OM",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/RASTRAKAVACHOM.jpeg",
+    description: "Om, a special forces para commando officer, loses his memory while fighting enemies. After recovering from amnesia, Om is on a mission to save the nation from terrorists. As he fights the challenges the mission presents, he learns a shocking truth about his life.",
+    year: 2022,
+    interpreter: "B THE GREAT",
+    genre: ["Adventure", "Action", "Thriller"],
+    watchLink: "https://www.mediafire.com/file/xciu1i54h3l84sg/Rashtra_Kavach_Om.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/xciu1i54h3l84sg/Rashtra_Kavach_Om.mp4/file"
+  },
 
 );
