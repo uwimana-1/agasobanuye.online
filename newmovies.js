@@ -101,5 +101,19 @@ movies.push(
     watchLink: "https://vsembed.com/acql7",
     downloadLink: "https://www.mediafire.com/file/uoohxxyhcu0aco0/SNATCHED.mp4/file"
   },
+  {
+    id: "12006",
+    title: "MEMORIAL DAY",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MEMORIALDAY.jpeg",
+    description: "Memorial Day is an American war drama directed by Sam Fischer about two generations of soldiers from the same family whose combat experiences mirror each other.",
+    year: 2012,
+    interpreter: "YANGA",
+    genre: ["Action", "War", "Drama"],
+    watchLink: "https://vsembed.com/5wjmm",
+    downloadLink: "https://www.mediafire.com/file/5208dcj596mox11/MEMORIAL_DAY.mp4/file"
+  },
 
 );
