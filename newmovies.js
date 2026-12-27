@@ -87,5 +87,19 @@ movies.push(
     watchLink: "https://vsembed.com/qqx0w",
     downloadLink: "https://www.mediafire.com/file/0s3x3xgx17lw3r1/Ghost+Solder.mp4/file"
   },
+  {
+    id: "12005",
+    title: "SNATCHED",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SNATCHED.jpeg",
+    description: "Snatched (2024) is an American action-thriller directed by Chris Stokes about a former CIA agent who has to pull her old skills back out after a dangerous criminal from her past breaks out of prison and threatens her family.",
+    year: 2024,
+    interpreter: "SKOV",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://vsembed.com/acql7",
+    downloadLink: "https://www.mediafire.com/file/uoohxxyhcu0aco0/SNATCHED.mp4/file"
+  },
 
 );
