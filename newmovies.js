@@ -256,5 +256,19 @@ movies.push(
     watchLink: "https://ghbrisk.com/vzwhtbp6h7gw",
     downloadLink: "https://www.mediafire.com/file/x0qkozd04we3tbw/Watch_The_Day_Of_The_Jackal_Ep10_2024.mp4/file"
   },
+  {
+    id: "12017",
+    title: "PRIVATE VALENTINE: BLONDE & DANGEROUS",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PRIVATEVALENTINE.jpeg",
+    description: "When a movie star suddenly finds herself broke and humiliated in the public eye, she witlessly enlists in the U.S. Army hoping in vain that it will change her life.",
+    year: 2023,
+    interpreter: "MUSSA SAVIMBI",
+    genre: ["Romance"],
+    watchLink: "https://vsembed.com/tq3jz",
+    downloadLink: "https://www.mediafire.com/file/p5hasaf7p32etiw/PRIVATE_VALENTINE.mp4/file"
+  },
 
 );
