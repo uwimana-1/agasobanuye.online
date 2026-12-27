@@ -73,5 +73,19 @@ movies.push(
     watchLink: "https://yawe.isatafilez.me/files/series%2F2026%2Famerica%2Fperf%2FTHE_NIGHT_DRIVER_2026_perfect.mp4",
     downloadLink: "https://yawe.isatafilez.me/files/series%2F2026%2Famerica%2Fperf%2FTHE_NIGHT_DRIVER_2026_perfect.mp4"
   },
+  {
+    id: "12004",
+    title: "GHOST SOLDIER",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GHOSTSOLDIER.jpeg",
+    description: "Ghost Soldier is a 2026 PG-13 action-thriller directed by William Eubank starring Jim Caviezel as Henry \"Fitz\" Fitzgerald, a former Special Forces soldier and weapons engineer who fights back when a foreign corporation tries to seize his rural community's land. It opened in U.S. theaters on November 11, 2026 (90 minutes) and expanded to digital release on December 26, 2026.",
+    year: 2026,
+    interpreter: "GAHEZA SIMBA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://vsembed.com/qqx0w",
+    downloadLink: "https://www.mediafire.com/file/0s3x3xgx17lw3r1/Ghost+Solder.mp4/file"
+  },
 
 );
