@@ -875,5 +875,19 @@ movies.push(
     watchLink: "https://vsembed.com/kua5d",
     downloadLink: "https://www.mediafire.com/file/i3znuxylj8noqki/Innocent_Defendant_S01e018_Final_Hd.mp4/file"
   },
+  {
+    id: "12062",
+    title: "THE MIDNIGHT MEAT TRAIN",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MIDNIGHTMEAT.jpeg",
+    description: "A boy boards a mysterious subway train that never stops, only to find himself trapped with a group of passengers who plan to use him as meat for their sinister experiments.",
+    year: 2008,
+    interpreter: "SANKARA",
+    genre: ["Horror", "Thriller", "Sci-Fi"],
+    watchLink: "https://www.mediafire.com/file/ptih5wvw7ed61st/THE_MIDNIGHT_MEAT_TRAIN_BY_SANKRA.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/ptih5wvw7ed61st/THE_MIDNIGHT_MEAT_TRAIN_BY_SANKRA.mp4/file"
+  },
 
 );
