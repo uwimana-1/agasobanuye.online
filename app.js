@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Check if we're on the home page or movie detail page
     if (window.location.pathname.endsWith('index.html') || window.location.pathname === '/') {
         initializeHomePage();
-    } else if (window.location.pathname.endsWith('movie.html')) {
+    } else if (window.location.pathname.endsWith('movie.html') || /\/movie\/?$/.test(window.location.pathname)) {
         initializeMoviePage();
     }
 });
