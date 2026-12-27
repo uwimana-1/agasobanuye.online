@@ -5535,7 +5535,7 @@ const movies = [
     isPopular: true,
     poster: "images/BADSISTER.jpeg",
     description: "Zoe suspects that her teacher at her Catholic school, Sister Sophia, gives her brother Jason the eye and is not a dutiful nun. But the bond between Sophia and Jason deepens, coming close to seduction.",
-    year: 2025,
+    year: 2015,
     interpreter: "SANKARA",
     genre: ["Romance", "Drama"],
     watchLink: "https://hgcloud.to/no1v0ip154g4",
