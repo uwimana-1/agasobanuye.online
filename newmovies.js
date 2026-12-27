@@ -59,5 +59,19 @@ movies.push(
     watchLink: "https://vsembed.com/ttewk",
     downloadLink: "https://www.mediafire.com/file/i5kb5k2hby90t21/The_Gardener.mp4/file"
   },
+  {
+    id: "12003",
+    title: "THE NIGHT DRIVER",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/NIGHTDRIVER.jpeg",
+    description: "Hurdis Matheson, a traveling pharmaceutical salesman, is desperate to return home to his wife Cheryl and family after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country.",
+    year: 2026,
+    interpreter: "PERFECT",
+    genre: ["Thriller", "Action", "Horror"],
+    watchLink: "https://yawe.isatafilez.me/files/series%2F2026%2Famerica%2Fperf%2FTHE_NIGHT_DRIVER_2026_perfect.mp4",
+    downloadLink: "https://yawe.isatafilez.me/files/series%2F2026%2Famerica%2Fperf%2FTHE_NIGHT_DRIVER_2026_perfect.mp4"
+  },
 
 );
