@@ -125,7 +125,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/luwn37sknk1f",
     downloadLink: "https://www.mediafire.com/file/h8o4z0qd3auu3il/The_Day_Of_The_Jackal_2024.mp4/file"
@@ -139,7 +139,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/76x7i2xxfojz",
     downloadLink: "https://www.mediafire.com/file/clgkr7rw6b9pbzh/The_Day_Of_The_Jacka_EP2_2024.mp4/file"
@@ -153,7 +153,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/xmiuzjc5sdea",
     downloadLink: "https://www.mediafire.com/file/gw248hln1htx6ke/The_Day_Of_The_Jackal_EP3_2024.mp4/file"
@@ -167,7 +167,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/kxwzwo5vdax4",
     downloadLink: "https://www.mediafire.com/file/ffkjyebwgzfvzpq/The_Day_Of_The_Jackal_EP4_2024_1.mp4/file"
@@ -181,7 +181,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/4od9ewpi0501",
     downloadLink: "https://www.mediafire.com/file/epncmh2lrh0a3wo/Watch_The_Day_Of_The_Jackal_ep5_2024_1.mp4/file"
@@ -195,7 +195,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/ke3upuba29p0",
     downloadLink: "https://www.mediafire.com/file/3m1icnkez1ndzzm/Watch_The_Day_Of_The_Jackal_ep6_2024_1.mp4/file"
@@ -209,7 +209,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/b7fiuyjv86sz",
     downloadLink: "https://www.mediafire.com/file/3tc3vsi32ujs43w/Watch_The_Day_Of_The_Jackal_ep7_2024.mp4/file"
@@ -223,7 +223,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/0m59ginqtn2p",
     downloadLink: "https://www.mediafire.com/file/iqqtx0i3q1bqdas/Watch_The_Day_Of_The_Jackal_ep8_2024.mp4/file"
@@ -237,7 +237,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/x2g7cy1g81w1",
     downloadLink: "https://www.mediafire.com/file/st1rqq2hdukgtxr/Watch_The_Day_Of_The_Jackal_Ep_9_2024.mp4/file"
@@ -251,7 +251,7 @@ movies.push(
     poster: "images/JACKAL.jpeg",
     description: "An elite sniper, a master of disguise and a highly trained killer, the Jackal is an assassin, coldly carrying out hits for a fee. Following an attack on a high-profile and notorious politician, he's offered his riskiest job yet, one that could pay him enough to leave this life for good. But his work has attracted the attention of Bianca, a tenacious British intelligence officer, whose world-class expertise in firearms makes her the ideal candidate to hunt him down. What follows is a thrilling cat-and-mouse chase across Europe, as the Jackal works to carry out his new mission, while being pursued by Bianca. However, as the hunt continues and more casualties are caught in their crossfire, it becomes clear that there may be other forces pulling the strings. As both Bianca and the Jackal's personal lives clash with their work, they risk everything, pushing themselves to their limits with disastrous consequences.",
     year: 2024,
-    interpreter: "OSHAKUR7",
+    interpreter: "JUNIOR GITI",
     genre: ["Action", "Thriller"],
     watchLink: "https://ghbrisk.com/vzwhtbp6h7gw",
     downloadLink: "https://www.mediafire.com/file/x0qkozd04we3tbw/Watch_The_Day_Of_The_Jackal_Ep10_2024.mp4/file"
