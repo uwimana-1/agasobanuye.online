@@ -270,5 +270,19 @@ movies.push(
     watchLink: "https://vsembed.com/tq3jz",
     downloadLink: "https://www.mediafire.com/file/p5hasaf7p32etiw/PRIVATE_VALENTINE.mp4/file"
   },
+  {
+    id: "12018",
+    title: "SINGHAM AGAIN",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SINGHAMAGAIN.jpeg",
+    description: "Drawing parallels to the Ramayana, Singham and his allies confront a mysterious antagonist in their quest to rescue his spouse.",
+    year: 2024,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["INDIAN", "Action"],
+    watchLink: "https://iplayerhls.com/6c0l707mpbro",
+    downloadLink: "https://www.mediafire.com/file/ru4419xx4qgb5sn/Singham_Again.mp4/file"
+  },
 
 );
