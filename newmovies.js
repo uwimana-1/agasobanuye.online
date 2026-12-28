@@ -1003,4 +1003,19 @@ movies.push(
     downloadLink: "https://www.mediafire.com/file/lixjlspnqic7a2z/Friends+sex+and+games+8.mp4/file"
   },
 
+  {
+    id: "12071",
+    title: "MALEFICENT",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/MALEFICENT.jpeg",
+    description: "Maleficent, a beautiful and powerful fairy who becomes a feared mistress of all evil, casts a curse on an infant princess. Years later, as war threatens the kingdom, she must face the consequences of her magic and her heart.",
+    year: 2014,
+    interpreter: "SANKARA",
+    genre: ["Fantasy", "Adventure", "Family"],
+    watchLink: "https://yawe.isatafilez.my/files/Newthi%2FSankara%2FMaleficent_BY_SANKAR.mp4",
+    downloadLink: "https://yawe.isatafilez.my/files/Newthi%2FSankara%2FMaleficent_BY_SANKAR.mp4"
+  },
+
 );
