@@ -1033,4 +1033,47 @@ movies.push(
     downloadLink: "https://www.mediafire.com/file/2kg69mpwlcppmsb/Ghost++Soldier+Sankr.mp4/file"
   },
 
+  {
+    id: "12073",
+    title: "RAMAYANA RISE OF A LEGEND PART A",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/RAMAYANA.jpeg",
+    description: "Ramayana: Rise of a Legend (released as Ramayana in India) is a 2026 Indian epic action-fantasy film directed by Nitesh Tiwari, starring Ranbir Kapoor as Rama, Yash as Ravana, and Sai Pallavi as Sita. The first part of a planned two-part adaptation of the Ramayana epic.",
+    year: 2026,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["INDIAN", "Action", "Fantasy"],
+    watchLink: "https://vsembed.com/qnxhh",
+    downloadLink: "https://www.mediafire.com/file/ygrtkqti6gcah3e/RAMAYANA_A.mp4/file"
+  },
+  {
+    id: "12074",
+    title: "RAMAYANA RISE OF A LEGEND PART B",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/RAMAYANA.jpeg",
+    description: "Ramayana: Rise of a Legend (released as Ramayana in India) is a 2026 Indian epic action-fantasy film directed by Nitesh Tiwari, starring Ranbir Kapoor as Rama, Yash as Ravana, and Sai Pallavi as Sita. The first part of a planned two-part adaptation of the Ramayana epic.",
+    year: 2026,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["INDIAN", "Action", "Fantasy"],
+    watchLink: "https://vsembed.com/mk9u3",
+    downloadLink: "https://www.mediafire.com/file/u4xvao6kbm14c9z/RAMAYANAA+B.mp4/file"
+  },
+  {
+    id: "12075",
+    title: "RAMAYANA RISE OF A LEGEND PART C+H",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/RAMAYANA.jpeg",
+    description: "Ramayana: Rise of a Legend (released as Ramayana in India) is a 2026 Indian epic action-fantasy film directed by Nitesh Tiwari, starring Ranbir Kapoor as Rama, Yash as Ravana, and Sai Pallavi as Sita. The first part of a planned two-part adaptation of the Ramayana epic.",
+    year: 2026,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["INDIAN", "Action", "Fantasy"],
+    watchLink: "https://vsembed.com/v0afs",
+    downloadLink: "https://www.mediafire.com/file/5ljqyrrcc3x205r/Ramayana+C+H.mp4/file"
+  },
+
 );
