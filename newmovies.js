@@ -1018,4 +1018,19 @@ movies.push(
     downloadLink: "https://yawe.isatafilez.my/files/Newthi%2FSankara%2FMaleficent_BY_SANKAR.mp4"
   },
 
+  {
+    id: "12072",
+    title: "GHOST SOLDIER SANKRA",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GHOSTSOLDIERSANKRA.jpeg",
+    description: "Ghost Soldier is a 2026 PG-13 action-thriller directed by William Eubank starring Jim Caviezel as Henry Fitzgerald, a former Special Forces soldier.",
+    year: 2026,
+    interpreter: "SANKARA",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://vsembed.com/ym8a4",
+    downloadLink: "https://www.mediafire.com/file/2kg69mpwlcppmsb/Ghost++Soldier+Sankr.mp4/file"
+  },
+
 );
