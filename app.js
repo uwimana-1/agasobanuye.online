@@ -24,8 +24,13 @@ function getViewCount(idx) {
     return parseInt(localStorage.getItem('mv_views_' + idx) || '0', 10);
 }
 function recordView(idx) {
-    localStorage.setItem('mv_views_' + idx,
-        String(getViewCount(idx) + 1));
+    if (idx == null || idx < 0) return;
+    const n = getViewCount(idx) + 1;
+    localStorage.setItem('mv_views_' + idx, String(n));
+    // Live-update every view badge on the page showing this count
+    document.querySelectorAll('[data-mvidx="' + idx + '"]').forEach(el => {
+        el.innerHTML = '<i class="fas fa-eye"></i> ' + fmtViews(n) + ' views';
+    });
 }
 function fmtViews(n) {
     if (n >= 1000000) return (n / 1000000).toFixed(1).replace('.0', '') + 'M';
@@ -33,7 +38,7 @@ function fmtViews(n) {
     return String(n);
 }
 function viewsBadge(idx) {
-    return `<div class="movie-card-views"><i class="fas fa-eye"></i> ${fmtViews(getViewCount(idx))} views</div>`;
+    return `<div class="movie-card-views" data-mvidx="${idx}"><i class="fas fa-eye"></i> ${fmtViews(getViewCount(idx))} views</div>`;
 }
 
 // Main application logic
@@ -52,6 +57,7 @@ function goToMovie(movieId) {
     const movie = movies.find(m => m.id === movieId);
     
     if (movie && movie.watchLink) {
+        recordView(movies.indexOf(movie));
         // Open the watch link in a new tab
         openLink(movie.watchLink);
     } else {
@@ -130,9 +136,9 @@ function renderHero() {
                 <div class="hero-meta">${typeLabel(featured.type)}${featured.interpreter ? ' • ' + featured.interpreter : ''}${featured.year ? ' • ' + featured.year : ''}</div>
                 ${featured.description ? `<p class="hero-desc">${featured.description}</p>` : ''}
                 <div class="hero-actions">
-                    ${watchUrl(featured) ? `<a class="watch-btn hero-watch" href="${watchUrl(featured)}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch Now</a>` : ''}
+                    ${watchUrl(featured) ? `<a class="watch-btn hero-watch" href="${watchUrl(featured)}" target="_blank" rel="noopener" onclick="recordView(${featuredIdx})"><i class="fas fa-play"></i> Watch Now</a>` : ''}
                     <a class="details-btn" href="movie.html?i=${featuredIdx}"><i class="fas fa-info-circle"></i> Details</a>
-                    ${featured.downloadLink ? `<a class="download-btn" href="${featured.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>` : ''}
+                    ${featured.downloadLink ? `<a class="download-btn" href="${featured.downloadLink}" target="_blank" rel="noopener" onclick="recordView(${featuredIdx})"><i class="fas fa-download"></i> Download</a>` : ''}
                 </div>
             </div>
             ${sideItems.length ? `
@@ -167,7 +173,7 @@ function renderHero() {
                         <div class="recent-card-info">
                             <div class="recent-card-title">${m.title}</div>
                             <div class="recent-card-sub"><i class="fas fa-microphone"></i> ${m.interpreter || '—'}</div>
-                            <div class="recent-card-views"><i class="fas fa-eye"></i> ${fmtViews(getViewCount(idx))} views</div>
+                            <div class="recent-card-views" data-mvidx="${idx}"><i class="fas fa-eye"></i> ${fmtViews(getViewCount(idx))} views</div>
                         </div>
                     </div>`;
                 }).join('')}
@@ -360,7 +366,7 @@ function renderSeasonTiles(container, episodes) {
                 ${viewsBadge(movies.indexOf(g.episodes[0]))}
             </div>
         `;
-        tile.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes, key));
+        tile.addEventListener('click', () => { recordView(movies.indexOf(g.episodes[0])); showSeriesAllEpisodes(g.name, g.episodes, key); });
         container.appendChild(tile);
     });
 
@@ -731,7 +737,7 @@ function createSeriesSinglePost(seriesName, allEpisodes) {
                 <button class="watch-btn" onclick="goToMovie('${firstEpisode.id}')">
                     <i class="fas fa-play"></i> Watch
                 </button>
-                <button class="download-btn" onclick="downloadMovie('${firstEpisode.downloadLink}')">
+                <button class="download-btn" onclick="downloadMovie('${firstEpisode.downloadLink}', ${movies.indexOf(firstEpisode)})">
                     <i class="fas fa-download"></i> Download
                 </button>
             </div>
@@ -742,7 +748,7 @@ function createSeriesSinglePost(seriesName, allEpisodes) {
     card.episodes = allEpisodes;
     card.seriesName = seriesName;
     
-    card.addEventListener('click', () => showSeriesAllEpisodes(seriesName, allEpisodes));
+    card.addEventListener('click', () => { recordView(movies.indexOf(firstEpisode)); showSeriesAllEpisodes(seriesName, allEpisodes); });
     return card;
 }
 
@@ -779,7 +785,7 @@ function createSeriesCard(seriesName, allEpisodes) {
     card.allEpisodes = allEpisodes;
     card.seriesName = seriesName;
     
-    card.addEventListener('click', () => showSeriesAllEpisodes(seriesName, allEpisodes));
+    card.addEventListener('click', () => { recordView(movies.indexOf(firstEpisode)); showSeriesAllEpisodes(seriesName, allEpisodes); });
     return card;
 }
 
@@ -856,6 +862,8 @@ function buildEpisodeList(seriesName, allEpisodes, backHTML, posterUrl) {
             ? `<a class="download-btn" href="${ep.downloadLink}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>`
             : `<span class="download-btn disabled" title="Download link unavailable"><i class="fas fa-download"></i> Download</span>`;
         const epPoster = ep.poster || (allEpisodes[0] && allEpisodes[0].poster) || '';
+        const epIdx = movies.indexOf(ep);
+        if (epIdx >= 0) row.addEventListener('click', () => recordView(epIdx));
         row.innerHTML = `
             ${epPoster ? `<img class="episode-thumb" src="${epPoster}" alt="" loading="lazy" decoding="async">` : ''}
             <span class="episode-num">Ep ${epNum}${seasonTag}</span>
@@ -904,7 +912,7 @@ function showSeriesAllEpisodes(seriesName, allEpisodes, groupKey) {
                     <div class="movie-card-interpreter">${(g.episodes.find(ep => ep.interpreter) || {}).interpreter || '—'} • ${g.episodes.length} eps</div>
                 </div>
             `;
-            card.addEventListener('click', () => showSeriesAllEpisodes(g.name, g.episodes, g.key));
+            card.addEventListener('click', () => { recordView(movies.indexOf(g.episodes[0])); showSeriesAllEpisodes(g.name, g.episodes, g.key); });
             sidebar.appendChild(card);
         });
     }
@@ -948,7 +956,7 @@ function createSeriesCard(seriesName, allEpisodes) {
     card.episodes = allEpisodes;
     card.seriesName = seriesName;
     
-    card.addEventListener('click', () => showSeriesEpisodes(seriesName, allEpisodes));
+    card.addEventListener('click', () => { recordView(movies.indexOf(firstEpisode)); showSeriesEpisodes(seriesName, allEpisodes); });
     return card;
 }
 
@@ -1056,7 +1064,8 @@ function initializeMoviePage() {
 }
 
 // Download movie function
-function downloadMovie(downloadLink) {
+function downloadMovie(downloadLink, idx) {
+    if (idx != null) recordView(idx);
     openLink(downloadLink);
 }
 
@@ -1064,6 +1073,9 @@ function downloadMovie(downloadLink) {
 function setupMovieActions(movie) {
     const watchBtn = document.getElementById('watch-btn');
     const downloadBtn = document.getElementById('download-btn');
+    const detailIdx = movies.indexOf(movie);
+    if (watchBtn) watchBtn.addEventListener('click', () => recordView(detailIdx));
+    if (downloadBtn) downloadBtn.addEventListener('click', () => recordView(detailIdx));
 
     if (watchBtn) {
         const wUrl = watchUrl(movie);
@@ -1229,9 +1241,9 @@ function openMovieDetail(idx) {
                     ${meta ? `<div class="quick-detail-meta">${meta}</div>` : ''}
                     ${genres ? `<div class="movie-genre">${genres}</div>` : ''}
                     <div class="quick-detail-actions">
-                        ${wUrl ? `<a class="btn btn-primary" href="${esc(wUrl)}" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch</a>`
+                        ${wUrl ? `<a class="btn btn-primary" href="${esc(wUrl)}" target="_blank" rel="noopener" onclick="recordView(${idx})"><i class="fas fa-play"></i> Watch</a>`
                                : `<span class="btn btn-primary disabled"><i class="fas fa-play"></i> Watch</span>`}
-                        ${movie.downloadLink ? `<a class="btn btn-secondary" href="${esc(movie.downloadLink)}" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download</a>`
+                        ${movie.downloadLink ? `<a class="btn btn-secondary" href="${esc(movie.downloadLink)}" target="_blank" rel="noopener" onclick="recordView(${idx})"><i class="fas fa-download"></i> Download</a>`
                                : `<span class="btn btn-secondary disabled"><i class="fas fa-download"></i> Download</span>`}
                     </div>
                 </div>
@@ -1301,6 +1313,7 @@ function displayMovieDetails(movie) {
     const viewsEl = document.getElementById('movie-views');
     if (viewsEl) {
         const idx = movies.indexOf(movie);
+        viewsEl.dataset.mvidx = idx;
         viewsEl.innerHTML = `<i class="fas fa-eye"></i> ${fmtViews(getViewCount(idx))} views`;
     }
     
