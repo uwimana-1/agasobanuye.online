@@ -1076,4 +1076,33 @@ movies.push(
     downloadLink: "https://www.mediafire.com/file/5ljqyrrcc3x205r/Ramayana+C+H.mp4/file"
   },
 
+  {
+    id: "12076",
+    title: "THE ASSET S1EP1",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/THEASSET.webp",
+    description: "A young agent goes undercover to befriend a drug smuggler's wife. But the closer she gets to her target, the more complicated her mission becomes.",
+    year: 2026,
+    interpreter: "SKOV",
+    genre: ["Crime", "Drama", "Thriller"],
+    watchLink: "https://isatafilez.my/files/series/2026/sikov/mi/the_assetEp1.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/sikov/mi/the_assetEp1.mp4"
+  },
+  {
+    id: "12077",
+    title: "THE ASSET S1EP2",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/THEASSET.webp",
+    description: "A young agent goes undercover to befriend a drug smuggler's wife. But the closer she gets to her target, the more complicated her mission becomes.",
+    year: 2026,
+    interpreter: "SKOV",
+    genre: ["Crime", "Drama", "Thriller"],
+    watchLink: "https://isatafilez.my/files/series/2026/sikov/mi/the_assetEp2.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/sikov/mi/the_assetEp2.mp4"
+  },
+
 );
