@@ -1499,4 +1499,19 @@ movies.push(
     downloadLink: "https://isatafilez.my/files/series/2026/chinese/great/veil/KEY_TO_THE_PHOENIX_HEART_EP11.mp4"
   },
 
+  {
+    id: "12106",
+    title: "THE QUEEN OF KUNG FU",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/QUEENKUNGFU.jpg",
+    description: "A female martial arts master defends her honor and school against challengers in this kung fu action film.",
+    year: 2020,
+    interpreter: "B THE GREAT",
+    genre: ["Action"],
+    watchLink: "https://isatafilez.my/files/series/2026/chinese/movie/THE_QUEEN_OF_KUNGFU.mp4",
+    downloadLink: "https://isatafilez.my/files/series/2026/chinese/movie/THE_QUEEN_OF_KUNGFU.mp4"
+  },
+
 );
