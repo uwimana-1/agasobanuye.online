@@ -1529,4 +1529,75 @@ movies.push(
     downloadLink: "https://yawe.isatafilez.my/files/series/2026/chinese/movie/WANTED.mp4"
   },
 
+  {
+    id: "1218",
+    title: "HIDDEN LOVE S1EP1",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HIDDENLOVE.webp",
+    description: "Since high school, Sang Zhi has had a crush on Duan Jiaxu. When fate brings them together again, they find a chance to embark on a sweet relationship.",
+    year: 2023,
+    interpreter: "JONATHAN",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/1yv5aw0a0c6np6p/Hidden+Love+Ep1.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/1yv5aw0a0c6np6p/Hidden+Love+Ep1.mp4/file"
+  },
+  {
+    id: "1219",
+    title: "HIDDEN LOVE S1EP2",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HIDDENLOVE.webp",
+    description: "Since high school, Sang Zhi has had a crush on Duan Jiaxu. When fate brings them together again, they find a chance to embark on a sweet relationship.",
+    year: 2023,
+    interpreter: "JONATHAN",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/zpg4bd0jh6d7o0q/Hidden+Love+Ep2.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/zpg4bd0jh6d7o0q/Hidden+Love+Ep2.mp4/file"
+  },
+  {
+    id: "12110",
+    title: "HIDDEN LOVE S1EP3",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HIDDENLOVE.webp",
+    description: "Since high school, Sang Zhi has had a crush on Duan Jiaxu. When fate brings them together again, they find a chance to embark on a sweet relationship.",
+    year: 2023,
+    interpreter: "JONATHAN",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/c13wcg6spd8get4/Hidden+Love+Ep3.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/c13wcg6spd8get4/Hidden+Love+Ep3.mp4/file"
+  },
+  {
+    id: "12111",
+    title: "HIDDEN LOVE S1EP4",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HIDDENLOVE.webp",
+    description: "Since high school, Sang Zhi has had a crush on Duan Jiaxu. When fate brings them together again, they find a chance to embark on a sweet relationship.",
+    year: 2023,
+    interpreter: "JONATHAN",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/ewt49zbfb77xolq/Hidden+Love+Ep4.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/ewt49zbfb77xolq/Hidden+Love+Ep4.mp4/file"
+  },
+  {
+    id: "12112",
+    title: "HIDDEN LOVE S1EP5",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HIDDENLOVE.webp",
+    description: "Since high school, Sang Zhi has had a crush on Duan Jiaxu. When fate brings them together again, they find a chance to embark on a sweet relationship.",
+    year: 2023,
+    interpreter: "JONATHAN",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/rnoe3449lpvd4lm/Hidden_Love_Ep5.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/rnoe3449lpvd4lm/Hidden_Love_Ep5.mp4/file"
+  },
+
 );
