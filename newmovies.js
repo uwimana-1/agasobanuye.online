@@ -1082,13 +1082,13 @@ movies.push(
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "images/THEASSET.webp",
+    poster: "images/THEASSET.jpg",
     description: "A young agent goes undercover to befriend a drug smuggler's wife. But the closer she gets to her target, the more complicated her mission becomes.",
     year: 2026,
     interpreter: "SKOV",
     genre: ["Crime", "Drama", "Thriller"],
-    watchLink: "https://isatafilez.my/files/series/2026/sikov/mi/the_assetEp1.mp4",
-    downloadLink: "https://isatafilez.my/files/series/2026/sikov/mi/the_assetEp1.mp4"
+    watchLink: "https://vsembed.com/57rkh",
+    downloadLink: "https://www.mediafire.com/file/kwe6svoctzqrm9t/The_Asset_-_The_Asset_S1E1.mp4/file"
   },
   {
     id: "12077",
@@ -1096,13 +1096,41 @@ movies.push(
     type: "Series",
     isFeatured: true,
     isPopular: true,
-    poster: "images/THEASSET.webp",
+    poster: "images/THEASSET.jpg",
     description: "A young agent goes undercover to befriend a drug smuggler's wife. But the closer she gets to her target, the more complicated her mission becomes.",
     year: 2026,
     interpreter: "SKOV",
     genre: ["Crime", "Drama", "Thriller"],
-    watchLink: "https://isatafilez.my/files/series/2026/sikov/mi/the_assetEp2.mp4",
-    downloadLink: "https://isatafilez.my/files/series/2026/sikov/mi/the_assetEp2.mp4"
+    watchLink: "https://vsembed.com/gfbxm",
+    downloadLink: "https://www.mediafire.com/file/993g1cuh34m4k3n/The_Asset_-_The_Asset_S1E2.mp4/file"
+  },
+  {
+    id: "12115",
+    title: "THE ASSET S1EP3",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/THEASSET.jpg",
+    description: "A young agent goes undercover to befriend a drug smuggler's wife. But the closer she gets to her target, the more complicated her mission becomes.",
+    year: 2026,
+    interpreter: "SKOV",
+    genre: ["Crime", "Drama", "Thriller"],
+    watchLink: "https://vsembed.com/4nfw1",
+    downloadLink: "https://www.mediafire.com/file/g5m8oqa0z2l5b4x/The_Asset_-_The_Asset_E03.mp4/file"
+  },
+  {
+    id: "12116",
+    title: "THE ASSET S1EP4",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/THEASSET.jpg",
+    description: "A young agent goes undercover to befriend a drug smuggler's wife. But the closer she gets to her target, the more complicated her mission becomes.",
+    year: 2026,
+    interpreter: "SKOV",
+    genre: ["Crime", "Drama", "Thriller"],
+    watchLink: "https://vsembed.com/eiv4b",
+    downloadLink: "https://www.mediafire.com/file/uwgzsyp3znlaiwg/The_Asset_-_The_Asset_E04.mp4/file"
   },
 
   {
