@@ -1505,7 +1505,7 @@ movies.push(
     type: "Movie",
     isFeatured: true,
     isPopular: true,
-    poster: "images/QUEENKUNGFU.jpg",
+    poster: "images/QUEENKUNGFU.webp",
     description: "A female martial arts master defends her honor and school against challengers in this kung fu action film.",
     year: 2020,
     interpreter: "B THE GREAT",
