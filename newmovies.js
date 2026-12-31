@@ -1514,4 +1514,19 @@ movies.push(
     downloadLink: "https://isatafilez.my/files/series/2026/chinese/movie/THE_QUEEN_OF_KUNGFU.mp4"
   },
 
+  {
+    id: "12107",
+    title: "WANTED",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/WANTED.webp",
+    description: "When one of three sworn brothers betrays the others in a ruthless bid for power, the bond they once shared is shattered. Years later, the youngest brother, Ye Liang, rises from near death to protect his fallen brother's daughter and fulfill a blood oath, risking everything to bring the traitor to justice.",
+    year: 2025,
+    interpreter: "B THE GREAT",
+    genre: ["Action", "Drama"],
+    watchLink: "https://yawe.isatafilez.my/files/series/2026/chinese/movie/WANTED.mp4",
+    downloadLink: "https://yawe.isatafilez.my/files/series/2026/chinese/movie/WANTED.mp4"
+  },
+
 );
