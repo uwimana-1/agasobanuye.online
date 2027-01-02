@@ -1816,4 +1816,19 @@ movies.push(
     downloadLink: "https://www.mediafire.com/file/zi3j60d0myfim0m/HAYOK_by_VJ_KABOSI.mp4/file"
   },
 
+  {
+    id: "120126",
+    title: "THE PUNISHER",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/THEPUNISHER.webp",
+    description: "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
+    year: 2026,
+    interpreter: "VJ KABOSS",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://www.mediafire.com/file/mztp2i4mur1s2vs/THE_PUNISHER_one_last_kill_by_VJ_KABOSI.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/mztp2i4mur1s2vs/THE_PUNISHER_one_last_kill_by_VJ_KABOSI.mp4/file"
+  },
+
 );
