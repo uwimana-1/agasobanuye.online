@@ -2097,4 +2097,19 @@ movies.push(
     watchLink: "https://isatafilez.my/files/series%2F2026%2Find%2Frocky%2FPADMAN_B.mp4",
     downloadLink: "https://isatafilez.my/files/series%2F2026%2Find%2Frocky%2FPADMAN_B.mp4"
   },
+
+  {
+    id: "120146",
+    title: "SANJU",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/SANJU.jpg",
+    description: "Sanju (2018) is an Indian biographical drama film directed by Rajkumar Hirani, starring Ranbir Kapoor as Sanjay Dutt, tracing his journey from a rebellious child to Bollywood stardom through legal troubles, addiction, and redemption.",
+    year: 2018,
+    interpreter: "ROCKY KIRABIRANYA",
+    genre: ["Biography", "Drama"],
+    watchLink: "https://www.mediafire.com/file/jsm1ui9418rcp3j/Sanju.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/jsm1ui9418rcp3j/Sanju.mp4/file"
+  },
 );
