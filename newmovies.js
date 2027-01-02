@@ -1801,4 +1801,19 @@ movies.push(
     downloadLink: "https://www.mediafire.com/file/ae9gn53fbdhhgaj/CREAMPIE_%28B%29_VJ_KABOSI.mp4/file"
   },
 
+  {
+    id: "120125",
+    title: "HAYOK",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HAYOK.webp",
+    description: "A feisty thriller about a fiercely independent woman who becomes the obsession of a contractor desperate to possess her. But when betrayal turns violent, she strikes back with a revenge that destroys his pride and control.",
+    year: 2026,
+    interpreter: "VJ KABOSS",
+    genre: ["Thriller", "Drama"],
+    watchLink: "https://www.mediafire.com/file/zi3j60d0myfim0m/HAYOK_by_VJ_KABOSI.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/zi3j60d0myfim0m/HAYOK_by_VJ_KABOSI.mp4/file"
+  },
+
 );
