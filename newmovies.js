@@ -2604,4 +2604,19 @@ movies.push(
     watchLink: "https://media.cm/usxtdjokqgyr",
     downloadLink: "https://www.mediafire.com/file/dxrvnqfqe2n49rw/the_book_of_clearance.mp4/file"
   },
+
+  {
+    id: "120182",
+    title: "LOVE LIES BLEEDING",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LOVELIESBLEEDING.jpeg",
+    description: "Lou is a reclusive gym manager who falls hard for Jackie, an ambitious bodybuilder who's heading to Las Vegas to pursue her dream. Their love soon leads to violence as they get pulled deep into the web of Lou's criminal family.",
+    year: 2024,
+    interpreter: "GENIUS",
+    genre: ["Romance", "Thriller", "Crime"],
+    watchLink: "https://hgcloud.to/4whtvbx9rwj1",
+    downloadLink: "https://www.mediafire.com/file/vmw4ceua92wckg3/LOVE+LIES+BLEEDING(+TIKUVUTU+)+-+GENIUS.mp4/file"
+  },
 );
