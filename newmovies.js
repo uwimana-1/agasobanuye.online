@@ -1656,4 +1656,76 @@ movies.push(
     downloadLink: "https://www.mediafire.com/file/a7gqap1w0r9ltej/Dune_Part_One_B.mp4/file"
   },
 
+  {
+    id: "120115",
+    title: "CRIMINAL PART A",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CRIMINAL.jpeg",
+    description: "Criminal (2016) is an American action-thriller directed by Ariel Vromen. In a last-ditch effort to stop a diabolical plot, a dead CIA operative's memories, secrets and skills are implanted into a death-row inmate in hopes that he will complete the operative's mission.",
+    year: 2016,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Thriller", "Crime"],
+    watchLink: "https://vsembed.com/tfhuv",
+    downloadLink: "https://www.mediafire.com/file/dpfastph2o9acrs/CRIMINAL_ROCKY.mp4/file"
+  },
+  {
+    id: "120116",
+    title: "CRIMINAL PART B",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CRIMINAL.jpeg",
+    description: "Criminal (2016) is an American action-thriller directed by Ariel Vromen. In a last-ditch effort to stop a diabolical plot, a dead CIA operative's memories, secrets and skills are implanted into a death-row inmate in hopes that he will complete the operative's mission.",
+    year: 2016,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Thriller", "Crime"],
+    watchLink: "https://vsembed.com/i7xhq",
+    downloadLink: "https://www.mediafire.com/file/w4fq9np4tecmtdh/CRIMINAL+B.mp4/file"
+  },
+
+  {
+    id: "120117",
+    title: "CRIMINAL JUSTICE S2 BEHIND CLOSED DOORS EP1",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CRIMINALJUSTICES2.jpeg",
+    description: "Criminal Justice: Behind Closed Doors is an Indian Hindi-language legal drama web series for Hotstar Specials written by Apurva Asrani and directed by Rohan Sippy and Arjun Mukerjee. Vikram Chandra returns to face the fallout of the murder trial that rocked Mumbai.",
+    year: 2020,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Crime", "Drama", "Thriller"],
+    watchLink: "https://earnsharing-play.com/6ao1",
+    downloadLink: "https://www.mediafire.com/file/j9d8ug1a08i9b2v/Criminal+Justice+Ep1+H.mp4/file"
+  },
+  {
+    id: "120118",
+    title: "CRIMINAL JUSTICE S2 BEHIND CLOSED DOORS EP2",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CRIMINALJUSTICES2.jpeg",
+    description: "Criminal Justice: Behind Closed Doors is an Indian Hindi-language legal drama web series for Hotstar Specials written by Apurva Asrani and directed by Rohan Sippy and Arjun Mukerjee. Vikram Chandra returns to face the fallout of the murder trial that rocked Mumbai.",
+    year: 2020,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Crime", "Drama", "Thriller"],
+    watchLink: "https://earnsharing-embed.com/11v0",
+    downloadLink: "https://www.mediafire.com/file/ppymvcwy5av8w7k/Criminal+Justice+S2+Ep+2.mp4/file"
+  },
+  {
+    id: "120119",
+    title: "CRIMINAL JUSTICE S2 BEHIND CLOSED DOORS EP3",
+    type: "Series",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CRIMINALJUSTICES2.jpeg",
+    description: "Criminal Justice: Behind Closed Doors is an Indian Hindi-language legal drama web series for Hotstar Specials written by Apurva Asrani and directed by Rohan Sippy and Arjun Mukerjee. Vikram Chandra returns to face the fallout of the murder trial that rocked Mumbai.",
+    year: 2020,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Crime", "Drama", "Thriller"],
+    watchLink: "https://earnsharing-embed.com/yeh2",
+    downloadLink: "https://www.mediafire.com/file/ag7aasrnfnz4w5a/Criminal+Justice+S2+Ep3+h.mp4/file"
+  },
+
 );
