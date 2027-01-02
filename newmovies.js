@@ -2112,4 +2112,19 @@ movies.push(
     watchLink: "https://www.mediafire.com/file/jsm1ui9418rcp3j/Sanju.mp4/file",
     downloadLink: "https://www.mediafire.com/file/jsm1ui9418rcp3j/Sanju.mp4/file"
   },
+
+  {
+    id: "120147",
+    title: "LET IT SHINE",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LETITSHINE.jpg",
+    description: "A talented young musician dreams of becoming a successful performer but struggles with his confidence and the expectations of his strict father. When his music begins to gain attention, he must find the courage to follow his passion, express his voice, and stand up for what he believes in.",
+    year: 2012,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Comedy", "Music", "Family"],
+    watchLink: "https://hgcloud.to/vvy3gson944l",
+    downloadLink: "https://www.mediafire.com/file/jz6maf65arpaucx/LET+IT+SHINE+HD+ROCKY.mp4/file"
+  },
 );
