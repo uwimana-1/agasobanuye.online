@@ -2127,4 +2127,31 @@ movies.push(
     watchLink: "https://hgcloud.to/vvy3gson944l",
     downloadLink: "https://www.mediafire.com/file/jz6maf65arpaucx/LET+IT+SHINE+HD+ROCKY.mp4/file"
   },
+
+  {
+    id: "120148",
+    title: "FATALE PART A",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FATALE.jpg",
+    description: "A successful sports agent in a strained marriage has a one-night stand with a beautiful woman. However, his life and reputation begin to spiral downwards following the encounter.",
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Romance", "Thriller"],
+    watchLink: "https://playerwish.com/js0c7kzwfyrr",
+    downloadLink: "https://www.mediafire.com/file/vl49qxi0oh4f9nu/Fatale+A.mp4/file"
+  },
+  {
+    id: "120149",
+    title: "FATALE PART B",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FATALE.jpg",
+    description: "A successful sports agent in a strained marriage has a one-night stand with a beautiful woman. However, his life and reputation begin to spiral downwards following the encounter.",
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Romance", "Thriller"],
+    watchLink: "https://playerwish.com/m5yi4p64c59s",
+    downloadLink: "https://www.mediafire.com/file/annzn8ikola0m1e/Fatale_B.mp4/file"
+  },
 );
