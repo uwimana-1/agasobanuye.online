@@ -2589,4 +2589,19 @@ movies.push(
     watchLink: "https://hgcloud.to/jzzsez3u4iyl",
     downloadLink: "https://www.mediafire.com/file/f4q82r64ie2ln1b/S02E08Final.mp4/file"
   },
+
+  {
+    id: "120181",
+    title: "THE BOOK OF CLARENCE",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/BOOKOFCLARENCE.jpeg",
+    description: "A down-on-his-luck man struggles to find a better life for his family while fighting to free himself of debt. Captivated by the power and glory of the rising Messiah, he risks everything to carve his own path to a divine life, ultimately discovering that the redemptive power of belief may be his only way out.",
+    year: 2024,
+    interpreter: "DYLAN",
+    genre: ["Drama"],
+    watchLink: "https://media.cm/usxtdjokqgyr",
+    downloadLink: "https://www.mediafire.com/file/dxrvnqfqe2n49rw/the_book_of_clearance.mp4/file"
+  },
 );
