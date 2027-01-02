@@ -2069,4 +2069,32 @@ movies.push(
     watchLink: "https://vsembed.com/z9yex",
     downloadLink: "https://www.mediafire.com/file/l08y4yb64re11y8/Hong+Gil+Dong+The+Hero+S01e017+Hd.mp4/file"
   },
+  {
+    id: "120144",
+    title: "PAD MAN PART A",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PADMAN.jpg",
+    description: "Upon realizing the extent to which women are affected by their menses, a man sets out to create a sanitary pad machine and to provide inexpensive sanitary pads to the women of rural India.",
+    year: 2018,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Biography", "Drama"],
+    watchLink: "https://isatafilez.my/files/series%2F2026%2Find%2Frocky%2FPADMAN_A.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2F2026%2Find%2Frocky%2FPADMAN_A.mp4"
+  },
+  {
+    id: "120145",
+    title: "PAD MAN PART B",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/PADMAN.jpg",
+    description: "Upon realizing the extent to which women are affected by their menses, a man sets out to create a sanitary pad machine and to provide inexpensive sanitary pads to the women of rural India.",
+    year: 2018,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Biography", "Drama"],
+    watchLink: "https://isatafilez.my/files/series%2F2026%2Find%2Frocky%2FPADMAN_B.mp4",
+    downloadLink: "https://isatafilez.my/files/series%2F2026%2Find%2Frocky%2FPADMAN_B.mp4"
+  },
 );
