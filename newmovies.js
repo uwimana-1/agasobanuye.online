@@ -2663,4 +2663,19 @@ movies.push(
     watchLink: "https://vsembed.com/8tgqg",
     downloadLink: "https://www.mediafire.com/file/8ztb8453q0ocupk/HEART_OF_STONE_B.mp4/file"
   },
+
+  {
+    id: "120186",
+    title: "GEMINI MAN",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/GEMINIMAN.jpeg",
+    description: "Henry is an ageing assassin who finds himself being chased by someone with the ability to predict his moves. He soon discovers that the person is his clone and sets out to discover his origin.",
+    year: 2019,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Sci-Fi", "Thriller"],
+    watchLink: "https://vsembed.com/9r5jz",
+    downloadLink: "https://www.mediafire.com/file/p88fzdyprurvvz3/Gemini+Man+Hd.mp4/file"
+  },
 );
