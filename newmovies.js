@@ -1743,4 +1743,33 @@ movies.push(
     downloadLink: "http://isatafilez.my/files/series/2026/america/juni/mov/I_am_legend.mp4"
   },
 
+  {
+    id: "120121",
+    title: "LUNOK PART A",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LUNOK.webp",
+    description: "Astrid Lee and Allison Ross play a daring game between two friends, eventually revealing the true feelings they have been hiding from each other. Will they risk their friendship and give in to their desires?",
+    year: 2026,
+    interpreter: "VJ KABOSS",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/hsyaswegfnesxmp/LUNOK_%28A%29_VJ_KABOSI.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/hsyaswegfnesxmp/LUNOK_%28A%29_VJ_KABOSI.mp4/file"
+  },
+  {
+    id: "120122",
+    title: "LUNOK PART B",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/LUNOK.webp",
+    description: "Astrid Lee and Allison Ross play a daring game between two friends, eventually revealing the true feelings they have been hiding from each other. Will they risk their friendship and give in to their desires?",
+    year: 2026,
+    interpreter: "VJ KABOSS",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/y4r9xct08tiji64/LUNOK_%28B%29_VJ_KABOSI.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/y4r9xct08tiji64/LUNOK_%28B%29_VJ_KABOSI.mp4/file"
+  },
+
 );
