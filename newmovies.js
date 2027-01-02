@@ -1728,4 +1728,19 @@ movies.push(
     downloadLink: "https://www.mediafire.com/file/ag7aasrnfnz4w5a/Criminal+Justice+S2+Ep3+h.mp4/file"
   },
 
+  {
+    id: "120120",
+    title: "I AM LEGEND",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/IAMLEGEND.jpeg",
+    description: "Robert Neville is a scientist who was unable to stop the spread of a terrible man-made virus that was incurable. Immune, Neville is now the last human survivor in what is left of New York City and perhaps the world. For three years, Neville has faithfully sent out daily radio messages, desperate to find any other survivors. But he is not alone.",
+    year: 2007,
+    interpreter: "JUNIOR GITI",
+    genre: ["Sci-Fi", "Action", "Thriller"],
+    watchLink: "http://isatafilez.my/files/series/2026/america/juni/mov/I_am_legend.mp4",
+    downloadLink: "http://isatafilez.my/files/series/2026/america/juni/mov/I_am_legend.mp4"
+  },
+
 );
