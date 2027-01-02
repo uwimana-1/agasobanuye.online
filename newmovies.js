@@ -2462,4 +2462,19 @@ movies.push(
     watchLink: "https://www.mediafire.com/file/7wlwtuz9rzy3m6h/HONG_GIL_DONG_EP30B_final.mp4/file",
     downloadLink: "https://www.mediafire.com/file/7wlwtuz9rzy3m6h/HONG_GIL_DONG_EP30B_final.mp4/file"
   },
+
+  {
+    id: "120172",
+    title: "FALL 2 DEADPOINT",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/FALL2.jpeg",
+    description: "Two women find themselves in a desperate fight for survival when a mountain rock slide leaves them stranded on a fragile plank more than 3,000 feet in the air.",
+    year: 2021,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Horror", "Thriller"],
+    watchLink: "https://hgcloud.to/kt096jm39emw",
+    downloadLink: "https://www.mediafire.com/file/6a8xiqkabnphwx8/FALL+2.mp4/file"
+  },
 );
