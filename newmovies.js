@@ -2634,4 +2634,33 @@ movies.push(
     watchLink: "https://vsembed.com/sj7et",
     downloadLink: "https://www.mediafire.com/file/c78gekpi927np3h/TOP_GUN_MAVERICK.mp4/file"
   },
+
+  {
+    id: "120184",
+    title: "HEART OF STONE PART A",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HEARTOFSTONE.jpeg",
+    description: "Rachel Stone is an intelligence operative, the only woman who stands between her powerful global peacekeeping organization and the loss of its most valuable -- and dangerous -- asset.",
+    year: 2023,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://vsembed.com/xlwdb",
+    downloadLink: "https://www.mediafire.com/file/ihmlwcathn0x3pv/HEART_OF_STONE_A.mp4/file"
+  },
+  {
+    id: "120185",
+    title: "HEART OF STONE PART B",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/HEARTOFSTONE.jpeg",
+    description: "Rachel Stone is an intelligence operative, the only woman who stands between her powerful global peacekeeping organization and the loss of its most valuable -- and dangerous -- asset.",
+    year: 2023,
+    interpreter: "ROCKY KIMOMO",
+    genre: ["Action", "Thriller"],
+    watchLink: "https://vsembed.com/8tgqg",
+    downloadLink: "https://www.mediafire.com/file/8ztb8453q0ocupk/HEART_OF_STONE_B.mp4/file"
+  },
 );
