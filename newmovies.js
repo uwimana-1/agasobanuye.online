@@ -2619,4 +2619,19 @@ movies.push(
     watchLink: "https://hgcloud.to/4whtvbx9rwj1",
     downloadLink: "https://www.mediafire.com/file/vmw4ceua92wckg3/LOVE+LIES+BLEEDING(+TIKUVUTU+)+-+GENIUS.mp4/file"
   },
+
+  {
+    id: "120183",
+    title: "TOP GUN MAVERICK",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/TOPGUNMAVERICK.jpeg",
+    description: "Thirty years of service leads Maverick to train a group of elite TOPGUN graduates to prepare for a high-profile mission while Maverick battles his past demons.",
+    year: 2022,
+    interpreter: "GAHEZA SIMBA",
+    genre: ["Action"],
+    watchLink: "https://vsembed.com/sj7et",
+    downloadLink: "https://www.mediafire.com/file/c78gekpi927np3h/TOP_GUN_MAVERICK.mp4/file"
+  },
 );
