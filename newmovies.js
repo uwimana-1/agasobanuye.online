@@ -1772,4 +1772,33 @@ movies.push(
     downloadLink: "https://www.mediafire.com/file/y4r9xct08tiji64/LUNOK_%28B%29_VJ_KABOSI.mp4/file"
   },
 
+  {
+    id: "120123",
+    title: "CREAMPIE PART A",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CREAMPIE.webp",
+    description: "A story with a creamy twist. Gemma moves in with her boyfriend at a friend's creampie house, only to uncover the sinful secret behind the town's most famous creampie business.",
+    year: 2026,
+    interpreter: "VJ KABOSS",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/1q2f0hg712dxt6m/CREAMPIE_%28A%29_VJ_KABOSI.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/1q2f0hg712dxt6m/CREAMPIE_%28A%29_VJ_KABOSI.mp4/file"
+  },
+  {
+    id: "120124",
+    title: "CREAMPIE PART B",
+    type: "Movie",
+    isFeatured: true,
+    isPopular: true,
+    poster: "images/CREAMPIE.webp",
+    description: "A story with a creamy twist. Gemma moves in with her boyfriend at a friend's creampie house, only to uncover the sinful secret behind the town's most famous creampie business.",
+    year: 2026,
+    interpreter: "VJ KABOSS",
+    genre: ["Romance", "Drama"],
+    watchLink: "https://www.mediafire.com/file/ae9gn53fbdhhgaj/CREAMPIE_%28B%29_VJ_KABOSI.mp4/file",
+    downloadLink: "https://www.mediafire.com/file/ae9gn53fbdhhgaj/CREAMPIE_%28B%29_VJ_KABOSI.mp4/file"
+  },
+
 );
